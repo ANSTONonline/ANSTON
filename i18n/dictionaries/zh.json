@@ -516,7 +516,16 @@
     "you": "你",
     "placeholder": "输入消息...",
     "send": "发送",
-    "back": "全部消息"
+    "back": "全部消息",
+    "safety": "安全",
+    "block": "屏蔽 @{username}",
+    "unblock": "取消屏蔽 @{username}",
+    "blockConfirm": "要屏蔽 @{username} 吗？你们双方都将无法发送消息。",
+    "youBlocked": "你已屏蔽 @{username}。取消屏蔽后才能再次发送消息。",
+    "cantMessage": "你无法在此对话中发送消息。",
+    "reportUser": "举报 @{username}",
+    "reportUserTitle": "你为什么要举报此人？",
+    "reportSent": "谢谢。我们的团队会进行审核。"
   },
   "dashboard": {
     "sellingTitle": "我的商品",

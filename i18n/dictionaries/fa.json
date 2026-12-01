@@ -516,7 +516,16 @@
     "you": "شما",
     "placeholder": "پیامی بنویسید...",
     "send": "ارسال",
-    "back": "همه پیام‌ها"
+    "back": "همه پیام‌ها",
+    "safety": "ایمنی",
+    "block": "مسدود کردن @{username}",
+    "unblock": "رفع مسدودی @{username}",
+    "blockConfirm": "@{username} مسدود شود؟ هیچ‌کدام از شما نمی‌توانید پیام بفرستید.",
+    "youBlocked": "شما @{username} را مسدود کرده‌اید. برای ارسال دوباره پیام، رفع مسدودی کنید.",
+    "cantMessage": "نمی‌توانید در این گفتگو پیام بفرستید.",
+    "reportUser": "گزارش @{username}",
+    "reportUserTitle": "چرا این شخص را گزارش می‌کنید؟",
+    "reportSent": "سپاس. تیم ما آن را بررسی می‌کند."
   },
   "dashboard": {
     "sellingTitle": "آگهی‌های شما",

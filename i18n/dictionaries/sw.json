@@ -516,7 +516,16 @@
     "you": "Wewe",
     "placeholder": "Andika ujumbe...",
     "send": "Tuma",
-    "back": "Ujumbe wote"
+    "back": "Ujumbe wote",
+    "safety": "Usalama",
+    "block": "Mzuie @{username}",
+    "unblock": "Ondoa kizuizi kwa @{username}",
+    "blockConfirm": "Umzuie @{username}? Hakuna kati yenu atakayeweza kutuma ujumbe.",
+    "youBlocked": "Umemzuia @{username}. Ondoa kizuizi ili kutuma ujumbe tena.",
+    "cantMessage": "Huwezi kutuma ujumbe katika mazungumzo haya.",
+    "reportUser": "Ripoti @{username}",
+    "reportUserTitle": "Kwa nini unamripoti mtu huyu?",
+    "reportSent": "Asante. Timu yetu itakagua."
   },
   "dashboard": {
     "sellingTitle": "Matangazo yako",

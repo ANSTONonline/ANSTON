@@ -516,7 +516,16 @@
     "you": "أنت",
     "placeholder": "اكتب رسالة...",
     "send": "إرسال",
-    "back": "كل الرسائل"
+    "back": "كل الرسائل",
+    "safety": "الأمان",
+    "block": "حظر @{username}",
+    "unblock": "إلغاء حظر @{username}",
+    "blockConfirm": "حظر @{username}؟ لن يتمكن أي منكما من إرسال الرسائل.",
+    "youBlocked": "لقد حظرت @{username}. ألغِ الحظر لإرسال الرسائل مرة أخرى.",
+    "cantMessage": "لا يمكنك إرسال رسائل في هذه المحادثة.",
+    "reportUser": "الإبلاغ عن @{username}",
+    "reportUserTitle": "لماذا تبلّغ عن هذا الشخص؟",
+    "reportSent": "شكرًا لك. سيراجع فريقنا البلاغ."
   },
   "dashboard": {
     "sellingTitle": "إعلاناتك",

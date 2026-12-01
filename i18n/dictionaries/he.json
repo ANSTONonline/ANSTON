@@ -516,7 +516,16 @@
     "you": "אתם",
     "placeholder": "כתבו הודעה...",
     "send": "שליחה",
-    "back": "כל ההודעות"
+    "back": "כל ההודעות",
+    "safety": "בטיחות",
+    "block": "חסימת @{username}",
+    "unblock": "ביטול החסימה של @{username}",
+    "blockConfirm": "לחסום את @{username}? אף אחד מכם לא יוכל לשלוח הודעות.",
+    "youBlocked": "חסמת את @{username}. בטל/י את החסימה כדי לשלוח הודעות שוב.",
+    "cantMessage": "אי אפשר לשלוח הודעות בשיחה הזו.",
+    "reportUser": "דיווח על @{username}",
+    "reportUserTitle": "למה את/ה מדווח/ת על האדם הזה?",
+    "reportSent": "תודה. הצוות שלנו יבדוק את זה."
   },
   "dashboard": {
     "sellingTitle": "המודעות שלכם",

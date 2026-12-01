@@ -21,7 +21,9 @@ type ReportRow = {
   created_at: string;
   resolved_at: string | null;
   listing_id: string | null;
+  reported_user_id: string | null;
   reporter: { username: string | null } | null;
+  reported: { username: string | null; is_suspended: boolean } | null;
   listing: {
     id: string;
     title: string;
@@ -67,8 +69,9 @@ export default async function AdminPage({ searchParams }: { searchParams: Search
   const { data, error } = await member.supabase
     .from("reports")
     .select(
-      `id, reason, details, status, created_at, resolved_at, listing_id,
+      `id, reason, details, status, created_at, resolved_at, listing_id, reported_user_id,
        reporter:profiles!reports_reporter_id_fkey ( username ),
+       reported:profiles!reports_reported_user_id_fkey ( username, is_suspended ),
        listing:listings ( id, title, status, seller_id,
          seller:profiles!listings_seller_id_fkey ( username, is_suspended ) )`,
     )
@@ -91,7 +94,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Search
       <AdminNav current="reports" />
       <h1 className="text-3xl font-bold mb-2">Reports</h1>
       <p className="text-gray-600 mb-6">
-        Listings people flagged. Suspending a listing hides it while you look into it; removing it is for good. Either one closes all its reports.
+        Listings and members people flagged. Suspending a listing hides it while you look into it; removing it is for good. Either one closes all its reports.
         Suspending also removes all of the seller&apos;s listings and stops them from bidding, offering or messaging.
       </p>
       <div className="flex gap-2 mb-6">
@@ -111,13 +114,23 @@ export default async function AdminPage({ searchParams }: { searchParams: Search
               <li key={r.id} className="border rounded-xl p-5 space-y-3">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div className="min-w-0">
-                    {r.listing ? (
+                    {!r.listing_id && r.reported_user_id ? (
+                      <>
+                        <span className="font-semibold">Member reported: </span>
+                        <Link href={`/admin/members/${r.reported_user_id}`} className="font-semibold text-[#7A1E2B] hover:underline">
+                          @{r.reported?.username ?? "deleted account"}
+                        </Link>
+                        {r.reported?.is_suspended && <span className="ms-2 text-red-700 font-medium">suspended</span>}
+                        <p className="text-sm text-gray-600">Reported from a conversation. Open their member page to suspend them.</p>
+                      </>
+                    ) : r.listing ? (
                       <Link href={`/listing/${r.listing.id}`} className="font-semibold text-[#7A1E2B] hover:underline break-words">
                         {r.listing.title}
                       </Link>
                     ) : (
                       <span className="font-semibold text-gray-500">Listing deleted</span>
                     )}
+                    {r.listing_id !== null && (
                     <p className="text-sm text-gray-600">
                       Seller:{" "}
                       {seller?.username && r.listing ? (
@@ -128,6 +141,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Search
                       {seller?.is_suspended && <span className="ms-2 text-red-700 font-medium">suspended</span>}
                       {r.listing && <span className="ms-2">· Listing is {r.listing.status}</span>}
                     </p>
+                    )}
                   </div>
                   <span className="text-xs bg-red-50 text-red-800 border border-red-200 rounded-full px-3 py-1">
                     {reasons[r.reason] ?? r.reason}

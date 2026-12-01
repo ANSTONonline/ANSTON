@@ -516,7 +516,16 @@
     "you": "Siz",
     "placeholder": "Bir mesaj yazın...",
     "send": "Gönder",
-    "back": "Tüm mesajlar"
+    "back": "Tüm mesajlar",
+    "safety": "Güvenlik",
+    "block": "@{username} kişisini engelle",
+    "unblock": "@{username} engelini kaldır",
+    "blockConfirm": "@{username} engellensin mi? İkiniz de mesaj gönderemeyeceksiniz.",
+    "youBlocked": "@{username} kişisini engelledin. Tekrar mesaj göndermek için engeli kaldır.",
+    "cantMessage": "Bu sohbette mesaj gönderemezsin.",
+    "reportUser": "@{username} kişisini şikayet et",
+    "reportUserTitle": "Bu kişiyi neden şikayet ediyorsun?",
+    "reportSent": "Teşekkürler. Ekibimiz inceleyecek."
   },
   "dashboard": {
     "sellingTitle": "İlanlarınız",

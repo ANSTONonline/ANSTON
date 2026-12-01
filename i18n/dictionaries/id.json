@@ -516,7 +516,16 @@
     "you": "Anda",
     "placeholder": "Tulis pesan...",
     "send": "Kirim",
-    "back": "Semua pesan"
+    "back": "Semua pesan",
+    "safety": "Keamanan",
+    "block": "Blokir @{username}",
+    "unblock": "Buka blokir @{username}",
+    "blockConfirm": "Blokir @{username}? Kalian berdua tidak akan bisa mengirim pesan.",
+    "youBlocked": "Kamu memblokir @{username}. Buka blokir untuk mengirim pesan lagi.",
+    "cantMessage": "Kamu tidak bisa mengirim pesan di percakapan ini.",
+    "reportUser": "Laporkan @{username}",
+    "reportUserTitle": "Mengapa kamu melaporkan orang ini?",
+    "reportSent": "Terima kasih. Tim kami akan meninjaunya."
   },
   "dashboard": {
     "sellingTitle": "Iklan Anda",

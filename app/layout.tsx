@@ -23,9 +23,14 @@ const geistMono = Geist_Mono({
 export async function generateMetadata(): Promise<Metadata> {
   const dict = await getDictionary(await getLocale());
   return {
+    metadataBase: new URL("https://www.myanston.com"),
     title: dict.meta.title,
     description: dict.meta.description,
     applicationName: "Anston",
+    // Link previews on Facebook, Instagram, iMessage, WhatsApp, X... The default
+    // picture is app/opengraph-image.png; listing pages use their own photo.
+    openGraph: { siteName: "Anston", type: "website", title: dict.meta.title, description: dict.meta.description },
+    twitter: { card: "summary_large_image" },
     appleWebApp: {
       capable: true,
       title: "Anston",

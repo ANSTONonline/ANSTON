@@ -516,7 +516,16 @@
     "you": "Ikaw",
     "placeholder": "Sumulat ng mensahe...",
     "send": "Ipadala",
-    "back": "Lahat ng mensahe"
+    "back": "Lahat ng mensahe",
+    "safety": "Kaligtasan",
+    "block": "I-block si @{username}",
+    "unblock": "I-unblock si @{username}",
+    "blockConfirm": "I-block si @{username}? Pareho kayong hindi makakapagpadala ng mensahe.",
+    "youBlocked": "Na-block mo si @{username}. I-unblock para makapagpadala ulit ng mensahe.",
+    "cantMessage": "Hindi ka makakapagpadala ng mensahe sa usapang ito.",
+    "reportUser": "I-report si @{username}",
+    "reportUserTitle": "Bakit mo nire-report ang taong ito?",
+    "reportSent": "Salamat. Susuriin ito ng aming team."
   },
   "dashboard": {
     "sellingTitle": "Mga listing mo",
