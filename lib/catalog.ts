@@ -337,7 +337,10 @@ export async function findListings(
   return toListings((data ?? []) as unknown as ListingRow[], locale);
 }
 
-export async function findListing(locale: Locale, id: string): Promise<Listing | null> {
+// Cached per request: the listing page and its share preview both load it.
+export const findListing = cache(findListingUncached);
+
+async function findListingUncached(locale: Locale, id: string): Promise<Listing | null> {
   if (!supabaseConfigured()) return getSampleListing(id) ?? null;
   if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
   const supabase = await createClient();

@@ -9,7 +9,7 @@ import PhotoEditor from "./photo-editor";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { DEFAULT_HOURS, WEEKDAYS } from "@/lib/availability";
-import { startTransition, useActionState, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { startTransition, useActionState, useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
 import type { Dictionary } from "@/i18n/server";
 import type { Category, DbMode } from "@/lib/catalog";
 import { createBrowserSupabase } from "@/lib/supabase/client";
@@ -164,6 +164,8 @@ function PhotoTile({ photo, index, text, onEdit, onRemove }: {
 }
 
 function Photos({ text, userId, initial = [] }: { text: Text; userId: string; initial?: Photo[] }) {
+  // A stable id so the server and browser agree on the drag-and-drop labels.
+  const dndId = useId();
   const [photos, setPhotos] = useState<Photo[]>(initial);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(false);
@@ -238,7 +240,7 @@ function Photos({ text, userId, initial = [] }: { text: Text; userId: string; in
     <div>
       <p className={label}>{text.photos}</p>
       <p className="text-xs text-gray-500 mb-3">{text.photosHint} {photos.length > 1 && text.dragToReorder}</p>
-      <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
+      <DndContext id={dndId} sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
         <SortableContext items={photos.map((p) => p.path)} strategy={rectSortingStrategy}>
           <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
             {photos.map((p, i) => (

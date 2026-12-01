@@ -4,10 +4,12 @@ import { getDictionary, getLocale } from "@/i18n/server";
 import { requireMember } from "@/lib/member";
 import { LocalTime } from "../../listing/[id]/listing-actions";
 import { sendReply } from "../actions";
+import SafetyMenu from "./safety";
 
 type Conversation = {
   id: string;
   buyer_id: string;
+  seller_id: string;
   listing: { id: string; title: string } | null;
   buyer: { username: string | null } | null;
   seller: { username: string | null } | null;
@@ -23,7 +25,7 @@ export default async function ConversationPage({ params }: { params: Promise<{ i
   const { data } = await supabase
     .from("conversations")
     .select(
-      `id, buyer_id,
+      `id, buyer_id, seller_id,
        listing:listings ( id, title ),
        buyer:profiles!conversations_buyer_id_fkey ( username ),
        seller:profiles!conversations_seller_id_fkey ( username )`,
@@ -33,6 +35,16 @@ export default async function ConversationPage({ params }: { params: Promise<{ i
   if (!data) notFound();
   const convo = data as unknown as Conversation;
   const other = convo.buyer_id === user.id ? convo.seller : convo.buyer;
+  const otherId = convo.buyer_id === user.id ? convo.seller_id : convo.buyer_id;
+
+  // Blocking: either person can block the other; then nobody can send.
+  const [{ data: myBlock }, { data: blockedMe }] = await Promise.all([
+    supabase.from("user_blocks").select("blocked_id").eq("blocker_id", user.id).eq("blocked_id", otherId).maybeSingle(),
+    supabase.rpc("blocked_by", { p_other: otherId }),
+  ]);
+  const iBlocked = Boolean(myBlock);
+  const canSend = !iBlocked && !blockedMe;
+  const username = other?.username ?? "…";
 
   const { data: messages } = await supabase
     .from("messages")
@@ -64,6 +76,16 @@ export default async function ConversationPage({ params }: { params: Promise<{ i
         )}
       </p>
 
+      <SafetyMenu
+        conversationId={id}
+        otherId={otherId}
+        username={username}
+        iBlocked={iBlocked}
+        text={t.messages}
+        reasons={t.listing.reasons as Record<string, string>}
+        detailsLabel={t.listing.reportDetails}
+      />
+
       <ul className="space-y-3 mb-6">
         {(messages ?? []).map((m) => {
           const mine = m.sender_id === user.id;
@@ -80,6 +102,11 @@ export default async function ConversationPage({ params }: { params: Promise<{ i
         })}
       </ul>
 
+      {!canSend ? (
+        <p role="status" className="border rounded-xl px-4 py-3 bg-gray-50 text-sm text-gray-700">
+          {iBlocked ? t.messages.youBlocked.replace("{username}", username) : t.messages.cantMessage}
+        </p>
+      ) : (
       <form action={sendReply} className="flex gap-2 sticky bottom-4">
         <input type="hidden" name="conversation" value={id} />
         <textarea
@@ -95,6 +122,7 @@ export default async function ConversationPage({ params }: { params: Promise<{ i
           {t.messages.send}
         </button>
       </form>
+      )}
     </main>
   );
 }

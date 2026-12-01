@@ -516,7 +516,16 @@
     "you": "あなた",
     "placeholder": "メッセージを入力...",
     "send": "送信",
-    "back": "すべてのメッセージ"
+    "back": "すべてのメッセージ",
+    "safety": "安全",
+    "block": "@{username} をブロック",
+    "unblock": "@{username} のブロックを解除",
+    "blockConfirm": "@{username} をブロックしますか？お互いにメッセージを送れなくなります。",
+    "youBlocked": "@{username} をブロックしています。メッセージを送るにはブロックを解除してください。",
+    "cantMessage": "この会話ではメッセージを送れません。",
+    "reportUser": "@{username} を報告",
+    "reportUserTitle": "この人を報告する理由は何ですか？",
+    "reportSent": "ありがとうございます。チームが確認します。"
   },
   "dashboard": {
     "sellingTitle": "あなたの出品",

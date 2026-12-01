@@ -516,7 +516,16 @@
     "you": "Vous",
     "placeholder": "Écrivez un message...",
     "send": "Envoyer",
-    "back": "Tous les messages"
+    "back": "Tous les messages",
+    "safety": "Sécurité",
+    "block": "Bloquer @{username}",
+    "unblock": "Débloquer @{username}",
+    "blockConfirm": "Bloquer @{username} ? Aucun de vous ne pourra envoyer de messages.",
+    "youBlocked": "Vous avez bloqué @{username}. Débloquez-le pour envoyer à nouveau des messages.",
+    "cantMessage": "Vous ne pouvez pas envoyer de messages dans cette conversation.",
+    "reportUser": "Signaler @{username}",
+    "reportUserTitle": "Pourquoi signalez-vous cette personne ?",
+    "reportSent": "Merci. Notre équipe va l'examiner."
   },
   "dashboard": {
     "sellingTitle": "Vos annonces",

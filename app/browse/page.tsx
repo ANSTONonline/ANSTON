@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import Form from "next/form";
 import ListingCard from "../components/listing-card";
 import { getDictionary, getLocale } from "@/i18n/server";
@@ -10,6 +11,22 @@ import { categorySlugs, isCategory, isMode, type Mode } from "@/lib/listings";
 type SearchParams = Promise<{ [key: string]: string | string[] | undefined }>;
 
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
+
+// "Furniture | Anston", "Services | Anston"... so category links read well in search and when shared.
+export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
+  const params = await searchParams;
+  const t = await getDictionary(await getLocale());
+  const c = one(params.category);
+  const m = one(params.mode);
+  const name = isCategory(c)
+    ? t.categories[c]
+    : m === "services"
+      ? t.browse.services
+      : isMode(m) && m !== "services"
+        ? t.featured[m]
+        : t.browse.allCategories;
+  return { title: `${name} | Anston` };
+}
 
 export default async function BrowsePage({ searchParams }: { searchParams: SearchParams }) {
   const locale = await getLocale();

@@ -516,7 +516,16 @@
     "you": "Du",
     "placeholder": "Nachricht schreiben...",
     "send": "Senden",
-    "back": "Alle Nachrichten"
+    "back": "Alle Nachrichten",
+    "safety": "Sicherheit",
+    "block": "@{username} blockieren",
+    "unblock": "@{username} entsperren",
+    "blockConfirm": "@{username} blockieren? Keiner von euch kann dann Nachrichten senden.",
+    "youBlocked": "Du hast @{username} blockiert. Entsperre die Person, um wieder Nachrichten zu senden.",
+    "cantMessage": "Du kannst in dieser Unterhaltung keine Nachrichten senden.",
+    "reportUser": "@{username} melden",
+    "reportUserTitle": "Warum meldest du diese Person?",
+    "reportSent": "Danke. Unser Team wird es prüfen."
   },
   "dashboard": {
     "sellingTitle": "Deine Angebote",

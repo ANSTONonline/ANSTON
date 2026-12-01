@@ -1,6 +1,7 @@
 import WeeklyHours from "@/app/components/weekly-hours";
 import Avatar from "@/app/components/avatar";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AddToCartButton, FavoriteButton } from "../../components/list-buttons";
 import { priceLabel } from "../../components/listing-card";
@@ -23,6 +24,28 @@ type SearchParams = Promise<{ [key: string]: string | string[] | undefined }>;
 // Today's date (UTC) for the rental calendar. Checked once per request.
 function utcToday() {
   return new Date().toISOString().slice(0, 10);
+}
+
+// The title, description and photo shown when a listing link is shared.
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const { id } = await params;
+  const locale = await getLocale();
+  const listing = await findListing(locale, id);
+  if (!listing || (listing.status && listing.status !== "active")) return { title: "Anston", robots: { index: false } };
+  const t = await getDictionary(locale);
+  const price = listing.sale ? formatPrice(listing.sale.buyerCents, listing.currency) : priceLabel(listing, t);
+  const about = listing.description.replace(/\s+/g, " ").trim();
+  const description = [price, listing.location, about.length > 150 ? `${about.slice(0, 147)}...` : about]
+    .filter(Boolean)
+    .join(" · ");
+  const images = listing.images.length ? [{ url: listing.images[0], alt: listing.title }] : undefined;
+  return {
+    title: `${listing.title} | Anston`,
+    description,
+    alternates: { canonical: `/listing/${listing.id}` },
+    openGraph: { title: listing.title, description, url: `/listing/${listing.id}`, type: "website", ...(images ? { images } : {}) },
+    twitter: { card: images ? "summary_large_image" : "summary", title: listing.title, description, ...(images ? { images: [images[0].url] } : {}) },
+  };
 }
 
 export default async function ListingPage({

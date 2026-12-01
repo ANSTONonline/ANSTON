@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useMemo, useRef, useState } from "react";
+import { useActionState, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { useRouter } from "next/navigation";
 import { createBrowserSupabase } from "@/lib/supabase/client";
 import { AVATAR_BUCKET, avatarUrl } from "@/lib/avatar";
@@ -12,6 +12,7 @@ import { WEEKDAYS, timeFromMinutes } from "@/lib/availability";
 
 type T = Dictionary["business"];
 const input = "w-full border rounded-lg px-3 py-2 bg-white";
+const noSubscribe = () => () => {};
 const label = "block text-sm font-medium mb-1";
 const section = "border rounded-xl p-5 space-y-4";
 
@@ -25,11 +26,20 @@ export function BusinessForm({
   const [logoPreview, setLogoPreview] = useState(business?.logo_path ? avatarUrl(business.logo_path) : "");
   const [uploading, setUploading] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
-  const names = useMemo(() => new Intl.DisplayNames([locale], { type: "region" }), [locale]);
-  const countries = useMemo(
-    () => countryCodes.map((c) => ({ c, n: names.of(c) ?? c })).sort((a, b) => a.n.localeCompare(b.n, locale)),
-    [countryCodes, names, locale],
-  );
+  // Country names come from the browser. The server words some differently,
+  // so the first render uses codes and the names follow (no hydration mismatch).
+  const inBrowser = useSyncExternalStore(noSubscribe, () => true, () => false);
+  const countries = useMemo(() => {
+    let names: Intl.DisplayNames | null = null;
+    if (inBrowser) {
+      try {
+        names = new Intl.DisplayNames([locale], { type: "region" });
+      } catch {
+        names = null;
+      }
+    }
+    return countryCodes.map((c) => ({ c, n: names?.of(c) ?? c })).sort((a, b) => a.n.localeCompare(b.n, locale));
+  }, [countryCodes, inBrowser, locale]);
 
   // Existing hours as form values (all days present, so days off stay off).
   const hourValues: Record<string, string> = {};

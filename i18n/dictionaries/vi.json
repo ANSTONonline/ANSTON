@@ -516,7 +516,16 @@
     "you": "Bạn",
     "placeholder": "Viết tin nhắn...",
     "send": "Gửi",
-    "back": "Tất cả tin nhắn"
+    "back": "Tất cả tin nhắn",
+    "safety": "An toàn",
+    "block": "Chặn @{username}",
+    "unblock": "Bỏ chặn @{username}",
+    "blockConfirm": "Chặn @{username}? Cả hai sẽ không thể gửi tin nhắn.",
+    "youBlocked": "Bạn đã chặn @{username}. Bỏ chặn để gửi tin nhắn lại.",
+    "cantMessage": "Bạn không thể gửi tin nhắn trong cuộc trò chuyện này.",
+    "reportUser": "Báo cáo @{username}",
+    "reportUserTitle": "Vì sao bạn báo cáo người này?",
+    "reportSent": "Cảm ơn bạn. Đội ngũ của chúng tôi sẽ xem xét."
   },
   "dashboard": {
     "sellingTitle": "Tin đăng của bạn",

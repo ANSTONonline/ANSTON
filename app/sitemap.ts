@@ -17,6 +17,7 @@ const PAGES: { path: string; priority: number; changeFrequency: "daily" | "weekl
   { path: "/browse?mode=bid", priority: 0.8, changeFrequency: "daily" },
   { path: "/browse?mode=rent", priority: 0.8, changeFrequency: "daily" },
   { path: "/browse?mode=services", priority: 0.8, changeFrequency: "daily" },
+  { path: "/businesses", priority: 0.8, changeFrequency: "daily" },
   { path: "/how-it-works", priority: 0.6, changeFrequency: "monthly" },
   { path: "/pricing", priority: 0.6, changeFrequency: "monthly" },
   { path: "/about", priority: 0.5, changeFrequency: "monthly" },
@@ -51,6 +52,25 @@ async function activeListings(): Promise<MetadataRoute.Sitemap> {
   }));
 }
 
+// Verified business pages.
+async function verifiedBusinesses(): Promise<MetadataRoute.Sitemap> {
+  if (!supabaseConfigured()) return [];
+  const supabase = createPlainClient(SUPABASE_URL, SUPABASE_KEY, {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+  const { data, error } = await supabase.from("businesses").select("slug, updated_at").eq("status", "verified").limit(4000);
+  if (error) {
+    console.error("sitemap businesses", error.message);
+    return [];
+  }
+  return (data ?? []).map((row) => ({
+    url: `${SITE}/business/${row.slug}`,
+    lastModified: row.updated_at ? new Date(row.updated_at) : undefined,
+    changeFrequency: "weekly" as const,
+    priority: 0.6,
+  }));
+}
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const pages = PAGES.map((p) => ({
     url: `${SITE}${p.path === "/" ? "" : p.path}`,
@@ -62,5 +82,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: "daily" as const,
     priority: 0.7,
   }));
-  return [...pages, ...categories, ...(await activeListings())];
+  const [listings, businesses] = await Promise.all([activeListings(), verifiedBusinesses()]);
+  return [...pages, ...categories, ...businesses, ...listings];
 }

@@ -61,3 +61,52 @@ export async function openConversation(fd: FormData) {
   }
   redirect(`/messages/${id}`);
 }
+
+const isUuid = (s: string) => /^[0-9a-f-]{36}$/i.test(s);
+
+// Block or unblock the other person in a conversation. While either has
+// blocked the other, the database refuses new messages and conversations.
+export async function setBlocked(fd: FormData) {
+  const member = await requireMember();
+  const other = String(fd.get("user") ?? "");
+  const conversationId = String(fd.get("conversation") ?? "");
+  const block = fd.get("block") === "1";
+  if (!isUuid(other) || other === member.user.id) return;
+  if (block) {
+    const { error } = await member.supabase
+      .from("user_blocks")
+      .upsert({ blocker_id: member.user.id, blocked_id: other }, { ignoreDuplicates: true });
+    if (error) console.error("block", error.message);
+  } else {
+    const { error } = await member.supabase
+      .from("user_blocks")
+      .delete()
+      .eq("blocker_id", member.user.id)
+      .eq("blocked_id", other);
+    if (error) console.error("unblock", error.message);
+  }
+  if (isUuid(conversationId)) revalidatePath(`/messages/${conversationId}`);
+  revalidatePath("/messages");
+}
+
+const USER_REPORT_REASONS = ["scam_or_fraud", "offensive", "unsafe", "other"];
+
+// Report a person (for example from a conversation). Admins are emailed.
+export type ReportState = { ok?: boolean; error?: string };
+
+export async function reportUser(userId: string, _prev: ReportState, fd: FormData): Promise<ReportState> {
+  const member = await requireMember();
+  const reason = String(fd.get("reason") ?? "");
+  if (!isUuid(userId) || userId === member.user.id || !USER_REPORT_REASONS.includes(reason)) return { error: "generic" };
+  const { error } = await member.supabase.from("reports").insert({
+    reporter_id: member.user.id,
+    reported_user_id: userId,
+    reason,
+    details: String(fd.get("details") ?? "").trim().slice(0, 2000) || null,
+  });
+  if (error) {
+    console.error("reportUser", error.message);
+    return { error: "generic" };
+  }
+  return { ok: true };
+}

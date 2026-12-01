@@ -516,7 +516,16 @@
     "you": "나",
     "placeholder": "메시지를 입력하세요...",
     "send": "보내기",
-    "back": "모든 메시지"
+    "back": "모든 메시지",
+    "safety": "안전",
+    "block": "@{username} 차단",
+    "unblock": "@{username} 차단 해제",
+    "blockConfirm": "@{username}님을 차단할까요? 두 사람 모두 메시지를 보낼 수 없게 됩니다.",
+    "youBlocked": "@{username}님을 차단했습니다. 다시 메시지를 보내려면 차단을 해제하세요.",
+    "cantMessage": "이 대화에서는 메시지를 보낼 수 없습니다.",
+    "reportUser": "@{username} 신고",
+    "reportUserTitle": "이 사람을 신고하는 이유는 무엇인가요?",
+    "reportSent": "감사합니다. 팀에서 검토하겠습니다."
   },
   "dashboard": {
     "sellingTitle": "내 상품",

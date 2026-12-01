@@ -516,7 +516,16 @@
     "you": "You",
     "placeholder": "Write a message...",
     "send": "Send",
-    "back": "All messages"
+    "back": "All messages",
+    "safety": "Safety",
+    "block": "Block @{username}",
+    "unblock": "Unblock @{username}",
+    "blockConfirm": "Block @{username}? Neither of you will be able to send messages.",
+    "youBlocked": "You blocked @{username}. Unblock them to send messages again.",
+    "cantMessage": "You can't send messages in this conversation.",
+    "reportUser": "Report @{username}",
+    "reportUserTitle": "Why are you reporting this person?",
+    "reportSent": "Thank you. Our team will review it."
   },
   "dashboard": {
     "sellingTitle": "Your listings",
