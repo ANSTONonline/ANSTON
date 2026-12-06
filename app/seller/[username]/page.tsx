@@ -26,7 +26,8 @@ async function loadProfile(raw: string) {
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { username } = await params;
-  return { title: `@${decodeURIComponent(username).toLowerCase()} | Anston` };
+  const name = decodeURIComponent(username).toLowerCase();
+  return { title: `@${name} | Anston`, alternates: { canonical: `/seller/${encodeURIComponent(name)}` } };
 }
 
 // A seller's public page: rating, reviews from buyers, and active listings.

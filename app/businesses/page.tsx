@@ -9,7 +9,7 @@ import { BUSINESS_EMOJI, BUSINESS_TYPES, logoUrl, placeOf, type BusinessType } f
 type SearchParams = Promise<{ [key: string]: string | string[] | undefined }>;
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
 
-export const metadata: Metadata = { title: "Businesses | Anston" };
+export const metadata: Metadata = { title: "Businesses | Anston", alternates: { canonical: "/businesses" } };
 
 // The Businesses directory: verified business pages only.
 export default async function BusinessesPage({ searchParams }: { searchParams: SearchParams }) {

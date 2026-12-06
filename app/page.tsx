@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import ListingCard from "./components/listing-card";
 import { getDictionary, getLocale } from "@/i18n/server";
@@ -22,6 +23,9 @@ const SNOWFLAKES = Array.from({ length: 48 }, (_, i) => {
     glyph: i % 3 === 0 ? "❄" : i % 3 === 1 ? "❅" : "•",
   };
 });
+
+// The main address for the home page (search engines).
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default async function Home() {
   const locale = await getLocale();
