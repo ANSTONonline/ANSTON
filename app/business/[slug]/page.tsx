@@ -23,7 +23,12 @@ async function load(slug: string) {
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const found = await load((await params).slug);
-  return { title: found ? `${found.business.name} | Anston` : "Business | Anston", description: found?.business.about.slice(0, 160) };
+  if (!found) return { title: "Business | Anston", robots: { index: false } };
+  return {
+    title: `${found.business.name} | Anston`,
+    description: found.business.about.slice(0, 160),
+    alternates: { canonical: `/business/${found.business.slug}` },
+  };
 }
 
 // A business page. Only verified businesses are public; owners and admins

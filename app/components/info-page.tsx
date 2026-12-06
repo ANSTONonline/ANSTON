@@ -19,5 +19,7 @@ export default async function InfoPage({ page, numbered = false }: { page: TextP
 
 export async function pageTitle(page: TextPage | "faq" | "privacy" | "terms" | "cookies") {
   const t = await getDictionary(await getLocale());
-  return { title: `${t.pages[page].title} | Anston` };
+  const path = page === "howItWorks" ? "/how-it-works" : `/${page}`;
+  // The canonical URL tells Google which address is the main one for this page.
+  return { title: `${t.pages[page].title} | Anston`, alternates: { canonical: path } };
 }

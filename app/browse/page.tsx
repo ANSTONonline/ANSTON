@@ -25,7 +25,20 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
       : isMode(m) && m !== "services"
         ? t.featured[m]
         : t.browse.allCategories;
-  return { title: `${name} | Anston` };
+  // Google: one main address per category (filters, searches and sorting are
+  // variations of it), and empty or filtered result pages stay out of search.
+  const canonical = isCategory(c) ? `/browse?category=${c}` : isMode(m) ? `/browse?mode=${m}` : "/browse";
+  const filtered = Boolean(one(params.q)?.trim() || one(params.get) || one(params.provider) || one(params.sub));
+  let empty = false;
+  if (!filtered && isCategory(c)) {
+    const found = await findListings(await getLocale(), { category: c, limit: 1 });
+    empty = found.length === 0;
+  }
+  return {
+    title: `${name} | Anston`,
+    alternates: { canonical },
+    ...(filtered || empty ? { robots: { index: false, follow: true } } : {}),
+  };
 }
 
 export default async function BrowsePage({ searchParams }: { searchParams: SearchParams }) {
