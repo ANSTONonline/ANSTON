@@ -40,7 +40,8 @@
     "more": "更多",
     "food": "食品",
     "instruments": "乐器",
-    "other": "其他"
+    "other": "其他",
+    "businesses-for-sale": "出售企业"
   },
   "featured": {
     "title": "精选商品",
@@ -910,5 +911,179 @@
     "body": "接收新消息、出价、竞拍和订单的通知。",
     "turnOn": "开启",
     "notNow": "以后再说"
+  },
+  "details": {
+    "title": "详情",
+    "choose": "请选择…",
+    "yes": "是",
+    "no": "否",
+    "labels": {
+      "vehicle_type": "车辆类型",
+      "year": "年份",
+      "make": "品牌",
+      "model": "型号",
+      "trim": "配置",
+      "mileage": "里程（里程表，英里）",
+      "vin": "车辆识别码（VIN）",
+      "title_status": "产权证",
+      "transmission": "变速箱",
+      "fuel": "燃料",
+      "drivetrain": "驱动方式",
+      "exterior_color": "颜色",
+      "owners": "前任车主数",
+      "property_type": "房产类型",
+      "bedrooms": "卧室",
+      "bathrooms": "浴室",
+      "square_feet": "面积（平方英尺）",
+      "lot_acres": "土地面积（英亩）",
+      "year_built": "建造年份",
+      "parking": "停车",
+      "laundry": "洗衣",
+      "furnished": "带家具",
+      "hoa_monthly": "每月物业费（HOA）",
+      "available_from": "可入住日期",
+      "lease_length": "租期",
+      "pets": "宠物",
+      "utilities": "包含的水电杂费",
+      "industry": "行业",
+      "established_year": "成立年份",
+      "annual_revenue": "年收入",
+      "cash_flow": "年现金流（业主收益）",
+      "employees": "员工人数",
+      "real_estate": "经营场所",
+      "inventory_included": "包含库存",
+      "equipment_included": "包含设备和装修",
+      "seller_financing": "卖家可提供融资",
+      "reason": "出售原因",
+      "brand": "品牌",
+      "size": "尺码",
+      "metal": "金属"
+    },
+    "hints": {
+      "vin": "17 位字符，位于仪表台或驾驶座车门上。买家用它查询车辆历史。",
+      "cash_flow": "税前利润，加上业主给自己的报酬。",
+      "pets": "无论如何都必须允许服务犬和辅助动物。"
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "轿车",
+        "truck": "皮卡",
+        "suv": "SUV",
+        "van": "厢式车",
+        "motorcycle": "摩托车",
+        "rv": "房车",
+        "boat": "船",
+        "trailer": "拖车",
+        "other": "其他"
+      },
+      "title_status": {
+        "clean": "干净产权",
+        "rebuilt": "重建产权",
+        "salvage": "残损产权（salvage）",
+        "lien": "仍在还贷（有抵押）",
+        "no_title": "无产权证"
+      },
+      "transmission": {
+        "automatic": "自动挡",
+        "manual": "手动挡",
+        "other": "其他"
+      },
+      "fuel": {
+        "gasoline": "汽油",
+        "diesel": "柴油",
+        "hybrid": "混合动力",
+        "electric": "纯电动",
+        "other": "其他"
+      },
+      "drivetrain": {
+        "fwd": "前驱",
+        "rwd": "后驱",
+        "awd": "全时四驱",
+        "4wd": "四驱"
+      },
+      "property_type": {
+        "house": "独立屋",
+        "apartment": "公寓",
+        "condo": "产权公寓",
+        "townhouse": "联排别墅",
+        "room": "单间",
+        "mobile_home": "移动房屋",
+        "land": "土地",
+        "commercial": "商业地产"
+      },
+      "parking": {
+        "garage": "车库",
+        "carport": "车棚",
+        "driveway": "私家车道",
+        "street": "路边停车",
+        "none": "无"
+      },
+      "laundry": {
+        "in_unit": "室内洗衣",
+        "hookups": "洗衣机和烘干机接口",
+        "on_site": "楼内洗衣房",
+        "none": "无"
+      },
+      "lease_length": {
+        "month_to_month": "按月",
+        "6_months": "6 个月",
+        "12_months": "12 个月",
+        "flexible": "灵活"
+      },
+      "pets": {
+        "allowed": "允许宠物",
+        "cats_only": "仅限猫",
+        "dogs_only": "仅限狗",
+        "none": "不允许宠物"
+      },
+      "real_estate": {
+        "included": "包含场所",
+        "leased": "租赁场所",
+        "none": "无场所（线上或流动）"
+      },
+      "industry": {
+        "food": "餐饮",
+        "retail": "零售",
+        "beauty": "美容美发",
+        "health": "健康健身",
+        "home": "家政服务",
+        "auto": "汽车",
+        "professional": "专业服务",
+        "events": "活动",
+        "education": "教育和托儿",
+        "pets": "宠物",
+        "online": "网络业务",
+        "other": "其他"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "产权证在我名下（或我有贷款结清信息），我会交给买家签好字并写明里程读数的产权证，以及签好字的 130-U 表格。",
+      "confirm_fair_housing": "我的房源遵守公平住房法：描述的是房屋，而不是谁应该住（不对种族、肤色、宗教、性别、残疾、子女或家庭状况、国籍表示任何偏好）。",
+      "confirm_home_owner": "我拥有此房产或有业主的书面授权出售，并会向买家提供法律要求的卖方披露声明。",
+      "confirm_business_owner": "我拥有此企业或有权出售，以上数字据我所知真实无误。",
+      "confirm_authentic": "此品牌商品是正品，不是仿品或假货。"
+    },
+    "contactOnlyNote": "买家会给你发消息来商定交易。汽车、房屋和企业不通过 Anston 付款，所以不收费。出租仍通过 Anston 预订和付款。",
+    "contactTitle": "感兴趣？给卖家发消息",
+    "contactNote": "汽车、房屋和企业由你和卖家直接交易。没有在线付款，也没有 Anston 费用。",
+    "guide": {
+      "vehicles": "付款前：亲自看车，核对 VIN 与产权证是否一致，并查询车辆历史。在得州，卖家在产权证上签字并写明里程读数，签署 130-U 表格，你需在 30 天内到县税务办公室过户。",
+      "homes": "买房：通过产权公司或房地产律师完成交易，索要卖方披露声明，并做房屋检查。租房：亲自看房，付款前先看清租约。",
+      "businesses-for-sale": "购买前：索要报税表和银行对账单核实数字，并通过商业律师或第三方托管（escrow）完成交易。"
+    },
+    "safety": "不要给没见过面的人汇款、发礼品卡或付定金，也不要为没见过的东西付钱。",
+    "filters": {
+      "title": "详情",
+      "make": "品牌",
+      "yearFrom": "最早年份",
+      "maxMileage": "最高里程",
+      "propertyType": "房产类型",
+      "bedrooms": "卧室",
+      "any": "不限",
+      "apply": "应用"
+    },
+    "errorField": "请检查：{field}。",
+    "errorConfirm": "发布前请勾选确认框。",
+    "businessPageOption": "添加你的企业（企业主页）"
   }
 }

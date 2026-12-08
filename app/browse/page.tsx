@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 import Form from "next/form";
 import ListingCard from "../components/listing-card";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { findListings, getCategories } from "@/lib/catalog";
+import { findListings, getCategories, type DetailFilters } from "@/lib/catalog";
+import { PROPERTY_TYPES } from "@/lib/listing-details";
 import { getPlaceFilter, placeLabel } from "@/lib/location-filter";
 import { clearPlaceFilter } from "../location-actions";
 import { categorySlugs, isCategory, isMode, type Mode } from "@/lib/listings";
@@ -28,7 +29,10 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
   // Google: one main address per category (filters, searches and sorting are
   // variations of it), and empty or filtered result pages stay out of search.
   const canonical = isCategory(c) ? `/browse?category=${c}` : isMode(m) ? `/browse?mode=${m}` : "/browse";
-  const filtered = Boolean(one(params.q)?.trim() || one(params.get) || one(params.provider) || one(params.sub));
+  const filtered = Boolean(
+    one(params.q)?.trim() || one(params.get) || one(params.provider) || one(params.sub) ||
+      one(params.make) || one(params.year_from) || one(params.max_miles) || one(params.ptype) || one(params.beds),
+  );
   let empty = false;
   if (!filtered && isCategory(c)) {
     const found = await findListings(await getLocale(), { category: c, limit: 1 });
@@ -63,9 +67,29 @@ export default async function BrowsePage({ searchParams }: { searchParams: Searc
   const sub = serviceTypes.some((c) => c.slug === subParam) ? subParam : undefined;
 
   const place = await getPlaceFilter();
-  const results = await findListings(locale, { mode, category, q, place, delivery, providerGender, subcategory: sub });
+  // Cars and homes: filter by their details.
+  const num = (k: string) => {
+    const n = Number(one(params[k]));
+    return Number.isFinite(n) && n > 0 ? Math.floor(n) : undefined;
+  };
+  const detailFilters: DetailFilters =
+    category === "vehicles"
+      ? { make: one(params.make)?.trim().slice(0, 40) || undefined, minYear: num("year_from"), maxMileage: num("max_miles") }
+      : category === "homes"
+        ? {
+            propertyType: (PROPERTY_TYPES as readonly string[]).includes(one(params.ptype) ?? "") ? one(params.ptype) : undefined,
+            minBeds: num("beds"),
+          }
+        : {};
+  const results = await findListings(locale, { mode, category, q, place, delivery, providerGender, subcategory: sub, details: detailFilters });
 
   // Build a link that changes one filter and keeps the others.
+  const detailParams: Record<string, string | number | undefined> =
+    category === "vehicles"
+      ? { make: detailFilters.make, year_from: detailFilters.minYear, max_miles: detailFilters.maxMileage }
+      : category === "homes"
+        ? { ptype: detailFilters.propertyType, beds: detailFilters.minBeds }
+        : {};
   const href = (change: { mode?: string | null; category?: string | null; get?: string | null; provider?: string | null; sub?: string | null }) => {
     const next = new URLSearchParams();
     const m = change.mode === undefined ? mode : change.mode;
@@ -79,6 +103,8 @@ export default async function BrowsePage({ searchParams }: { searchParams: Searc
     const pg = change.provider === undefined ? providerGender : change.provider;
     if (pg && (m === "services" || c === "services")) next.set("provider", pg);
     if (q) next.set("q", q);
+    // Keep car and home filters while the category stays the same.
+    if (c === category) for (const [k, val] of Object.entries(detailParams)) if (val) next.set(k, String(val));
     const s = next.toString();
     return s ? `/browse?${s}` : "/browse";
   };
@@ -189,6 +215,56 @@ export default async function BrowsePage({ searchParams }: { searchParams: Searc
                   </li>
                 ))}
               </ul>
+            </section>
+          )}
+
+          {(category === "vehicles" || category === "homes") && (
+            <section>
+              <h2 className="text-sm font-semibold text-gray-900 mb-2">{t.details.filters.title}</h2>
+              <form action="/browse" className="space-y-2 text-sm">
+                <input type="hidden" name="category" value={category} />
+                {mode && <input type="hidden" name="mode" value={mode} />}
+                {delivery && <input type="hidden" name="get" value={delivery} />}
+                {q && <input type="hidden" name="q" value={q} />}
+                {category === "vehicles" ? (
+                  <>
+                    <label className="block">
+                      <span className="block text-gray-600 mb-0.5">{t.details.filters.make}</span>
+                      <input name="make" defaultValue={detailFilters.make ?? ""} maxLength={40} className="w-full border rounded-lg px-2 py-1.5" />
+                    </label>
+                    <label className="block">
+                      <span className="block text-gray-600 mb-0.5">{t.details.filters.yearFrom}</span>
+                      <input name="year_from" type="number" min={1900} max={2100} defaultValue={detailFilters.minYear ?? ""} className="w-full border rounded-lg px-2 py-1.5" dir="ltr" />
+                    </label>
+                    <label className="block">
+                      <span className="block text-gray-600 mb-0.5">{t.details.filters.maxMileage}</span>
+                      <input name="max_miles" type="number" min={0} step={1000} defaultValue={detailFilters.maxMileage ?? ""} className="w-full border rounded-lg px-2 py-1.5" dir="ltr" />
+                    </label>
+                  </>
+                ) : (
+                  <>
+                    <label className="block">
+                      <span className="block text-gray-600 mb-0.5">{t.details.filters.propertyType}</span>
+                      <select name="ptype" defaultValue={detailFilters.propertyType ?? ""} className="w-full border rounded-lg px-2 py-1.5">
+                        <option value="">{t.details.filters.any}</option>
+                        {PROPERTY_TYPES.map((p) => (
+                          <option key={p} value={p}>{t.details.options.property_type[p]}</option>
+                        ))}
+                      </select>
+                    </label>
+                    <label className="block">
+                      <span className="block text-gray-600 mb-0.5">{t.details.filters.bedrooms}</span>
+                      <select name="beds" defaultValue={String(detailFilters.minBeds ?? "")} className="w-full border rounded-lg px-2 py-1.5">
+                        <option value="">{t.details.filters.any}</option>
+                        {[1, 2, 3, 4, 5].map((n) => (
+                          <option key={n} value={n}>{n}+</option>
+                        ))}
+                      </select>
+                    </label>
+                  </>
+                )}
+                <button type="submit" className="w-full border rounded-lg py-1.5 font-medium hover:bg-gray-50">{t.details.filters.apply}</button>
+              </form>
             </section>
           )}
 

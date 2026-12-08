@@ -40,7 +40,8 @@
     "more": "Zaidi",
     "food": "Chakula",
     "instruments": "Ala za muziki",
-    "other": "Nyingine"
+    "other": "Nyingine",
+    "businesses-for-sale": "Biashara zinazouzwa"
   },
   "featured": {
     "title": "Matangazo maalum",
@@ -910,5 +911,179 @@
     "body": "Pata arifa za ujumbe mpya, ofa, zabuni na oda.",
     "turnOn": "Washa",
     "notNow": "Si sasa"
+  },
+  "details": {
+    "title": "Maelezo",
+    "choose": "Chagua…",
+    "yes": "Ndiyo",
+    "no": "Hapana",
+    "labels": {
+      "vehicle_type": "Aina ya chombo",
+      "year": "Mwaka",
+      "make": "Kampuni",
+      "model": "Modeli",
+      "trim": "Toleo",
+      "mileage": "Umbali uliotembea (odomita, maili)",
+      "vin": "Namba ya VIN",
+      "title_status": "Hati ya umiliki",
+      "transmission": "Giaboksi",
+      "fuel": "Mafuta",
+      "drivetrain": "Mfumo wa kuendesha",
+      "exterior_color": "Rangi",
+      "owners": "Wamiliki wa awali",
+      "property_type": "Aina ya mali",
+      "bedrooms": "Vyumba vya kulala",
+      "bathrooms": "Bafu",
+      "square_feet": "Ukubwa (futi za mraba)",
+      "lot_acres": "Kiwanja (ekari)",
+      "year_built": "Mwaka wa kujengwa",
+      "parking": "Maegesho",
+      "laundry": "Kufulia",
+      "furnished": "Ina samani",
+      "hoa_monthly": "Ada ya HOA kwa mwezi",
+      "available_from": "Inapatikana kuanzia",
+      "lease_length": "Muda wa kukodisha",
+      "pets": "Wanyama vipenzi",
+      "utilities": "Huduma zilizojumuishwa",
+      "industry": "Sekta",
+      "established_year": "Mwaka ilipoanzishwa",
+      "annual_revenue": "Mapato ya mwaka",
+      "cash_flow": "Mtiririko wa pesa wa mwaka (mapato ya mmiliki)",
+      "employees": "Wafanyakazi",
+      "real_estate": "Jengo",
+      "inventory_included": "Bidhaa za stoo zimejumuishwa",
+      "equipment_included": "Vifaa na samani zimejumuishwa",
+      "seller_financing": "Muuzaji anakubali malipo kwa awamu",
+      "reason": "Sababu ya kuuza",
+      "brand": "Chapa",
+      "size": "Saizi",
+      "metal": "Chuma"
+    },
+    "hints": {
+      "vin": "Herufi 17, kwenye dashibodi au mlango wa dereva. Wanunuzi huitumia kuangalia historia ya gari.",
+      "cash_flow": "Faida kabla ya kodi, pamoja na kile mmiliki anachojilipa.",
+      "pets": "Wanyama wa huduma na wa msaada lazima waruhusiwe kwa vyovyote vile."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Gari dogo",
+        "truck": "Pikipiki ya mzigo (pickup)",
+        "suv": "SUV",
+        "van": "Vani",
+        "motorcycle": "Pikipiki",
+        "rv": "Gari la kambi",
+        "boat": "Boti",
+        "trailer": "Tela",
+        "other": "Nyingine"
+      },
+      "title_status": {
+        "clean": "Hati safi",
+        "rebuilt": "Hati ya gari lililojengwa upya",
+        "salvage": "Hati ya gari lililoharibika (salvage)",
+        "lien": "Bado linalipiwa (rehani)",
+        "no_title": "Halina hati"
+      },
+      "transmission": {
+        "automatic": "Otomatiki",
+        "manual": "Mwongozo (manual)",
+        "other": "Nyingine"
+      },
+      "fuel": {
+        "gasoline": "Petroli",
+        "diesel": "Dizeli",
+        "hybrid": "Haibridi",
+        "electric": "Umeme",
+        "other": "Nyingine"
+      },
+      "drivetrain": {
+        "fwd": "Magurudumu ya mbele",
+        "rwd": "Magurudumu ya nyuma",
+        "awd": "Magurudumu yote (AWD)",
+        "4wd": "Magurudumu manne (4WD)"
+      },
+      "property_type": {
+        "house": "Nyumba",
+        "apartment": "Ghorofa (apartment)",
+        "condo": "Kondo",
+        "townhouse": "Nyumba za safu",
+        "room": "Chumba",
+        "mobile_home": "Nyumba inayohamishika",
+        "land": "Ardhi",
+        "commercial": "Biashara"
+      },
+      "parking": {
+        "garage": "Gereji",
+        "carport": "Kibanda cha gari",
+        "driveway": "Njia binafsi",
+        "street": "Barabarani",
+        "none": "Hakuna"
+      },
+      "laundry": {
+        "in_unit": "Ndani ya nyumba",
+        "hookups": "Viunganishi vya mashine ya kufulia na kukausha",
+        "on_site": "Ndani ya jengo",
+        "none": "Hakuna"
+      },
+      "lease_length": {
+        "month_to_month": "Mwezi kwa mwezi",
+        "6_months": "Miezi 6",
+        "12_months": "Miezi 12",
+        "flexible": "Inabadilika"
+      },
+      "pets": {
+        "allowed": "Wanyama vipenzi wanaruhusiwa",
+        "cats_only": "Paka tu",
+        "dogs_only": "Mbwa tu",
+        "none": "Hakuna wanyama vipenzi"
+      },
+      "real_estate": {
+        "included": "Jengo limejumuishwa",
+        "leased": "Limekodishwa",
+        "none": "Hakuna jengo (mtandaoni au ya kuhamahama)"
+      },
+      "industry": {
+        "food": "Chakula na migahawa",
+        "retail": "Rejareja",
+        "beauty": "Urembo na saluni",
+        "health": "Afya na mazoezi",
+        "home": "Huduma za nyumbani",
+        "auto": "Magari",
+        "professional": "Huduma za kitaalamu",
+        "events": "Matukio",
+        "education": "Elimu na malezi ya watoto",
+        "pets": "Wanyama vipenzi",
+        "online": "Biashara ya mtandaoni",
+        "other": "Nyingine"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "Hati iko kwa jina langu (au nina taarifa za kulipa mkopo), na nitampa mnunuzi hati iliyosainiwa yenye usomaji wa odomita na Fomu 130-U iliyosainiwa.",
+      "confirm_fair_housing": "Tangazo langu linafuata sheria ya makazi ya haki: linaeleza nyumba, si nani anapaswa kuishi humo (hakuna upendeleo wa rangi, kabila, dini, jinsia, ulemavu, watoto au familia, au asili ya taifa).",
+      "confirm_home_owner": "Mimi ni mmiliki wa mali hii au nina ruhusa ya maandishi ya mmiliki kuiuza, na nitampa mnunuzi taarifa ya muuzaji inayotakiwa na sheria.",
+      "confirm_business_owner": "Mimi ni mmiliki wa biashara hii au nina ruhusa ya kuiuza, na takwimu zilizo juu ni za kweli kwa kadiri ninavyojua.",
+      "confirm_authentic": "Bidhaa hii yenye chapa ni halisi, si nakala wala bandia."
+    },
+    "contactOnlyNote": "Wanunuzi watakutumia ujumbe kupanga mauzo. Magari, nyumba na biashara hazilipiwi kupitia Anston, kwa hiyo hakuna ada. Ukodishaji bado unahifadhiwa na kulipiwa kupitia Anston.",
+    "contactTitle": "Unavutiwa? Mtumie muuzaji ujumbe",
+    "contactNote": "Magari, nyumba na biashara huuzwa moja kwa moja kati yako na muuzaji. Hakuna malipo ya mtandaoni wala ada ya Anston.",
+    "guide": {
+      "vehicles": "Kabla ya kulipa: ona chombo ana kwa ana, hakikisha VIN inalingana na hati, na angalia historia yake. Huko Texas, muuzaji husaini hati pamoja na usomaji wa odomita na kusaini Fomu 130-U, nawe unahamisha umiliki katika ofisi ya kodi ya kaunti ndani ya siku 30.",
+      "homes": "Kununua nyumba: kamilisha kupitia kampuni ya hati au wakili wa mali, omba taarifa ya muuzaji, na fanya ukaguzi. Kukodisha: ona mahali ana kwa ana na soma mkataba kabla ya kulipa chochote.",
+      "businesses-for-sale": "Kabla ya kununua: omba ripoti za kodi na taarifa za benki kuthibitisha takwimu, na kamilisha kupitia wakili wa biashara au huduma ya escrow."
+    },
+    "safety": "Usitume pesa, kadi za zawadi au amana kwa mtu ambaye hujakutana naye, kwa kitu ambacho hujakiona.",
+    "filters": {
+      "title": "Maelezo",
+      "make": "Kampuni",
+      "yearFrom": "Kuanzia mwaka",
+      "maxMileage": "Umbali wa juu zaidi",
+      "propertyType": "Aina ya mali",
+      "bedrooms": "Vyumba vya kulala",
+      "any": "Yoyote",
+      "apply": "Tumia"
+    },
+    "errorField": "Tafadhali angalia: {field}.",
+    "errorConfirm": "Tafadhali weka alama kwenye kisanduku kuthibitisha kabla ya kuchapisha.",
+    "businessPageOption": "Ongeza biashara yako (ukurasa wa biashara)"
   }
 }

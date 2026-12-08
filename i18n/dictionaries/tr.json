@@ -40,7 +40,8 @@
     "more": "Daha fazla",
     "food": "Yemek",
     "instruments": "Müzik aletleri",
-    "other": "Diğer"
+    "other": "Diğer",
+    "businesses-for-sale": "Satılık işletmeler"
   },
   "featured": {
     "title": "Öne çıkan ilanlar",
@@ -910,5 +911,179 @@
     "body": "Yeni mesajlar, teklifler, pey'ler ve siparişler için bildirim al.",
     "turnOn": "Aç",
     "notNow": "Şimdi değil"
+  },
+  "details": {
+    "title": "Ayrıntılar",
+    "choose": "Seçin…",
+    "yes": "Evet",
+    "no": "Hayır",
+    "labels": {
+      "vehicle_type": "Araç türü",
+      "year": "Yıl",
+      "make": "Marka",
+      "model": "Model",
+      "trim": "Donanım",
+      "mileage": "Kilometre (gösterge, mil)",
+      "vin": "Şasi numarası (VIN)",
+      "title_status": "Mülkiyet belgesi",
+      "transmission": "Vites",
+      "fuel": "Yakıt",
+      "drivetrain": "Çekiş",
+      "exterior_color": "Renk",
+      "owners": "Önceki sahipler",
+      "property_type": "Emlak türü",
+      "bedrooms": "Yatak odası",
+      "bathrooms": "Banyo",
+      "square_feet": "Alan (fit kare)",
+      "lot_acres": "Arsa (akre)",
+      "year_built": "Yapım yılı",
+      "parking": "Otopark",
+      "laundry": "Çamaşır",
+      "furnished": "Eşyalı",
+      "hoa_monthly": "Aylık site aidatı (HOA)",
+      "available_from": "Müsait olduğu tarih",
+      "lease_length": "Kira süresi",
+      "pets": "Evcil hayvan",
+      "utilities": "Dahil faturalar",
+      "industry": "Sektör",
+      "established_year": "Kuruluş yılı",
+      "annual_revenue": "Yıllık ciro",
+      "cash_flow": "Yıllık nakit akışı (sahibin kazancı)",
+      "employees": "Çalışan",
+      "real_estate": "Mekân",
+      "inventory_included": "Stok dahil",
+      "equipment_included": "Ekipman ve demirbaş dahil",
+      "seller_financing": "Satıcı finansmanı var",
+      "reason": "Satış nedeni",
+      "brand": "Marka",
+      "size": "Beden",
+      "metal": "Metal"
+    },
+    "hints": {
+      "vin": "17 karakter, gösterge panelinde veya sürücü kapısında. Alıcılar aracın geçmişini bununla kontrol eder.",
+      "cash_flow": "Vergi öncesi kâr, artı sahibin kendine ödediği tutar.",
+      "pets": "Hizmet ve yardımcı hayvanlara her durumda izin verilmelidir."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Otomobil",
+        "truck": "Kamyonet",
+        "suv": "SUV",
+        "van": "Minibüs",
+        "motorcycle": "Motosiklet",
+        "rv": "Karavan",
+        "boat": "Tekne",
+        "trailer": "Römork",
+        "other": "Diğer"
+      },
+      "title_status": {
+        "clean": "Temiz belge",
+        "rebuilt": "Yeniden yapılmış (rebuilt)",
+        "salvage": "Hasar kayıtlı (salvage)",
+        "lien": "Hâlâ ödeniyor (rehinli)",
+        "no_title": "Belgesiz"
+      },
+      "transmission": {
+        "automatic": "Otomatik",
+        "manual": "Manuel",
+        "other": "Diğer"
+      },
+      "fuel": {
+        "gasoline": "Benzin",
+        "diesel": "Dizel",
+        "hybrid": "Hibrit",
+        "electric": "Elektrikli",
+        "other": "Diğer"
+      },
+      "drivetrain": {
+        "fwd": "Önden çekiş",
+        "rwd": "Arkadan itiş",
+        "awd": "Dört tekerden çekiş (AWD)",
+        "4wd": "4x4"
+      },
+      "property_type": {
+        "house": "Müstakil ev",
+        "apartment": "Daire",
+        "condo": "Site dairesi",
+        "townhouse": "Sıra ev",
+        "room": "Oda",
+        "mobile_home": "Mobil ev",
+        "land": "Arsa",
+        "commercial": "Ticari"
+      },
+      "parking": {
+        "garage": "Garaj",
+        "carport": "Kapalı otopark",
+        "driveway": "Özel giriş yolu",
+        "street": "Sokakta",
+        "none": "Yok"
+      },
+      "laundry": {
+        "in_unit": "Daire içinde",
+        "hookups": "Çamaşır ve kurutma makinesi bağlantısı",
+        "on_site": "Binada",
+        "none": "Yok"
+      },
+      "lease_length": {
+        "month_to_month": "Aylık",
+        "6_months": "6 ay",
+        "12_months": "12 ay",
+        "flexible": "Esnek"
+      },
+      "pets": {
+        "allowed": "Evcil hayvan kabul",
+        "cats_only": "Sadece kedi",
+        "dogs_only": "Sadece köpek",
+        "none": "Evcil hayvan yok"
+      },
+      "real_estate": {
+        "included": "Mekân dahil",
+        "leased": "Kiralık",
+        "none": "Mekân yok (online veya mobil)"
+      },
+      "industry": {
+        "food": "Yiyecek ve restoran",
+        "retail": "Perakende",
+        "beauty": "Güzellik ve kuaför",
+        "health": "Sağlık ve spor",
+        "home": "Ev hizmetleri",
+        "auto": "Otomotiv",
+        "professional": "Profesyonel hizmetler",
+        "events": "Etkinlik",
+        "education": "Eğitim ve çocuk bakımı",
+        "pets": "Evcil hayvan",
+        "online": "Online işletme",
+        "other": "Diğer"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "Belge benim adıma (veya kredi kapatma bilgilerim var) ve alıcıya kilometre okumasıyla imzalı belgeyi ve imzalı 130-U formunu vereceğim.",
+      "confirm_fair_housing": "İlanım adil konut yasasına uyuyor: kimin oturması gerektiğini değil, evi anlatıyor (ırk, renk, din, cinsiyet, engellilik, çocuk veya aile, ulusal köken konusunda hiçbir tercih yok).",
+      "confirm_home_owner": "Bu mülkün sahibiyim veya satmak için sahibinden yazılı iznim var ve alıcıya yasanın gerektirdiği satıcı bilgilendirme bildirimini vereceğim.",
+      "confirm_business_owner": "Bu işletmenin sahibiyim veya satmaya yetkiliyim ve yukarıdaki rakamlar bildiğim kadarıyla doğru.",
+      "confirm_authentic": "Bu markalı ürün orijinal, kopya veya sahte değil."
+    },
+    "contactOnlyNote": "Alıcılar satışı ayarlamak için size mesaj atar. Araba, ev ve işletme ödemeleri Anston üzerinden yapılmaz, bu yüzden ücret yoktur. Kiralamalar hâlâ Anston'da rezerve edilip ödenir.",
+    "contactTitle": "İlgileniyor musunuz? Satıcıya mesaj atın",
+    "contactNote": "Araba, ev ve işletmeler doğrudan sizinle satıcı arasında satılır. Online ödeme ve Anston ücreti yoktur.",
+    "guide": {
+      "vehicles": "Ödemeden önce: aracı yerinde görün, VIN'in belgeyle eşleştiğini kontrol edin ve geçmişine bakın. Teksas'ta satıcı belgeyi kilometre okumasıyla ve 130-U formunu imzalar, siz de 30 gün içinde ilçe vergi dairesinde devri yaparsınız.",
+      "homes": "Ev almak: işlemi bir tapu şirketi veya emlak avukatıyla tamamlayın, satıcı bilgilendirme bildirimini isteyin ve ekspertiz yaptırın. Kiralamak: evi yerinde görün ve bir şey ödemeden önce sözleşmeyi okuyun.",
+      "businesses-for-sale": "Satın almadan önce: rakamları doğrulamak için vergi beyannamelerini ve banka dökümlerini isteyin, işlemi bir ticaret avukatı veya emanet (escrow) hizmetiyle tamamlayın."
+    },
+    "safety": "Tanışmadığınız birine, görmediğiniz bir şey için asla para göndermeyin, hediye kartı yollamayın veya kapora vermeyin.",
+    "filters": {
+      "title": "Ayrıntılar",
+      "make": "Marka",
+      "yearFrom": "Yıl (en az)",
+      "maxMileage": "En fazla kilometre",
+      "propertyType": "Emlak türü",
+      "bedrooms": "Yatak odası",
+      "any": "Hepsi",
+      "apply": "Uygula"
+    },
+    "errorField": "Lütfen kontrol edin: {field}.",
+    "errorConfirm": "Yayınlamadan önce onay kutusunu işaretleyin.",
+    "businessPageOption": "İşletmenizi ekleyin (işletme sayfası)"
   }
 }

@@ -40,7 +40,8 @@
     "more": "Iba pa",
     "food": "Pagkain",
     "instruments": "Instrumentong pangmusika",
-    "other": "Iba pa"
+    "other": "Iba pa",
+    "businesses-for-sale": "Negosyong ibinebenta"
   },
   "featured": {
     "title": "Mga tampok na listing",
@@ -910,5 +911,179 @@
     "body": "Maabisuhan sa mga bagong mensahe, alok, bid at order.",
     "turnOn": "I-on",
     "notNow": "Hindi muna"
+  },
+  "details": {
+    "title": "Mga detalye",
+    "choose": "Pumili…",
+    "yes": "Oo",
+    "no": "Hindi",
+    "labels": {
+      "vehicle_type": "Uri ng sasakyan",
+      "year": "Taon",
+      "make": "Brand",
+      "model": "Modelo",
+      "trim": "Variant",
+      "mileage": "Mileage (odometer)",
+      "vin": "VIN",
+      "title_status": "Titulo",
+      "transmission": "Transmission",
+      "fuel": "Gasolina/Gatong",
+      "drivetrain": "Drivetrain",
+      "exterior_color": "Kulay",
+      "owners": "Mga dating may-ari",
+      "property_type": "Uri ng property",
+      "bedrooms": "Kuwarto",
+      "bathrooms": "Banyo",
+      "square_feet": "Laki (square feet)",
+      "lot_acres": "Lupa (acres)",
+      "year_built": "Taon ng pagkakagawa",
+      "parking": "Paradahan",
+      "laundry": "Labahan",
+      "furnished": "May gamit",
+      "hoa_monthly": "Buwanang bayad sa HOA",
+      "available_from": "Puwede simula",
+      "lease_length": "Haba ng upa",
+      "pets": "Alagang hayop",
+      "utilities": "Kasamang utilities",
+      "industry": "Industriya",
+      "established_year": "Taon ng pagsisimula",
+      "annual_revenue": "Taunang kita (benta)",
+      "cash_flow": "Taunang cash flow (kita ng may-ari)",
+      "employees": "Mga empleyado",
+      "real_estate": "Puwesto",
+      "inventory_included": "Kasama ang paninda",
+      "equipment_included": "Kasama ang kagamitan at fixtures",
+      "seller_financing": "Puwedeng hulugan sa nagbebenta",
+      "reason": "Dahilan ng pagbebenta",
+      "brand": "Brand",
+      "size": "Sukat",
+      "metal": "Metal"
+    },
+    "hints": {
+      "vin": "17 character, nasa dashboard o pinto ng driver. Ginagamit ito ng mamimili para tingnan ang history ng sasakyan.",
+      "cash_flow": "Kita bago ang buwis, dagdag ang ibinabayad ng may-ari sa sarili niya.",
+      "pets": "Dapat payagan ang mga service at assistance animal sa lahat ng pagkakataon."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Kotse",
+        "truck": "Pickup truck",
+        "suv": "SUV",
+        "van": "Van",
+        "motorcycle": "Motorsiklo",
+        "rv": "RV o camper",
+        "boat": "Bangka",
+        "trailer": "Trailer",
+        "other": "Iba pa"
+      },
+      "title_status": {
+        "clean": "Malinis na titulo",
+        "rebuilt": "Rebuilt na titulo",
+        "salvage": "Salvage na titulo",
+        "lien": "Hinuhulugan pa (may lien)",
+        "no_title": "Walang titulo"
+      },
+      "transmission": {
+        "automatic": "Automatic",
+        "manual": "Manual",
+        "other": "Iba pa"
+      },
+      "fuel": {
+        "gasoline": "Gasolina",
+        "diesel": "Diesel",
+        "hybrid": "Hybrid",
+        "electric": "Electric",
+        "other": "Iba pa"
+      },
+      "drivetrain": {
+        "fwd": "Front-wheel drive",
+        "rwd": "Rear-wheel drive",
+        "awd": "All-wheel drive",
+        "4wd": "4-wheel drive"
+      },
+      "property_type": {
+        "house": "Bahay",
+        "apartment": "Apartment",
+        "condo": "Condo",
+        "townhouse": "Townhouse",
+        "room": "Kuwarto",
+        "mobile_home": "Mobile home",
+        "land": "Lupa",
+        "commercial": "Commercial"
+      },
+      "parking": {
+        "garage": "Garahe",
+        "carport": "Carport",
+        "driveway": "Driveway",
+        "street": "Sa kalye",
+        "none": "Wala"
+      },
+      "laundry": {
+        "in_unit": "Sa loob ng unit",
+        "hookups": "May saksakan para sa washer at dryer",
+        "on_site": "Sa gusali",
+        "none": "Wala"
+      },
+      "lease_length": {
+        "month_to_month": "Buwan-buwan",
+        "6_months": "6 na buwan",
+        "12_months": "12 buwan",
+        "flexible": "Flexible"
+      },
+      "pets": {
+        "allowed": "Puwede ang alagang hayop",
+        "cats_only": "Pusa lang",
+        "dogs_only": "Aso lang",
+        "none": "Bawal ang alagang hayop"
+      },
+      "real_estate": {
+        "included": "Kasama ang puwesto",
+        "leased": "Inuupahan",
+        "none": "Walang puwesto (online o mobile)"
+      },
+      "industry": {
+        "food": "Pagkain at restawran",
+        "retail": "Retail",
+        "beauty": "Kagandahan at salon",
+        "health": "Kalusugan at fitness",
+        "home": "Serbisyong pambahay",
+        "auto": "Automotive",
+        "professional": "Propesyonal na serbisyo",
+        "events": "Events",
+        "education": "Edukasyon at pag-aalaga ng bata",
+        "pets": "Alagang hayop",
+        "online": "Online na negosyo",
+        "other": "Iba pa"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "Nakapangalan sa akin ang titulo (o may detalye ako para bayaran ang utang), at ibibigay ko sa mamimili ang pirmadong titulo kasama ang odometer reading at pirmadong Form 130-U.",
+      "confirm_fair_housing": "Sumusunod ang listing ko sa fair housing law: inilalarawan nito ang bahay, hindi kung sino ang dapat tumira (walang kagustuhan batay sa lahi, kulay, relihiyon, kasarian, kapansanan, anak o pamilya, o pinagmulang bansa).",
+      "confirm_home_owner": "Ako ang may-ari ng property na ito o may nakasulat akong pahintulot ng may-ari na ibenta ito, at ibibigay ko sa mamimili ang seller's disclosure notice na hinihingi ng batas.",
+      "confirm_business_owner": "Ako ang may-ari ng negosyong ito o may pahintulot akong ibenta ito, at totoo ang mga numero sa itaas sa abot ng aking kaalaman.",
+      "confirm_authentic": "Tunay ang branded na item na ito, hindi replica o peke."
+    },
+    "contactOnlyNote": "Magme-message sa iyo ang mamimili para ayusin ang bentahan. Hindi binabayaran sa Anston ang kotse, bahay at negosyo, kaya walang fee. Ang mga paupahan ay naka-book at binabayaran pa rin sa Anston.",
+    "contactTitle": "Interesado? I-message ang nagbebenta",
+    "contactNote": "Direktang binebenta sa pagitan mo at ng nagbebenta ang kotse, bahay at negosyo. Walang online na bayad at walang Anston fee.",
+    "guide": {
+      "vehicles": "Bago magbayad: tingnan nang personal ang sasakyan, siguraduhing tugma ang VIN sa titulo, at tingnan ang history nito. Sa Texas, pinipirmahan ng nagbebenta ang titulo kasama ang odometer reading at ang Form 130-U, at ililipat mo ito sa pangalan mo sa county tax office sa loob ng 30 araw.",
+      "homes": "Pagbili ng bahay: tapusin sa title company o real estate attorney, hingin ang seller's disclosure notice, at magpa-inspection. Pag-upa: tingnan nang personal ang lugar at basahin ang kontrata bago magbayad ng kahit ano.",
+      "businesses-for-sale": "Bago bumili: hingin ang tax return at bank statement para i-check ang mga numero, at tapusin sa business attorney o escrow service."
+    },
+    "safety": "Huwag magpadala ng pera, gift card o deposito sa taong hindi mo pa nakikilala, para sa bagay na hindi mo pa nakikita.",
+    "filters": {
+      "title": "Mga detalye",
+      "make": "Brand",
+      "yearFrom": "Mula taon",
+      "maxMileage": "Pinakamataas na mileage",
+      "propertyType": "Uri ng property",
+      "bedrooms": "Kuwarto",
+      "any": "Kahit ano",
+      "apply": "I-apply"
+    },
+    "errorField": "Pakitingnan: {field}.",
+    "errorConfirm": "Lagyan ng check ang kahon para kumpirmahin bago mag-publish.",
+    "businessPageOption": "Idagdag ang negosyo mo (pahina ng negosyo)"
   }
 }

@@ -40,7 +40,8 @@
     "more": "Plus",
     "food": "Alimentation",
     "instruments": "Instruments",
-    "other": "Autres"
+    "other": "Autres",
+    "businesses-for-sale": "Entreprises à vendre"
   },
   "featured": {
     "title": "Annonces à la une",
@@ -910,5 +911,179 @@
     "body": "Soyez averti des nouveaux messages, offres, enchères et commandes.",
     "turnOn": "Activer",
     "notNow": "Plus tard"
+  },
+  "details": {
+    "title": "Détails",
+    "choose": "Choisir…",
+    "yes": "Oui",
+    "no": "Non",
+    "labels": {
+      "vehicle_type": "Type de véhicule",
+      "year": "Année",
+      "make": "Marque",
+      "model": "Modèle",
+      "trim": "Finition",
+      "mileage": "Kilométrage (compteur, en miles)",
+      "vin": "Numéro VIN",
+      "title_status": "Titre de propriété",
+      "transmission": "Boîte de vitesses",
+      "fuel": "Carburant",
+      "drivetrain": "Transmission",
+      "exterior_color": "Couleur",
+      "owners": "Propriétaires précédents",
+      "property_type": "Type de bien",
+      "bedrooms": "Chambres",
+      "bathrooms": "Salles de bain",
+      "square_feet": "Superficie (pieds carrés)",
+      "lot_acres": "Terrain (acres)",
+      "year_built": "Année de construction",
+      "parking": "Stationnement",
+      "laundry": "Buanderie",
+      "furnished": "Meublé",
+      "hoa_monthly": "Charges de copropriété par mois",
+      "available_from": "Disponible à partir du",
+      "lease_length": "Durée du bail",
+      "pets": "Animaux",
+      "utilities": "Charges incluses",
+      "industry": "Secteur",
+      "established_year": "Année de création",
+      "annual_revenue": "Chiffre d'affaires annuel",
+      "cash_flow": "Flux de trésorerie annuel (gains du propriétaire)",
+      "employees": "Employés",
+      "real_estate": "Local",
+      "inventory_included": "Stock inclus",
+      "equipment_included": "Équipement et installations inclus",
+      "seller_financing": "Financement par le vendeur possible",
+      "reason": "Raison de la vente",
+      "brand": "Marque",
+      "size": "Taille",
+      "metal": "Métal"
+    },
+    "hints": {
+      "vin": "17 caractères, sur le tableau de bord ou la portière du conducteur. Les acheteurs s'en servent pour vérifier l'historique du véhicule.",
+      "cash_flow": "Bénéfice avant impôts, plus ce que le propriétaire se verse.",
+      "pets": "Les animaux d'assistance doivent être acceptés dans tous les cas."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Voiture",
+        "truck": "Pick-up",
+        "suv": "SUV",
+        "van": "Fourgonnette",
+        "motorcycle": "Moto",
+        "rv": "Camping-car",
+        "boat": "Bateau",
+        "trailer": "Remorque",
+        "other": "Autre"
+      },
+      "title_status": {
+        "clean": "Titre sans réserve",
+        "rebuilt": "Titre reconstruit",
+        "salvage": "Titre d'épave (salvage)",
+        "lien": "Encore en cours de paiement (gage)",
+        "no_title": "Sans titre"
+      },
+      "transmission": {
+        "automatic": "Automatique",
+        "manual": "Manuelle",
+        "other": "Autre"
+      },
+      "fuel": {
+        "gasoline": "Essence",
+        "diesel": "Diesel",
+        "hybrid": "Hybride",
+        "electric": "Électrique",
+        "other": "Autre"
+      },
+      "drivetrain": {
+        "fwd": "Traction avant",
+        "rwd": "Propulsion",
+        "awd": "Transmission intégrale",
+        "4wd": "4 roues motrices"
+      },
+      "property_type": {
+        "house": "Maison",
+        "apartment": "Appartement",
+        "condo": "Condo",
+        "townhouse": "Maison de ville",
+        "room": "Chambre",
+        "mobile_home": "Maison mobile",
+        "land": "Terrain",
+        "commercial": "Commercial"
+      },
+      "parking": {
+        "garage": "Garage",
+        "carport": "Abri voiture",
+        "driveway": "Allée privée",
+        "street": "Dans la rue",
+        "none": "Aucun"
+      },
+      "laundry": {
+        "in_unit": "Dans le logement",
+        "hookups": "Branchements laveuse et sécheuse",
+        "on_site": "Dans l'immeuble",
+        "none": "Aucune"
+      },
+      "lease_length": {
+        "month_to_month": "Au mois",
+        "6_months": "6 mois",
+        "12_months": "12 mois",
+        "flexible": "Flexible"
+      },
+      "pets": {
+        "allowed": "Animaux acceptés",
+        "cats_only": "Chats uniquement",
+        "dogs_only": "Chiens uniquement",
+        "none": "Pas d'animaux"
+      },
+      "real_estate": {
+        "included": "Local inclus",
+        "leased": "En location",
+        "none": "Pas de local (en ligne ou mobile)"
+      },
+      "industry": {
+        "food": "Alimentation et restaurants",
+        "retail": "Commerce de détail",
+        "beauty": "Beauté et salons",
+        "health": "Santé et sport",
+        "home": "Services à domicile",
+        "auto": "Automobile",
+        "professional": "Services professionnels",
+        "events": "Événements",
+        "education": "Éducation et garde d'enfants",
+        "pets": "Animaux",
+        "online": "Entreprise en ligne",
+        "other": "Autre"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "Le titre est à mon nom (ou j'ai les informations pour solder le prêt), et je remettrai à l'acheteur le titre signé avec le kilométrage et le formulaire 130-U signé.",
+      "confirm_fair_housing": "Mon annonce respecte la loi sur le logement équitable : elle décrit le logement, pas qui devrait y vivre (aucune préférence liée à la race, la couleur, la religion, le sexe, le handicap, les enfants ou la famille, ou l'origine nationale).",
+      "confirm_home_owner": "Je suis propriétaire de ce bien ou j'ai l'autorisation écrite du propriétaire pour le vendre, et je remettrai à l'acheteur la déclaration du vendeur exigée par la loi.",
+      "confirm_business_owner": "Je suis propriétaire de cette entreprise ou autorisé à la vendre, et les chiffres ci-dessus sont exacts à ma connaissance.",
+      "confirm_authentic": "Cet article de marque est authentique, pas une réplique ni une contrefaçon."
+    },
+    "contactOnlyNote": "Les acheteurs vous écrivent pour organiser la vente. Les voitures, logements et entreprises ne sont pas payés via Anston, donc il n'y a pas de frais. Les locations se réservent et se paient toujours sur Anston.",
+    "contactTitle": "Intéressé ? Écrivez au vendeur",
+    "contactNote": "Les voitures, logements et entreprises se vendent directement entre vous et le vendeur. Pas de paiement en ligne ni de frais Anston.",
+    "guide": {
+      "vehicles": "Avant de payer : voyez le véhicule en personne, vérifiez que le VIN correspond au titre et consultez son historique. Au Texas, le vendeur signe le titre avec le kilométrage et le formulaire 130-U, et vous l'immatriculez au bureau des taxes du comté sous 30 jours.",
+      "homes": "Acheter un logement : concluez via une société de titres ou un avocat immobilier, demandez la déclaration du vendeur et faites une inspection. Louer : visitez le logement et lisez le bail avant de payer quoi que ce soit.",
+      "businesses-for-sale": "Avant d'acheter : demandez les déclarations fiscales et les relevés bancaires pour vérifier les chiffres, et concluez avec un avocat d'affaires ou un service de séquestre (escrow)."
+    },
+    "safety": "N'envoyez jamais de virement, de cartes cadeaux ou d'acompte à quelqu'un que vous n'avez pas rencontré, pour quelque chose que vous n'avez pas vu.",
+    "filters": {
+      "title": "Détails",
+      "make": "Marque",
+      "yearFrom": "Année minimum",
+      "maxMileage": "Kilométrage max.",
+      "propertyType": "Type de bien",
+      "bedrooms": "Chambres",
+      "any": "Tous",
+      "apply": "Appliquer"
+    },
+    "errorField": "Veuillez vérifier : {field}.",
+    "errorConfirm": "Cochez la case pour confirmer avant de publier.",
+    "businessPageOption": "Ajouter votre entreprise (page entreprise)"
   }
 }

@@ -2,6 +2,7 @@
 // shape the pages use. Without a database (local development), it falls back
 // to the sample listings in lib/listings.ts.
 
+import { isContactOnly } from "./listing-details";
 import { allInCents } from "@/lib/fees";
 import type { PlaceFilter } from "@/lib/location-filter";
 import { readAvailability } from "@/lib/availability";
@@ -184,6 +185,7 @@ export async function toListing(row: ListingRow, locale: Locale, highestBid: num
     priceUnit = "session";
   }
 
+  const contactOnly = isContactOnly(cat ? uiCategory(cat.slug, parentSlug) : undefined);
   const images = [...row.listing_images].sort((a, b) => a.position - b.position).map((i) => photoUrl(i.storage_path));
   const location = [row.city, row.region, row.country_code].filter(Boolean).join(", ");
 
@@ -217,7 +219,13 @@ export async function toListing(row: ListingRow, locale: Locale, highestBid: num
     refundPolicy: row.refund_policy,
     refundDays: row.refund_days,
     sale: sale
-      ? { priceCents: sale.price_cents ?? 0, buyerCents: allInCents(sale.price_cents ?? 0), acceptsOffers: sale.accepts_offers, quantity: row.quantity }
+      ? {
+          priceCents: sale.price_cents ?? 0,
+          // Cars, homes and businesses are paid to the seller directly: no Anston fee in the price.
+          buyerCents: contactOnly ? sale.price_cents ?? 0 : allInCents(sale.price_cents ?? 0),
+          acceptsOffers: contactOnly ? false : sale.accepts_offers,
+          quantity: row.quantity,
+        }
       : undefined,
     auction: auction
       ? {
@@ -265,6 +273,8 @@ async function toListings(rows: ListingRow[], locale: Locale) {
   return Promise.all(rows.map((r) => toListing(r, locale, bids.get(r.id) ?? null)));
 }
 
+export type DetailFilters = { make?: string; minYear?: number; maxMileage?: number; propertyType?: string; minBeds?: number };
+
 // Characters that have a meaning in database filters are removed from searches.
 function cleanSearch(q: string) {
   return q.replace(/[%_*,()"'\\:.]/g, " ").replace(/\s+/g, " ").trim().slice(0, 100);
@@ -280,6 +290,8 @@ export async function findListings(
     providerGender?: "female" | "male";
     // Services only: one service subcategory (its database slug, e.g. "tutoring").
     subcategory?: string;
+    // Cars and homes: filters on their details.
+    details?: DetailFilters;
   } = {},
 ): Promise<Listing[]> {
   if (!supabaseConfigured()) {
@@ -314,6 +326,12 @@ export async function findListings(
       : rows.filter((r) => r.slug === slug || (parent && r.parent_id === parent.id)).map((r) => r.id);
     query = query.in("category_id", ids.length ? ids : [-1]);
   }
+  const d = filters.details;
+  if (d?.make) query = query.ilike("attributes->>make", `%${cleanSearch(d.make)}%`);
+  if (d?.minYear) query = query.gte("attributes->year", d.minYear);
+  if (d?.maxMileage) query = query.lte("attributes->mileage", d.maxMileage);
+  if (d?.propertyType) query = query.eq("attributes->>property_type", d.propertyType);
+  if (d?.minBeds) query = query.gte("attributes->bedrooms", d.minBeds);
   const q = filters.q ? cleanSearch(filters.q) : "";
   if (q) {
     query = query.or(`title.ilike."%${q}%",description.ilike."%${q}%",city.ilike."%${q}%",region.ilike."%${q}%"`);

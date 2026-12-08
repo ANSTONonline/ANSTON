@@ -40,7 +40,8 @@
     "more": "もっと見る",
     "food": "食品",
     "instruments": "楽器",
-    "other": "その他"
+    "other": "その他",
+    "businesses-for-sale": "事業売却"
   },
   "featured": {
     "title": "注目の出品",
@@ -910,5 +911,179 @@
     "body": "新しいメッセージ、オファー、入札、注文をお知らせします。",
     "turnOn": "オンにする",
     "notNow": "今はしない"
+  },
+  "details": {
+    "title": "詳細",
+    "choose": "選択してください…",
+    "yes": "はい",
+    "no": "いいえ",
+    "labels": {
+      "vehicle_type": "車両タイプ",
+      "year": "年式",
+      "make": "メーカー",
+      "model": "モデル",
+      "trim": "グレード",
+      "mileage": "走行距離（オドメーター、マイル）",
+      "vin": "車台番号（VIN）",
+      "title_status": "所有権証明書（タイトル）",
+      "transmission": "トランスミッション",
+      "fuel": "燃料",
+      "drivetrain": "駆動方式",
+      "exterior_color": "色",
+      "owners": "前の所有者数",
+      "property_type": "物件タイプ",
+      "bedrooms": "寝室",
+      "bathrooms": "バスルーム",
+      "square_feet": "広さ（平方フィート）",
+      "lot_acres": "敷地（エーカー）",
+      "year_built": "築年",
+      "parking": "駐車場",
+      "laundry": "洗濯",
+      "furnished": "家具付き",
+      "hoa_monthly": "月額管理費（HOA）",
+      "available_from": "入居可能日",
+      "lease_length": "契約期間",
+      "pets": "ペット",
+      "utilities": "含まれる光熱費",
+      "industry": "業種",
+      "established_year": "創業年",
+      "annual_revenue": "年間売上",
+      "cash_flow": "年間キャッシュフロー（オーナーの収益）",
+      "employees": "従業員数",
+      "real_estate": "店舗・建物",
+      "inventory_included": "在庫込み",
+      "equipment_included": "設備・什器込み",
+      "seller_financing": "売主による分割払いあり",
+      "reason": "売却理由",
+      "brand": "ブランド",
+      "size": "サイズ",
+      "metal": "金属"
+    },
+    "hints": {
+      "vin": "17文字。ダッシュボードか運転席ドアにあります。購入者はこれで車の履歴を確認します。",
+      "cash_flow": "税引前利益に、オーナーが自分に払っている分を足した額。",
+      "pets": "介助動物・補助動物はどの場合でも受け入れが必要です。"
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "乗用車",
+        "truck": "ピックアップトラック",
+        "suv": "SUV",
+        "van": "バン",
+        "motorcycle": "バイク",
+        "rv": "キャンピングカー",
+        "boat": "ボート",
+        "trailer": "トレーラー",
+        "other": "その他"
+      },
+      "title_status": {
+        "clean": "クリーンタイトル",
+        "rebuilt": "再生タイトル（rebuilt）",
+        "salvage": "事故全損タイトル（salvage）",
+        "lien": "ローン返済中（担保あり）",
+        "no_title": "タイトルなし"
+      },
+      "transmission": {
+        "automatic": "オートマ",
+        "manual": "マニュアル",
+        "other": "その他"
+      },
+      "fuel": {
+        "gasoline": "ガソリン",
+        "diesel": "ディーゼル",
+        "hybrid": "ハイブリッド",
+        "electric": "電気",
+        "other": "その他"
+      },
+      "drivetrain": {
+        "fwd": "前輪駆動",
+        "rwd": "後輪駆動",
+        "awd": "全輪駆動（AWD）",
+        "4wd": "四輪駆動（4WD）"
+      },
+      "property_type": {
+        "house": "一戸建て",
+        "apartment": "アパート",
+        "condo": "分譲マンション",
+        "townhouse": "タウンハウス",
+        "room": "部屋",
+        "mobile_home": "モバイルホーム",
+        "land": "土地",
+        "commercial": "商業物件"
+      },
+      "parking": {
+        "garage": "ガレージ",
+        "carport": "カーポート",
+        "driveway": "私道",
+        "street": "路上",
+        "none": "なし"
+      },
+      "laundry": {
+        "in_unit": "室内",
+        "hookups": "洗濯機・乾燥機の接続口あり",
+        "on_site": "建物内",
+        "none": "なし"
+      },
+      "lease_length": {
+        "month_to_month": "月ごと",
+        "6_months": "6か月",
+        "12_months": "12か月",
+        "flexible": "相談可"
+      },
+      "pets": {
+        "allowed": "ペット可",
+        "cats_only": "猫のみ",
+        "dogs_only": "犬のみ",
+        "none": "ペット不可"
+      },
+      "real_estate": {
+        "included": "建物込み",
+        "leased": "賃貸",
+        "none": "建物なし（オンラインまたは出張）"
+      },
+      "industry": {
+        "food": "飲食",
+        "retail": "小売",
+        "beauty": "美容・サロン",
+        "health": "健康・フィットネス",
+        "home": "家事サービス",
+        "auto": "自動車",
+        "professional": "専門サービス",
+        "events": "イベント",
+        "education": "教育・保育",
+        "pets": "ペット",
+        "online": "オンラインビジネス",
+        "other": "その他"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "タイトルは私の名義です（またはローン完済の情報があります）。購入者には、走行距離を記入して署名したタイトルと、署名済みのフォーム130-Uを渡します。",
+      "confirm_fair_housing": "この掲載は公正住宅法に従っています。住む人ではなく住まいを説明しています（人種、肌の色、宗教、性別、障害、子どもや家族、出身国に関する希望はありません）。",
+      "confirm_home_owner": "私はこの物件の所有者、または所有者から書面で売却の許可を得ており、法律で必要な売主の開示通知を購入者に渡します。",
+      "confirm_business_owner": "私はこの事業の所有者、または売却の権限があり、上記の数字は私の知る限り正確です。",
+      "confirm_authentic": "このブランド品は本物で、レプリカや偽物ではありません。"
+    },
+    "contactOnlyNote": "購入者から取引のためのメッセージが届きます。車・住宅・事業の代金はAnstonを通さないため手数料はかかりません。レンタルは引き続きAnstonで予約・支払いできます。",
+    "contactTitle": "気になりますか？売主にメッセージ",
+    "contactNote": "車・住宅・事業は、あなたと売主の間で直接売買されます。オンライン決済もAnstonの手数料もありません。",
+    "guide": {
+      "vehicles": "支払う前に：実物を見て、VINがタイトルと一致するか確認し、車の履歴を調べましょう。テキサスでは売主が走行距離を記入してタイトルとフォーム130-Uに署名し、あなたは30日以内に郡の税務署で名義変更します。",
+      "homes": "購入する場合：タイトル会社か不動産弁護士を通して契約し、売主の開示通知を求め、物件検査を受けましょう。賃貸の場合：現地を見て、何かを支払う前に契約書を読みましょう。",
+      "businesses-for-sale": "購入前に：数字を確かめるため納税申告書と銀行明細を求め、事業専門の弁護士かエスクローサービスを通して契約しましょう。"
+    },
+    "safety": "会ったことのない人に、見ていないものの代金として、送金・ギフトカード・手付金を送らないでください。",
+    "filters": {
+      "title": "詳細",
+      "make": "メーカー",
+      "yearFrom": "年式（から）",
+      "maxMileage": "最大走行距離",
+      "propertyType": "物件タイプ",
+      "bedrooms": "寝室",
+      "any": "指定なし",
+      "apply": "適用"
+    },
+    "errorField": "確認してください：{field}",
+    "errorConfirm": "掲載する前に、確認のチェックボックスにチェックを入れてください。",
+    "businessPageOption": "お店・事業を登録（事業ページ）"
   }
 }

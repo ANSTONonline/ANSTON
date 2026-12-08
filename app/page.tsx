@@ -32,7 +32,7 @@ export default async function Home() {
   const t = await getDictionary(locale);
 
   const categories = [
-    { slug: "vehicles", name: t.categories.vehicles, emoji: "🚤", color: "bg-blue-500" },
+    { slug: "vehicles", name: t.categories.vehicles, emoji: "🚗", color: "bg-blue-500" },
     { slug: "homes", name: t.categories.homes, emoji: "🏠", color: "bg-green-500" },
     { slug: "clothes", name: t.categories.clothes, emoji: "👕", color: "bg-purple-500" },
     { slug: "jewelry", name: t.categories.jewelry, emoji: "💍", color: "bg-pink-500" },
@@ -42,6 +42,7 @@ export default async function Home() {
     { slug: "instruments", name: t.categories.instruments, emoji: "🎸", color: "bg-yellow-600" },
     { slug: "food", name: t.categories.food, emoji: "🍲", color: "bg-red-500" },
     { slug: "services", name: t.categories.services, emoji: "🔔", color: "bg-rose-600" },
+    { slug: "businesses-for-sale", name: t.categories["businesses-for-sale"], emoji: "🤝", color: "bg-teal-600" },
     { slug: "other", name: t.categories.other, emoji: "📦", color: "bg-indigo-600" },
     { slug: "", href: "/businesses", name: t.header.businesses, emoji: "🏢", color: "bg-emerald-600" },
   ];

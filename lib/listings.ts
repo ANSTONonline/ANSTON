@@ -15,6 +15,7 @@ export type CategorySlug =
   | "instruments"
   | "food"
   | "services"
+  | "businesses-for-sale"
   | "other";
 
 export const categorySlugs: CategorySlug[] = [
@@ -28,6 +29,7 @@ export const categorySlugs: CategorySlug[] = [
   "instruments",
   "food",
   "services",
+  "businesses-for-sale",
   "other",
 ];
 

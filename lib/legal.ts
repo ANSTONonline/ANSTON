@@ -3,7 +3,7 @@
 // in other languages show a short note saying so (see i18n dictionaries).
 // When anything here changes, update EFFECTIVE_DATE.
 
-export const EFFECTIVE_DATE = "November 23, 2026";
+export const EFFECTIVE_DATE = "December 8, 2026";
 export const CONTACT_EMAIL = "support@myanston.com";
 
 export type LegalSection = { heading: string; paragraphs?: string[]; bullets?: string[]; after?: string[] };
@@ -158,6 +158,9 @@ export const termsOfService: LegalDoc = {
         "The price and terms you set are real, and you will honor them.",
         "It follows the law where you and the buyer are, and these Terms.",
         "For services that need a license (for example drivers or childcare), you hold every license, permit and insurance the law requires where you work.",
+        "Vehicles: the details you give (year, make, model, mileage, title status and VIN) are true, and the title is in your name or you can pay off any lien at the sale. When you sell, you give the buyer everything the law requires to transfer ownership (in Texas, the signed title with the odometer reading and a signed Application for Texas Title, Form 130-U).",
+        "Homes and apartments: you own the property or are allowed to sell or rent it, your listing follows fair housing laws (it describes the property, not who may live there, and states no preference based on race, color, religion, sex, disability, familial status or national origin), and you give buyers the disclosures the law requires, such as the Texas seller's disclosure notice.",
+        "Businesses for sale: you own the business or are allowed to sell it, and the revenue, cash flow and other figures you give are true to the best of your knowledge.",
         "For homemade food, you follow your local food laws (in Texas, the cottage food rules, including labeling and the items allowed). Homemade food is not inspected by Anston or, in many places, by any health department. Buyers eat it at their own risk, and sellers are fully responsible for its safety, ingredients and allergen information.",
       ],
     },
@@ -185,13 +188,14 @@ export const termsOfService: LegalDoc = {
         "Offers: when a seller accepts your offer, you have both agreed to the deal at that price.",
         "Refunds: every listing shows whether the seller accepts refunds and for how long, or that all sales are final. Sellers must honor the refund policy shown on their listing, and buyers should read it before buying, bidding or booking. Refunds required by law apply either way.",
         "Rentals and bookings: a request becomes an agreement when the seller confirms it. Renters must return items on time and in the same condition, apart from normal wear. Sellers may ask for the security deposit shown on the listing. Any cancellation, damage or late-return terms are between renter and owner and should be agreed in messages before confirming.",
+        "Vehicles, homes and businesses for sale are not paid through Anston. Buyers contact the seller, and the sale is arranged and completed directly between them (for example at the county tax office, a title company, or with an attorney or escrow service). Anston is not a party to these sales, does not hold the money, and does not check titles, deeds, inspections or financial records. Rentals of vehicles and homes booked through Anston follow the rental terms above.",
         "If a deal falls through, work it out with the other user first. You can report a user or listing to us, and we may step in to keep the marketplace safe, but we are not required to resolve disputes between users.",
       ],
     },
     {
       heading: "6. Fees",
       paragraphs: [
-        "Listing on Anston is free, and Anston charges sellers no selling fee. When a sale is paid through Anston checkout, the seller receives the item price plus any shipping they charged, minus the card processing fee on their share (in the US, currently 2.9% + 30¢ per card payment, set by Stripe), minus any boost fee they chose, and minus the cost of any shipping label they buy through Anston (labels are provided by Shippo and the carriers, at the price shown before buying). If we add fees in the future, we will show them clearly before you list or buy, and they will not apply to deals completed before the change.",
+        "Listing on Anston is free, and Anston charges sellers no selling fee. Vehicles, homes and businesses sold directly between users carry no Anston fee. When a sale is paid through Anston checkout, the seller receives the item price plus any shipping they charged, minus the card processing fee on their share (in the US, currently 2.9% + 30¢ per card payment, set by Stripe), minus any boost fee they chose, and minus the cost of any shipping label they buy through Anston (labels are provided by Shippo and the carriers, at the price shown before buying). If we add fees in the future, we will show them clearly before you list or buy, and they will not apply to deals completed before the change.",
         "Prices shown to buyers for items bought through Anston checkout include Anston's service fee, which is based on the seller's price: 7% for items under 50.00, 5% from 50.00 to 500.00, and 3% above 500.00 (in the listing's currency). The price you see is the price you pay for the item; shipping (if any) and any taxes are shown before you pay. Sellers set and receive their own price, and the fee goes to Anston.",
         "Boosting is optional. If you boost a listing, it is shown higher in Featured Listings and marked \"Sponsored\", and you agree to pay Anston the percentage you chose of the item's final price (not including shipping or tax) if it sells or is booked through Anston checkout. The boost fee is taken from your payout. Boosting changes where a listing is shown, not whether it sells, and we may limit or remove boosts on listings that break these Terms.",
       ],
