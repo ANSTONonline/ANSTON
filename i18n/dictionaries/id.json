@@ -40,7 +40,8 @@
     "more": "Lainnya",
     "food": "Makanan",
     "instruments": "Alat musik",
-    "other": "Lainnya"
+    "other": "Lainnya",
+    "businesses-for-sale": "Bisnis dijual"
   },
   "featured": {
     "title": "Iklan pilihan",
@@ -910,5 +911,179 @@
     "body": "Dapatkan pemberitahuan pesan, penawaran, tawaran lelang, dan pesanan baru.",
     "turnOn": "Aktifkan",
     "notNow": "Nanti saja"
+  },
+  "details": {
+    "title": "Detail",
+    "choose": "Pilih…",
+    "yes": "Ya",
+    "no": "Tidak",
+    "labels": {
+      "vehicle_type": "Jenis kendaraan",
+      "year": "Tahun",
+      "make": "Merek",
+      "model": "Model",
+      "trim": "Tipe",
+      "mileage": "Jarak tempuh (odometer, mil)",
+      "vin": "Nomor VIN",
+      "title_status": "Surat kepemilikan",
+      "transmission": "Transmisi",
+      "fuel": "Bahan bakar",
+      "drivetrain": "Penggerak",
+      "exterior_color": "Warna",
+      "owners": "Pemilik sebelumnya",
+      "property_type": "Jenis properti",
+      "bedrooms": "Kamar tidur",
+      "bathrooms": "Kamar mandi",
+      "square_feet": "Luas (kaki persegi)",
+      "lot_acres": "Luas tanah (acre)",
+      "year_built": "Tahun dibangun",
+      "parking": "Parkir",
+      "laundry": "Cuci pakaian",
+      "furnished": "Berperabot",
+      "hoa_monthly": "Iuran HOA per bulan",
+      "available_from": "Tersedia mulai",
+      "lease_length": "Lama sewa",
+      "pets": "Hewan peliharaan",
+      "utilities": "Utilitas termasuk",
+      "industry": "Industri",
+      "established_year": "Tahun berdiri",
+      "annual_revenue": "Pendapatan tahunan",
+      "cash_flow": "Arus kas tahunan (penghasilan pemilik)",
+      "employees": "Karyawan",
+      "real_estate": "Bangunan",
+      "inventory_included": "Termasuk stok",
+      "equipment_included": "Termasuk peralatan dan perlengkapan",
+      "seller_financing": "Ada pembiayaan dari penjual",
+      "reason": "Alasan menjual",
+      "brand": "Merek",
+      "size": "Ukuran",
+      "metal": "Logam"
+    },
+    "hints": {
+      "vin": "17 karakter, di dasbor atau pintu pengemudi. Pembeli memakainya untuk mengecek riwayat mobil.",
+      "cash_flow": "Laba sebelum pajak, ditambah yang dibayarkan pemilik untuk dirinya sendiri.",
+      "pets": "Hewan pemandu dan pendamping tetap harus diizinkan."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Mobil",
+        "truck": "Pikap",
+        "suv": "SUV",
+        "van": "Van",
+        "motorcycle": "Sepeda motor",
+        "rv": "RV atau karavan",
+        "boat": "Perahu",
+        "trailer": "Trailer",
+        "other": "Lainnya"
+      },
+      "title_status": {
+        "clean": "Surat bersih",
+        "rebuilt": "Surat rekondisi (rebuilt)",
+        "salvage": "Surat salvage",
+        "lien": "Masih kredit",
+        "no_title": "Tanpa surat"
+      },
+      "transmission": {
+        "automatic": "Otomatis",
+        "manual": "Manual",
+        "other": "Lainnya"
+      },
+      "fuel": {
+        "gasoline": "Bensin",
+        "diesel": "Diesel",
+        "hybrid": "Hibrida",
+        "electric": "Listrik",
+        "other": "Lainnya"
+      },
+      "drivetrain": {
+        "fwd": "Penggerak roda depan",
+        "rwd": "Penggerak roda belakang",
+        "awd": "Penggerak semua roda",
+        "4wd": "Penggerak 4 roda"
+      },
+      "property_type": {
+        "house": "Rumah",
+        "apartment": "Apartemen",
+        "condo": "Kondominium",
+        "townhouse": "Rumah deret",
+        "room": "Kamar",
+        "mobile_home": "Rumah mobil",
+        "land": "Tanah",
+        "commercial": "Komersial"
+      },
+      "parking": {
+        "garage": "Garasi",
+        "carport": "Carport",
+        "driveway": "Jalan masuk pribadi",
+        "street": "Di jalan",
+        "none": "Tidak ada"
+      },
+      "laundry": {
+        "in_unit": "Di dalam unit",
+        "hookups": "Sambungan mesin cuci dan pengering",
+        "on_site": "Di gedung",
+        "none": "Tidak ada"
+      },
+      "lease_length": {
+        "month_to_month": "Bulanan",
+        "6_months": "6 bulan",
+        "12_months": "12 bulan",
+        "flexible": "Fleksibel"
+      },
+      "pets": {
+        "allowed": "Boleh hewan peliharaan",
+        "cats_only": "Hanya kucing",
+        "dogs_only": "Hanya anjing",
+        "none": "Tanpa hewan peliharaan"
+      },
+      "real_estate": {
+        "included": "Termasuk bangunan",
+        "leased": "Sewa",
+        "none": "Tanpa bangunan (online atau keliling)"
+      },
+      "industry": {
+        "food": "Makanan dan restoran",
+        "retail": "Ritel",
+        "beauty": "Kecantikan dan salon",
+        "health": "Kesehatan dan kebugaran",
+        "home": "Jasa rumah tangga",
+        "auto": "Otomotif",
+        "professional": "Jasa profesional",
+        "events": "Acara",
+        "education": "Pendidikan dan penitipan anak",
+        "pets": "Hewan peliharaan",
+        "online": "Bisnis online",
+        "other": "Lainnya"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "Surat kepemilikan atas nama saya (atau saya punya rincian pelunasan kredit), dan saya akan memberi pembeli surat yang sudah ditandatangani dengan angka odometer serta Formulir 130-U yang ditandatangani.",
+      "confirm_fair_housing": "Iklan saya mematuhi hukum perumahan yang adil: menggambarkan rumahnya, bukan siapa yang harus tinggal (tanpa preferensi ras, warna kulit, agama, jenis kelamin, disabilitas, anak atau keluarga, atau asal negara).",
+      "confirm_home_owner": "Saya pemilik properti ini atau punya izin tertulis dari pemilik untuk menjualnya, dan saya akan memberi pembeli pernyataan pengungkapan penjual yang diwajibkan hukum.",
+      "confirm_business_owner": "Saya pemilik bisnis ini atau berhak menjualnya, dan angka di atas benar sejauh yang saya tahu.",
+      "confirm_authentic": "Barang bermerek ini asli, bukan tiruan atau palsu."
+    },
+    "contactOnlyNote": "Pembeli akan mengirim pesan untuk mengatur penjualan. Mobil, rumah, dan bisnis tidak dibayar lewat Anston, jadi tidak ada biaya. Sewa tetap dipesan dan dibayar lewat Anston.",
+    "contactTitle": "Tertarik? Kirim pesan ke penjual",
+    "contactNote": "Mobil, rumah, dan bisnis dijual langsung antara kamu dan penjual. Tidak ada pembayaran online dan tidak ada biaya Anston.",
+    "guide": {
+      "vehicles": "Sebelum membayar: lihat kendaraannya langsung, pastikan VIN sama dengan surat kepemilikan, dan cek riwayatnya. Di Texas, penjual menandatangani surat dengan angka odometer dan Formulir 130-U, lalu kamu balik nama di kantor pajak county dalam 30 hari.",
+      "homes": "Membeli rumah: selesaikan lewat perusahaan title atau pengacara properti, minta pernyataan pengungkapan penjual, dan lakukan inspeksi. Menyewa: lihat tempatnya langsung dan baca kontrak sewa sebelum membayar apa pun.",
+      "businesses-for-sale": "Sebelum membeli: minta laporan pajak dan rekening koran untuk mengecek angkanya, lalu selesaikan lewat pengacara bisnis atau layanan escrow."
+    },
+    "safety": "Jangan pernah transfer uang, mengirim kartu hadiah, atau membayar uang muka kepada orang yang belum kamu temui, untuk barang yang belum kamu lihat.",
+    "filters": {
+      "title": "Detail",
+      "make": "Merek",
+      "yearFrom": "Tahun mulai",
+      "maxMileage": "Jarak tempuh maks.",
+      "propertyType": "Jenis properti",
+      "bedrooms": "Kamar tidur",
+      "any": "Semua",
+      "apply": "Terapkan"
+    },
+    "errorField": "Mohon periksa: {field}.",
+    "errorConfirm": "Centang kotak untuk konfirmasi sebelum memasang iklan.",
+    "businessPageOption": "Tambahkan bisnismu (halaman bisnis)"
   }
 }

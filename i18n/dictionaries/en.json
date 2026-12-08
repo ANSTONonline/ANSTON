@@ -40,7 +40,8 @@
     "more": "More",
     "food": "Food",
     "instruments": "Instruments",
-    "other": "Other"
+    "other": "Other",
+    "businesses-for-sale": "Businesses for sale"
   },
   "featured": {
     "title": "Featured Listings",
@@ -910,5 +911,179 @@
     "body": "Get notified about new messages, offers, bids and orders.",
     "turnOn": "Turn on",
     "notNow": "Not now"
+  },
+  "details": {
+    "title": "Details",
+    "choose": "Choose…",
+    "yes": "Yes",
+    "no": "No",
+    "labels": {
+      "vehicle_type": "Vehicle type",
+      "year": "Year",
+      "make": "Make",
+      "model": "Model",
+      "trim": "Trim",
+      "mileage": "Mileage (odometer)",
+      "vin": "VIN",
+      "title_status": "Title",
+      "transmission": "Transmission",
+      "fuel": "Fuel",
+      "drivetrain": "Drivetrain",
+      "exterior_color": "Color",
+      "owners": "Previous owners",
+      "property_type": "Property type",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "square_feet": "Square feet",
+      "lot_acres": "Lot size (acres)",
+      "year_built": "Year built",
+      "parking": "Parking",
+      "laundry": "Laundry",
+      "furnished": "Furnished",
+      "hoa_monthly": "HOA fee per month",
+      "available_from": "Available from",
+      "lease_length": "Lease length",
+      "pets": "Pets",
+      "utilities": "Utilities included",
+      "industry": "Industry",
+      "established_year": "Year established",
+      "annual_revenue": "Yearly revenue",
+      "cash_flow": "Yearly cash flow (owner's earnings)",
+      "employees": "Employees",
+      "real_estate": "Building",
+      "inventory_included": "Inventory included",
+      "equipment_included": "Equipment and fixtures included",
+      "seller_financing": "Seller financing available",
+      "reason": "Reason for selling",
+      "brand": "Brand",
+      "size": "Size",
+      "metal": "Metal"
+    },
+    "hints": {
+      "vin": "17 characters, on the dashboard or the driver's door. Buyers use it to check the car's history.",
+      "cash_flow": "Profit before taxes, plus what the owner pays themselves.",
+      "pets": "Service and assistance animals must be allowed either way."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Car",
+        "truck": "Truck",
+        "suv": "SUV",
+        "van": "Van",
+        "motorcycle": "Motorcycle",
+        "rv": "RV or camper",
+        "boat": "Boat",
+        "trailer": "Trailer",
+        "other": "Other"
+      },
+      "title_status": {
+        "clean": "Clean title",
+        "rebuilt": "Rebuilt title",
+        "salvage": "Salvage title",
+        "lien": "Still paying it off (lien)",
+        "no_title": "No title"
+      },
+      "transmission": {
+        "automatic": "Automatic",
+        "manual": "Manual",
+        "other": "Other"
+      },
+      "fuel": {
+        "gasoline": "Gas",
+        "diesel": "Diesel",
+        "hybrid": "Hybrid",
+        "electric": "Electric",
+        "other": "Other"
+      },
+      "drivetrain": {
+        "fwd": "Front-wheel drive",
+        "rwd": "Rear-wheel drive",
+        "awd": "All-wheel drive",
+        "4wd": "4-wheel drive"
+      },
+      "property_type": {
+        "house": "House",
+        "apartment": "Apartment",
+        "condo": "Condo",
+        "townhouse": "Townhouse",
+        "room": "Room",
+        "mobile_home": "Mobile home",
+        "land": "Land",
+        "commercial": "Commercial"
+      },
+      "parking": {
+        "garage": "Garage",
+        "carport": "Carport",
+        "driveway": "Driveway",
+        "street": "Street",
+        "none": "None"
+      },
+      "laundry": {
+        "in_unit": "In unit",
+        "hookups": "Washer and dryer hookups",
+        "on_site": "On site",
+        "none": "None"
+      },
+      "lease_length": {
+        "month_to_month": "Month to month",
+        "6_months": "6 months",
+        "12_months": "12 months",
+        "flexible": "Flexible"
+      },
+      "pets": {
+        "allowed": "Pets allowed",
+        "cats_only": "Cats only",
+        "dogs_only": "Dogs only",
+        "none": "No pets"
+      },
+      "real_estate": {
+        "included": "Building included",
+        "leased": "Leased",
+        "none": "No building (online or mobile)"
+      },
+      "industry": {
+        "food": "Food and restaurants",
+        "retail": "Retail",
+        "beauty": "Beauty and salons",
+        "health": "Health and fitness",
+        "home": "Home services",
+        "auto": "Automotive",
+        "professional": "Professional services",
+        "events": "Events",
+        "education": "Education and childcare",
+        "pets": "Pets",
+        "online": "Online business",
+        "other": "Other"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "I have the title in my name (or my lender's payoff details), and I'll give the buyer the signed title with the odometer reading and a signed Form 130-U.",
+      "confirm_fair_housing": "My listing follows fair housing law: it describes the home, not who should live there (no preferences about race, color, religion, sex, disability, children or family, or national origin).",
+      "confirm_home_owner": "I own this property or have the owner's written permission to sell it, and I'll give the buyer the seller's disclosure notice the law requires.",
+      "confirm_business_owner": "I own this business or am allowed to sell it, and the numbers above are true to the best of my knowledge.",
+      "confirm_authentic": "This branded item is genuine, not a replica or counterfeit."
+    },
+    "contactOnlyNote": "Buyers message you to arrange the sale. Cars, homes and businesses aren't paid through Anston, so there's no fee. Rentals still book and pay through Anston.",
+    "contactTitle": "Interested? Message the seller",
+    "contactNote": "Cars, homes and businesses are sold directly between you and the seller. There's no checkout and no Anston fee.",
+    "guide": {
+      "vehicles": "Before you pay: see the vehicle in person, check that the VIN matches the title, and look up its history. In Texas, the seller signs the title over with the odometer reading and signs Form 130-U, and you title it at the county tax office within 30 days.",
+      "homes": "Buying a home: close through a title company or real estate attorney, ask for the seller's disclosure notice, and get an inspection. Renting: see the place in person and read the lease before you pay anything.",
+      "businesses-for-sale": "Before you buy: ask for tax returns and bank statements to check the numbers, and close with a business attorney or an escrow service."
+    },
+    "safety": "Never wire money, send gift cards or pay a deposit to someone you haven't met, for something you haven't seen.",
+    "filters": {
+      "title": "Details",
+      "make": "Make",
+      "yearFrom": "Year from",
+      "maxMileage": "Max mileage",
+      "propertyType": "Property type",
+      "bedrooms": "Bedrooms",
+      "any": "Any",
+      "apply": "Apply"
+    },
+    "errorField": "Please check: {field}.",
+    "errorConfirm": "Please tick the box to confirm before publishing.",
+    "businessPageOption": "List your business (business page)"
   }
 }

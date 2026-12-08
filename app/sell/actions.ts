@@ -1,5 +1,6 @@
 "use server";
 
+import { canShip, isContactOnly, readDetails, uiSlugOf } from "@/lib/listing-details";
 import { notFound, redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { getLocale } from "@/i18n/server";
@@ -24,9 +25,12 @@ export type SellErrorCode =
   | "refund"
   | "availability"
   | "rentalDates"
+  | "details"
+  | "confirm"
   | "generic";
 
-export type SellState = { error?: SellErrorCode; values?: Record<string, string> };
+// `field`: which detail was wrong (for "details" / "confirm").
+export type SellState = { error?: SellErrorCode; field?: string; values?: Record<string, string> };
 
 const text = (fd: FormData, key: string) => String(fd.get(key) ?? "").trim();
 const checked = (fd: FormData, key: string) => fd.get(key) === "on";
@@ -124,12 +128,15 @@ async function readListingForm(
   fd: FormData,
   userId: string,
   existingAuctionEnd: string | null,
-): Promise<{ error: SellErrorCode } | ParsedListing> {
+): Promise<{ error: SellErrorCode; field?: string } | ParsedListing> {
   const locale = await getLocale();
   const categories = await getCategories(locale);
   const category = categories.find((c) => String(c.id) === text(fd, "category"));
   if (!category || category.slug === "services") return { error: "category" };
   const isFood = category.slug === "food";
+  const parentSlug = categories.find((c) => c.id === category.parentId)?.slug ?? null;
+  const ui = uiSlugOf(category.slug, parentSlug);
+  const contactOnly = isContactOnly(ui);
 
   const title = text(fd, "title");
   if (title.length < 3 || title.length > 140) return { error: "title" };
@@ -173,7 +180,7 @@ async function readListingForm(
   if (allowed("sale")) {
     const price = cents(text(fd, "sale_price"));
     if (!price) return { error: "price" };
-    modes.push({ ...emptyMode("sale"), price_cents: price, accepts_offers: checked(fd, "sale_offers") });
+    modes.push({ ...emptyMode("sale"), price_cents: price, accepts_offers: !contactOnly && checked(fd, "sale_offers") });
   }
   if (allowed("auction")) {
     const start = cents(text(fd, "auction_start"));
@@ -220,6 +227,17 @@ async function readListingForm(
     modes.push({ ...emptyMode("booking"), price_cents: price, session_minutes: minutes, availability, time_zone: tz });
   }
 
+  // The category's own details (mileage, bedrooms, revenue...) and promises.
+  const offered = modes.map((m) => m.mode).filter((m): m is "sale" | "rental" => m === "sale" || m === "rental");
+  if (ui) {
+    const values: Record<string, string> = {};
+    for (const [k, val] of fd.entries()) if (typeof val === "string") values[k] = val;
+    const details = readDetails(ui, offered, values);
+    if ("error" in details) return { error: details.error, field: details.field };
+    Object.assign(attributes, details.attributes);
+  }
+  const ships = canShip(ui) && checked(fd, "ships");
+
   return {
     fields: {
       category_id: category.id,
@@ -227,17 +245,17 @@ async function readListingForm(
       description,
       condition: category.allowedModes.includes("booking") || isFood ? "not_applicable" : condition,
       currency,
-      quantity: modes.some((m) => m.mode === "sale") ? quantity : 1,
+      quantity: modes.some((m) => m.mode === "sale") && !contactOnly ? quantity : 1,
       attributes,
       country_code: country,
       region: place.regionName,
       city: place.city,
       refund_policy: refund,
       refund_days: refund === "refundable" ? refundDays : null,
-      boost_bps: boostBps,
-      ships: checked(fd, "ships"),
-      shipping_cents: checked(fd, "ships") ? cents(text(fd, "shipping_price")) ?? 0 : 0,
-      local_pickup: checked(fd, "local_pickup"),
+      boost_bps: contactOnly ? 0 : boostBps,
+      ships,
+      shipping_cents: ships ? cents(text(fd, "shipping_price")) ?? 0 : 0,
+      local_pickup: canShip(ui) ? checked(fd, "local_pickup") : true,
     },
     modes,
     photos,
@@ -264,7 +282,7 @@ export async function createListing(_prev: SellState, fd: FormData): Promise<Sel
   if (profile?.is_suspended) return { error: "generic", values };
 
   const parsed = await readListingForm(fd, user.id, null);
-  if ("error" in parsed) return { error: parsed.error, values };
+  if ("error" in parsed) return { error: parsed.error, field: parsed.field, values };
   if (parsed.modes.length === 0) return { error: "modes", values };
 
   const { data: listing, error } = await supabase
@@ -323,7 +341,7 @@ export async function updateListing(listingId: string, _prev: SellState, fd: For
   const auctionLocked = Boolean(existingAuction && (bidCount ?? 0) > 0);
 
   const parsed = await readListingForm(fd, user.id, existingAuction?.ends_at ?? null);
-  if ("error" in parsed) return { error: parsed.error, values };
+  if ("error" in parsed) return { error: parsed.error, field: parsed.field, values };
 
   // A locked auction stays exactly as it is.
   let modes = parsed.modes;

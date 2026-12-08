@@ -40,7 +40,8 @@
     "more": "더 보기",
     "food": "음식",
     "instruments": "악기",
-    "other": "기타"
+    "other": "기타",
+    "businesses-for-sale": "사업체 매매"
   },
   "featured": {
     "title": "추천 상품",
@@ -910,5 +911,179 @@
     "body": "새 메시지, 가격 제안, 입찰, 주문 소식을 받아보세요.",
     "turnOn": "켜기",
     "notNow": "나중에"
+  },
+  "details": {
+    "title": "상세 정보",
+    "choose": "선택하세요…",
+    "yes": "예",
+    "no": "아니요",
+    "labels": {
+      "vehicle_type": "차량 종류",
+      "year": "연식",
+      "make": "제조사",
+      "model": "모델",
+      "trim": "트림",
+      "mileage": "주행거리 (계기판, 마일)",
+      "vin": "차대번호 (VIN)",
+      "title_status": "소유권 증서 (타이틀)",
+      "transmission": "변속기",
+      "fuel": "연료",
+      "drivetrain": "구동 방식",
+      "exterior_color": "색상",
+      "owners": "이전 소유자 수",
+      "property_type": "매물 종류",
+      "bedrooms": "침실",
+      "bathrooms": "욕실",
+      "square_feet": "면적 (제곱피트)",
+      "lot_acres": "대지 (에이커)",
+      "year_built": "건축 연도",
+      "parking": "주차",
+      "laundry": "세탁",
+      "furnished": "가구 포함",
+      "hoa_monthly": "월 관리비 (HOA)",
+      "available_from": "입주 가능일",
+      "lease_length": "임대 기간",
+      "pets": "반려동물",
+      "utilities": "포함된 공과금",
+      "industry": "업종",
+      "established_year": "설립 연도",
+      "annual_revenue": "연 매출",
+      "cash_flow": "연간 현금 흐름 (사업주 수익)",
+      "employees": "직원 수",
+      "real_estate": "사업장",
+      "inventory_included": "재고 포함",
+      "equipment_included": "장비 및 시설 포함",
+      "seller_financing": "판매자 할부 가능",
+      "reason": "매각 사유",
+      "brand": "브랜드",
+      "size": "사이즈",
+      "metal": "금속"
+    },
+    "hints": {
+      "vin": "17자리, 대시보드나 운전석 문에 있습니다. 구매자가 차량 이력을 확인할 때 사용합니다.",
+      "cash_flow": "세전 이익에 사업주가 자신에게 지급하는 금액을 더한 값.",
+      "pets": "보조견과 도우미 동물은 어떤 경우에도 허용해야 합니다."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "승용차",
+        "truck": "픽업트럭",
+        "suv": "SUV",
+        "van": "밴",
+        "motorcycle": "오토바이",
+        "rv": "캠핑카",
+        "boat": "보트",
+        "trailer": "트레일러",
+        "other": "기타"
+      },
+      "title_status": {
+        "clean": "클린 타이틀",
+        "rebuilt": "재건 타이틀 (rebuilt)",
+        "salvage": "폐차 판정 타이틀 (salvage)",
+        "lien": "아직 할부 중 (담보 설정)",
+        "no_title": "타이틀 없음"
+      },
+      "transmission": {
+        "automatic": "자동",
+        "manual": "수동",
+        "other": "기타"
+      },
+      "fuel": {
+        "gasoline": "휘발유",
+        "diesel": "디젤",
+        "hybrid": "하이브리드",
+        "electric": "전기",
+        "other": "기타"
+      },
+      "drivetrain": {
+        "fwd": "전륜구동",
+        "rwd": "후륜구동",
+        "awd": "상시 사륜구동 (AWD)",
+        "4wd": "사륜구동 (4WD)"
+      },
+      "property_type": {
+        "house": "단독주택",
+        "apartment": "아파트",
+        "condo": "콘도",
+        "townhouse": "타운하우스",
+        "room": "방",
+        "mobile_home": "이동식 주택",
+        "land": "토지",
+        "commercial": "상업용"
+      },
+      "parking": {
+        "garage": "차고",
+        "carport": "카포트",
+        "driveway": "전용 진입로",
+        "street": "노상",
+        "none": "없음"
+      },
+      "laundry": {
+        "in_unit": "집 안",
+        "hookups": "세탁기·건조기 연결구",
+        "on_site": "건물 내",
+        "none": "없음"
+      },
+      "lease_length": {
+        "month_to_month": "월 단위",
+        "6_months": "6개월",
+        "12_months": "12개월",
+        "flexible": "협의 가능"
+      },
+      "pets": {
+        "allowed": "반려동물 가능",
+        "cats_only": "고양이만",
+        "dogs_only": "강아지만",
+        "none": "반려동물 불가"
+      },
+      "real_estate": {
+        "included": "사업장 포함",
+        "leased": "임대",
+        "none": "사업장 없음 (온라인 또는 출장)"
+      },
+      "industry": {
+        "food": "음식·식당",
+        "retail": "소매",
+        "beauty": "뷰티·미용실",
+        "health": "건강·피트니스",
+        "home": "가사 서비스",
+        "auto": "자동차",
+        "professional": "전문 서비스",
+        "events": "이벤트",
+        "education": "교육·보육",
+        "pets": "반려동물",
+        "online": "온라인 사업",
+        "other": "기타"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "타이틀이 제 명의로 되어 있으며(또는 대출 상환 정보가 있으며), 구매자에게 주행거리를 기재해 서명한 타이틀과 서명한 130-U 양식을 드리겠습니다.",
+      "confirm_fair_housing": "제 매물은 공정 주거법을 따릅니다: 누가 살아야 하는지가 아니라 집을 설명합니다 (인종, 피부색, 종교, 성별, 장애, 자녀나 가족, 출신 국가에 대한 선호 없음).",
+      "confirm_home_owner": "저는 이 부동산의 소유자이거나 소유자의 서면 매각 허락을 받았으며, 법에서 요구하는 매도인 고지서를 구매자에게 드리겠습니다.",
+      "confirm_business_owner": "저는 이 사업체의 소유자이거나 매각 권한이 있으며, 위의 수치는 제가 아는 한 사실입니다.",
+      "confirm_authentic": "이 브랜드 제품은 정품이며, 가품이나 위조품이 아닙니다."
+    },
+    "contactOnlyNote": "구매자가 메시지로 거래를 조율합니다. 자동차, 주택, 사업체는 Anston으로 결제하지 않으므로 수수료가 없습니다. 임대는 계속 Anston에서 예약하고 결제합니다.",
+    "contactTitle": "관심 있으세요? 판매자에게 메시지 보내기",
+    "contactNote": "자동차, 주택, 사업체는 구매자와 판매자가 직접 거래합니다. 온라인 결제도 Anston 수수료도 없습니다.",
+    "guide": {
+      "vehicles": "결제 전: 차량을 직접 보고, VIN이 타이틀과 일치하는지 확인하고, 차량 이력을 조회하세요. 텍사스에서는 판매자가 주행거리를 기재해 타이틀과 130-U 양식에 서명하고, 구매자는 30일 안에 카운티 세무서에서 명의를 이전합니다.",
+      "homes": "주택 구매: 타이틀 회사나 부동산 변호사를 통해 거래를 마무리하고, 매도인 고지서를 요청하고, 주택 점검을 받으세요. 임대: 직접 집을 보고, 돈을 내기 전에 임대 계약서를 읽으세요.",
+      "businesses-for-sale": "구매 전: 수치를 확인하기 위해 세금 신고서와 은행 거래 내역을 요청하고, 기업 전문 변호사나 에스크로 서비스를 통해 거래하세요."
+    },
+    "safety": "만나지 않은 사람에게, 보지 않은 물건을 위해 송금하거나 기프트 카드를 보내거나 계약금을 내지 마세요.",
+    "filters": {
+      "title": "상세 정보",
+      "make": "제조사",
+      "yearFrom": "최소 연식",
+      "maxMileage": "최대 주행거리",
+      "propertyType": "매물 종류",
+      "bedrooms": "침실",
+      "any": "전체",
+      "apply": "적용"
+    },
+    "errorField": "확인해 주세요: {field}.",
+    "errorConfirm": "게시하기 전에 확인란에 체크해 주세요.",
+    "businessPageOption": "내 사업체 등록 (사업체 페이지)"
   }
 }

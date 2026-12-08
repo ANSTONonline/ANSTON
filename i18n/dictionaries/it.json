@@ -40,7 +40,8 @@
     "more": "Altro",
     "food": "Cibo",
     "instruments": "Strumenti",
-    "other": "Altro"
+    "other": "Altro",
+    "businesses-for-sale": "Attività in vendita"
   },
   "featured": {
     "title": "Annunci in evidenza",
@@ -910,5 +911,179 @@
     "body": "Ricevi avvisi su nuovi messaggi, offerte, puntate e ordini.",
     "turnOn": "Attiva",
     "notNow": "Non ora"
+  },
+  "details": {
+    "title": "Dettagli",
+    "choose": "Scegli…",
+    "yes": "Sì",
+    "no": "No",
+    "labels": {
+      "vehicle_type": "Tipo di veicolo",
+      "year": "Anno",
+      "make": "Marca",
+      "model": "Modello",
+      "trim": "Allestimento",
+      "mileage": "Chilometraggio (contachilometri, in miglia)",
+      "vin": "Numero VIN",
+      "title_status": "Documento di proprietà",
+      "transmission": "Cambio",
+      "fuel": "Alimentazione",
+      "drivetrain": "Trazione",
+      "exterior_color": "Colore",
+      "owners": "Proprietari precedenti",
+      "property_type": "Tipo di immobile",
+      "bedrooms": "Camere da letto",
+      "bathrooms": "Bagni",
+      "square_feet": "Superficie (piedi quadrati)",
+      "lot_acres": "Terreno (acri)",
+      "year_built": "Anno di costruzione",
+      "parking": "Parcheggio",
+      "laundry": "Lavanderia",
+      "furnished": "Arredato",
+      "hoa_monthly": "Spese condominiali al mese",
+      "available_from": "Disponibile dal",
+      "lease_length": "Durata del contratto",
+      "pets": "Animali",
+      "utilities": "Utenze incluse",
+      "industry": "Settore",
+      "established_year": "Anno di fondazione",
+      "annual_revenue": "Fatturato annuo",
+      "cash_flow": "Flusso di cassa annuo (guadagni del titolare)",
+      "employees": "Dipendenti",
+      "real_estate": "Locale",
+      "inventory_included": "Magazzino incluso",
+      "equipment_included": "Attrezzature e arredi inclusi",
+      "seller_financing": "Finanziamento dal venditore",
+      "reason": "Motivo della vendita",
+      "brand": "Marca",
+      "size": "Taglia",
+      "metal": "Metallo"
+    },
+    "hints": {
+      "vin": "17 caratteri, sul cruscotto o sulla portiera del conducente. Gli acquirenti lo usano per verificare la storia dell'auto.",
+      "cash_flow": "Utile prima delle tasse, più quanto il titolare paga a sé stesso.",
+      "pets": "Gli animali di servizio e di assistenza vanno ammessi in ogni caso."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Auto",
+        "truck": "Pick-up",
+        "suv": "SUV",
+        "van": "Furgone",
+        "motorcycle": "Moto",
+        "rv": "Camper",
+        "boat": "Barca",
+        "trailer": "Rimorchio",
+        "other": "Altro"
+      },
+      "title_status": {
+        "clean": "Documento pulito",
+        "rebuilt": "Documento di veicolo ricostruito",
+        "salvage": "Documento di veicolo incidentato (salvage)",
+        "lien": "Ancora in pagamento (ipoteca)",
+        "no_title": "Senza documento"
+      },
+      "transmission": {
+        "automatic": "Automatico",
+        "manual": "Manuale",
+        "other": "Altro"
+      },
+      "fuel": {
+        "gasoline": "Benzina",
+        "diesel": "Diesel",
+        "hybrid": "Ibrida",
+        "electric": "Elettrica",
+        "other": "Altro"
+      },
+      "drivetrain": {
+        "fwd": "Trazione anteriore",
+        "rwd": "Trazione posteriore",
+        "awd": "Trazione integrale",
+        "4wd": "4x4"
+      },
+      "property_type": {
+        "house": "Casa",
+        "apartment": "Appartamento",
+        "condo": "Condominio",
+        "townhouse": "Villetta a schiera",
+        "room": "Stanza",
+        "mobile_home": "Casa mobile",
+        "land": "Terreno",
+        "commercial": "Commerciale"
+      },
+      "parking": {
+        "garage": "Garage",
+        "carport": "Posto auto coperto",
+        "driveway": "Vialetto privato",
+        "street": "In strada",
+        "none": "Nessuno"
+      },
+      "laundry": {
+        "in_unit": "Nell'appartamento",
+        "hookups": "Attacchi per lavatrice e asciugatrice",
+        "on_site": "Nell'edificio",
+        "none": "Nessuna"
+      },
+      "lease_length": {
+        "month_to_month": "Mese per mese",
+        "6_months": "6 mesi",
+        "12_months": "12 mesi",
+        "flexible": "Flessibile"
+      },
+      "pets": {
+        "allowed": "Animali ammessi",
+        "cats_only": "Solo gatti",
+        "dogs_only": "Solo cani",
+        "none": "Niente animali"
+      },
+      "real_estate": {
+        "included": "Locale incluso",
+        "leased": "In affitto",
+        "none": "Nessun locale (online o itinerante)"
+      },
+      "industry": {
+        "food": "Cibo e ristorazione",
+        "retail": "Commercio al dettaglio",
+        "beauty": "Bellezza e saloni",
+        "health": "Salute e fitness",
+        "home": "Servizi per la casa",
+        "auto": "Automotive",
+        "professional": "Servizi professionali",
+        "events": "Eventi",
+        "education": "Istruzione e infanzia",
+        "pets": "Animali",
+        "online": "Attività online",
+        "other": "Altro"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "Il documento è a mio nome (o ho i dati per estinguere il finanziamento), e consegnerò all'acquirente il documento firmato con il chilometraggio e il Modulo 130-U firmato.",
+      "confirm_fair_housing": "Il mio annuncio rispetta la legge sull'equità abitativa: descrive l'immobile, non chi dovrebbe viverci (nessuna preferenza su razza, colore, religione, sesso, disabilità, figli o famiglia, o origine nazionale).",
+      "confirm_home_owner": "Sono proprietario di questo immobile o ho il permesso scritto del proprietario per venderlo, e consegnerò all'acquirente la dichiarazione del venditore richiesta dalla legge.",
+      "confirm_business_owner": "Sono titolare di questa attività o autorizzato a venderla, e i numeri sopra sono veri per quanto ne so.",
+      "confirm_authentic": "Questo articolo di marca è originale, non una replica né un falso."
+    },
+    "contactOnlyNote": "Gli acquirenti ti scrivono per accordarsi sulla vendita. Auto, case e attività non si pagano tramite Anston, quindi non ci sono commissioni. Gli affitti si prenotano e pagano ancora su Anston.",
+    "contactTitle": "Ti interessa? Scrivi al venditore",
+    "contactNote": "Auto, case e attività si vendono direttamente tra te e il venditore. Nessun pagamento online e nessuna commissione Anston.",
+    "guide": {
+      "vehicles": "Prima di pagare: guarda il veicolo di persona, controlla che il VIN corrisponda al documento e verifica la storia. In Texas il venditore firma il documento con il chilometraggio e il Modulo 130-U, e tu fai il passaggio all'ufficio fiscale della contea entro 30 giorni.",
+      "homes": "Comprare casa: chiudi tramite una società di titoli o un avvocato immobiliare, chiedi la dichiarazione del venditore e fai un'ispezione. Affittare: visita la casa e leggi il contratto prima di pagare qualsiasi cosa.",
+      "businesses-for-sale": "Prima di comprare: chiedi dichiarazioni dei redditi ed estratti conto per verificare i numeri, e chiudi con un avvocato d'affari o un servizio di deposito a garanzia (escrow)."
+    },
+    "safety": "Non inviare mai bonifici, carte regalo o caparre a qualcuno che non hai incontrato, per qualcosa che non hai visto.",
+    "filters": {
+      "title": "Dettagli",
+      "make": "Marca",
+      "yearFrom": "Anno da",
+      "maxMileage": "Chilometraggio max.",
+      "propertyType": "Tipo di immobile",
+      "bedrooms": "Camere",
+      "any": "Qualsiasi",
+      "apply": "Applica"
+    },
+    "errorField": "Controlla: {field}.",
+    "errorConfirm": "Spunta la casella per confermare prima di pubblicare.",
+    "businessPageOption": "Aggiungi la tua attività (pagina attività)"
   }
 }

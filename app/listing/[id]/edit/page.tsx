@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { WEEKDAYS, readAvailability, timeFromMinutes } from "@/lib/availability";
 import { getDictionary, getLocale } from "@/i18n/server";
 import { getCategories, photoUrl } from "@/lib/catalog";
+import { detailValues, uiSlugOf } from "@/lib/listing-details";
 import { requireMember } from "@/lib/member";
 import { allCountryCodes, regionCodeFor } from "@/lib/places";
 import ListingForm, { type EditingListing } from "../../../sell/listing-form";
@@ -94,6 +95,11 @@ export default async function EditListingPage({ params }: { params: Promise<{ id
     food_rules: "on",
     license_confirm: "on",
   };
+  // Car, home, business... details (and the promises they ticked).
+  const categories = await getCategories(locale);
+  const parent = categories.find((c) => c.id === categories.find((x) => x.id === listing.category_id)?.parentId);
+  const ui = uiSlugOf(categories.find((c) => c.id === listing.category_id)?.slug, parent?.slug ?? null);
+  if (ui) Object.assign(values, detailValues(ui, attributes));
   // Weekly hours for services (older listings have none, so the form shows the defaults).
   const hours = readAvailability(booking?.availability);
   if (booking && hours) {
@@ -126,7 +132,8 @@ export default async function EditListingPage({ params }: { params: Promise<{ id
       <h1 className="text-3xl font-bold mb-8 text-center">{t.sell.editTitle}</h1>
       <ListingForm
         text={t.sell}
-        categories={await getCategories(locale)}
+        categories={categories}
+        details={t.details}
         userId={user.id}
         locale={locale}
         countryCodes={allCountryCodes()}

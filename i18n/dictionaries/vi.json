@@ -40,7 +40,8 @@
     "more": "Thêm",
     "food": "Đồ ăn",
     "instruments": "Nhạc cụ",
-    "other": "Khác"
+    "other": "Khác",
+    "businesses-for-sale": "Sang nhượng kinh doanh"
   },
   "featured": {
     "title": "Tin đăng nổi bật",
@@ -910,5 +911,179 @@
     "body": "Nhận thông báo về tin nhắn, đề nghị giá, lượt đấu giá và đơn hàng mới.",
     "turnOn": "Bật",
     "notNow": "Để sau"
+  },
+  "details": {
+    "title": "Chi tiết",
+    "choose": "Chọn…",
+    "yes": "Có",
+    "no": "Không",
+    "labels": {
+      "vehicle_type": "Loại xe",
+      "year": "Năm sản xuất",
+      "make": "Hãng",
+      "model": "Dòng xe",
+      "trim": "Phiên bản",
+      "mileage": "Số dặm đã đi (đồng hồ)",
+      "vin": "Số khung (VIN)",
+      "title_status": "Giấy chủ quyền (title)",
+      "transmission": "Hộp số",
+      "fuel": "Nhiên liệu",
+      "drivetrain": "Hệ dẫn động",
+      "exterior_color": "Màu",
+      "owners": "Số chủ trước",
+      "property_type": "Loại nhà đất",
+      "bedrooms": "Phòng ngủ",
+      "bathrooms": "Phòng tắm",
+      "square_feet": "Diện tích (feet vuông)",
+      "lot_acres": "Diện tích đất (mẫu Anh)",
+      "year_built": "Năm xây",
+      "parking": "Chỗ đậu xe",
+      "laundry": "Giặt giũ",
+      "furnished": "Có nội thất",
+      "hoa_monthly": "Phí HOA mỗi tháng",
+      "available_from": "Có thể vào ở từ",
+      "lease_length": "Thời hạn thuê",
+      "pets": "Thú cưng",
+      "utilities": "Điện nước đã bao gồm",
+      "industry": "Ngành nghề",
+      "established_year": "Năm thành lập",
+      "annual_revenue": "Doanh thu hằng năm",
+      "cash_flow": "Dòng tiền hằng năm (thu nhập của chủ)",
+      "employees": "Nhân viên",
+      "real_estate": "Mặt bằng",
+      "inventory_included": "Bao gồm hàng tồn",
+      "equipment_included": "Bao gồm thiết bị và nội thất",
+      "seller_financing": "Người bán cho trả góp",
+      "reason": "Lý do bán",
+      "brand": "Thương hiệu",
+      "size": "Kích cỡ",
+      "metal": "Kim loại"
+    },
+    "hints": {
+      "vin": "17 ký tự, trên bảng điều khiển hoặc cửa tài xế. Người mua dùng để kiểm tra lịch sử xe.",
+      "cash_flow": "Lợi nhuận trước thuế, cộng với số tiền chủ trả cho chính mình.",
+      "pets": "Động vật phục vụ và hỗ trợ phải luôn được cho phép."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Ô tô con",
+        "truck": "Xe bán tải",
+        "suv": "SUV",
+        "van": "Xe van",
+        "motorcycle": "Xe máy",
+        "rv": "Xe nhà di động",
+        "boat": "Thuyền",
+        "trailer": "Rơ-moóc",
+        "other": "Khác"
+      },
+      "title_status": {
+        "clean": "Giấy sạch",
+        "rebuilt": "Giấy xe đã phục hồi (rebuilt)",
+        "salvage": "Giấy xe tai nạn (salvage)",
+        "lien": "Còn đang trả góp",
+        "no_title": "Không có giấy"
+      },
+      "transmission": {
+        "automatic": "Tự động",
+        "manual": "Số sàn",
+        "other": "Khác"
+      },
+      "fuel": {
+        "gasoline": "Xăng",
+        "diesel": "Dầu diesel",
+        "hybrid": "Hybrid",
+        "electric": "Điện",
+        "other": "Khác"
+      },
+      "drivetrain": {
+        "fwd": "Dẫn động cầu trước",
+        "rwd": "Dẫn động cầu sau",
+        "awd": "Dẫn động bốn bánh toàn thời gian",
+        "4wd": "Hai cầu (4WD)"
+      },
+      "property_type": {
+        "house": "Nhà riêng",
+        "apartment": "Căn hộ",
+        "condo": "Căn hộ chung cư sở hữu",
+        "townhouse": "Nhà phố liền kề",
+        "room": "Phòng",
+        "mobile_home": "Nhà di động",
+        "land": "Đất",
+        "commercial": "Thương mại"
+      },
+      "parking": {
+        "garage": "Ga-ra",
+        "carport": "Mái che xe",
+        "driveway": "Lối xe riêng",
+        "street": "Trên đường",
+        "none": "Không có"
+      },
+      "laundry": {
+        "in_unit": "Trong căn hộ",
+        "hookups": "Có chỗ lắp máy giặt và máy sấy",
+        "on_site": "Trong tòa nhà",
+        "none": "Không có"
+      },
+      "lease_length": {
+        "month_to_month": "Theo tháng",
+        "6_months": "6 tháng",
+        "12_months": "12 tháng",
+        "flexible": "Linh hoạt"
+      },
+      "pets": {
+        "allowed": "Cho phép thú cưng",
+        "cats_only": "Chỉ mèo",
+        "dogs_only": "Chỉ chó",
+        "none": "Không thú cưng"
+      },
+      "real_estate": {
+        "included": "Bao gồm mặt bằng",
+        "leased": "Mặt bằng thuê",
+        "none": "Không có mặt bằng (trực tuyến hoặc lưu động)"
+      },
+      "industry": {
+        "food": "Ăn uống và nhà hàng",
+        "retail": "Bán lẻ",
+        "beauty": "Làm đẹp và tiệm salon",
+        "health": "Sức khỏe và thể hình",
+        "home": "Dịch vụ gia đình",
+        "auto": "Ô tô",
+        "professional": "Dịch vụ chuyên nghiệp",
+        "events": "Sự kiện",
+        "education": "Giáo dục và giữ trẻ",
+        "pets": "Thú cưng",
+        "online": "Kinh doanh trực tuyến",
+        "other": "Khác"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "Giấy chủ quyền đứng tên tôi (hoặc tôi có thông tin tất toán khoản vay), và tôi sẽ đưa người mua giấy đã ký kèm số đồng hồ và Mẫu 130-U đã ký.",
+      "confirm_fair_housing": "Tin đăng của tôi tuân thủ luật nhà ở công bằng: mô tả căn nhà, không phải ai nên ở (không ưu tiên theo chủng tộc, màu da, tôn giáo, giới tính, khuyết tật, con cái hay gia đình, hoặc nguồn gốc quốc gia).",
+      "confirm_home_owner": "Tôi là chủ bất động sản này hoặc có giấy phép bằng văn bản của chủ để bán, và tôi sẽ đưa người mua bản công bố của người bán theo luật định.",
+      "confirm_business_owner": "Tôi là chủ doanh nghiệp này hoặc có quyền bán, và các con số trên là đúng theo hiểu biết của tôi.",
+      "confirm_authentic": "Món hàng hiệu này là hàng thật, không phải hàng nhái hay hàng giả."
+    },
+    "contactOnlyNote": "Người mua sẽ nhắn tin để thỏa thuận. Xe, nhà và doanh nghiệp không thanh toán qua Anston nên không có phí. Cho thuê vẫn đặt và thanh toán qua Anston.",
+    "contactTitle": "Quan tâm? Nhắn tin cho người bán",
+    "contactNote": "Xe, nhà và doanh nghiệp được mua bán trực tiếp giữa bạn và người bán. Không thanh toán trực tuyến và không có phí Anston.",
+    "guide": {
+      "vehicles": "Trước khi trả tiền: xem xe tận nơi, kiểm tra VIN khớp với giấy chủ quyền và tra lịch sử xe. Ở Texas, người bán ký giấy chủ quyền kèm số đồng hồ và ký Mẫu 130-U, rồi bạn sang tên tại văn phòng thuế quận trong vòng 30 ngày.",
+      "homes": "Mua nhà: hoàn tất qua công ty title hoặc luật sư bất động sản, yêu cầu bản công bố của người bán và kiểm định nhà. Thuê nhà: xem tận nơi và đọc hợp đồng thuê trước khi trả bất kỳ khoản nào.",
+      "businesses-for-sale": "Trước khi mua: yêu cầu tờ khai thuế và sao kê ngân hàng để kiểm tra số liệu, và hoàn tất qua luật sư doanh nghiệp hoặc dịch vụ ký quỹ (escrow)."
+    },
+    "safety": "Đừng bao giờ chuyển tiền, gửi thẻ quà tặng hay đặt cọc cho người bạn chưa gặp, cho món đồ bạn chưa thấy.",
+    "filters": {
+      "title": "Chi tiết",
+      "make": "Hãng",
+      "yearFrom": "Từ năm",
+      "maxMileage": "Số dặm tối đa",
+      "propertyType": "Loại nhà đất",
+      "bedrooms": "Phòng ngủ",
+      "any": "Tất cả",
+      "apply": "Áp dụng"
+    },
+    "errorField": "Vui lòng kiểm tra: {field}.",
+    "errorConfirm": "Vui lòng đánh dấu ô xác nhận trước khi đăng.",
+    "businessPageOption": "Thêm doanh nghiệp của bạn (trang doanh nghiệp)"
   }
 }

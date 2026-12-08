@@ -1,4 +1,6 @@
 import WeeklyHours from "@/app/components/weekly-hours";
+import ListingDetails from "./listing-details";
+import { isContactOnly } from "@/lib/listing-details";
 import Avatar from "@/app/components/avatar";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -71,12 +73,14 @@ export default async function ListingPage({
   const money = (cents: number) => formatPrice(cents, listing.currency);
   const canAct = Boolean(member?.complete) && !isOwner && isActive;
   const fromDatabase = Boolean(listing.sellerId);
+  // Cars, homes and businesses for sale: buyers message the seller (no checkout).
+  const contactOnly = isContactOnly(listing.category);
 
   // Online payment: can buyers pay this seller, and does this buyer have an accepted offer?
   let sellerPaid = false;
   let acceptedOfferId: string | null = null;
   let acceptedOfferCents: number | null = null;
-  if (fromDatabase && listing.sale && isActive && !isOwner) {
+  if (fromDatabase && listing.sale && isActive && !isOwner && !contactOnly) {
     const supabase = await createClient();
     const [{ data: ready }, offer] = await Promise.all([
       supabase.rpc("seller_accepts_payments", { p_seller: listing.sellerId }),
@@ -207,7 +211,7 @@ export default async function ListingPage({
             {!fromDatabase && <p className="text-3xl font-bold" dir="ltr">{priceLabel(listing, t)}</p>}
             {listing.sale && (
               <div className="flex items-baseline gap-2">
-                <dt className="text-sm text-gray-500">{t.featured.buyNow}</dt>
+                <dt className="text-sm text-gray-500">{contactOnly ? t.sell.price : t.featured.buyNow}</dt>
                 <dd className="text-3xl font-bold" dir="ltr">{money(listing.sale.buyerCents)}</dd>
               </div>
             )}
@@ -260,7 +264,7 @@ export default async function ListingPage({
           </dl>
 
           <div className="flex flex-col gap-3 mb-6">
-            {listing.modes.includes("buy") && isActive && !isOwner && (
+            {listing.modes.includes("buy") && isActive && !isOwner && !contactOnly && (
               <AddToCartButton
                 id={listing.id}
                 label={t.featured.addToCart}
@@ -274,7 +278,13 @@ export default async function ListingPage({
                 {payMessage}
               </p>
             )}
-            {listing.sale && fromDatabase && isActive && !isOwner && (
+            {listing.sale && fromDatabase && isActive && !isOwner && contactOnly && (
+              <div className="border rounded-xl p-4 space-y-2 bg-gray-50">
+                <p className="font-semibold">💬 {t.details.contactTitle}</p>
+                <p className="text-sm text-gray-700">{t.details.contactNote}</p>
+              </div>
+            )}
+            {listing.sale && fromDatabase && isActive && !isOwner && !contactOnly && (
               sellerPaid ? (
                 <div className="border rounded-xl p-4 space-y-3">
                   {acceptedOfferId && <p className="text-sm text-green-700 font-medium">✅ {t.checkout.offerAccepted}</p>}
@@ -322,7 +332,7 @@ export default async function ListingPage({
                 text={t.listing}
               />
             )}
-            {canAct && listing.sale?.acceptsOffers && <OfferForm listingId={listing.id} text={t.listing} currency={listing.currency} locale={locale} />}
+            {canAct && listing.sale?.acceptsOffers && !contactOnly && <OfferForm listingId={listing.id} text={t.listing} currency={listing.currency} locale={locale} />}
             {canAct && listing.rental && calendarRental && (
               <RentalCalendar
                 listingId={listing.id}
@@ -454,6 +464,15 @@ export default async function ListingPage({
               <h2 className="font-semibold mb-1">{t.listing.description}</h2>
               <p className="text-gray-700 mb-4 whitespace-pre-line">{listing.description}</p>
             </>
+          )}
+          <ListingDetails listing={listing} text={t.details} locale={locale} />
+          {contactOnly && fromDatabase && (
+            <div className="border border-amber-200 bg-amber-50 rounded-xl p-4 text-sm text-amber-900 space-y-2 mb-4">
+              {t.details.guide[listing.category as keyof typeof t.details.guide] && (
+                <p>📋 {t.details.guide[listing.category as keyof typeof t.details.guide]}</p>
+              )}
+              <p>⚠️ {t.details.safety}</p>
+            </div>
           )}
           {listing.condition && listing.condition !== "not_applicable" && (
             <p className="text-sm text-gray-700 mb-2">

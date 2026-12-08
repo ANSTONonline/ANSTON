@@ -8,6 +8,8 @@ import { CSS } from "@dnd-kit/utilities";
 import PhotoEditor from "./photo-editor";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import DetailsFields from "./details-fields";
+import { NO_CONDITION, canShip, isContactOnly, uiSlugOf } from "@/lib/listing-details";
 import { DEFAULT_HOURS, WEEKDAYS } from "@/lib/availability";
 import { startTransition, useActionState, useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
 import type { Dictionary } from "@/i18n/server";
@@ -456,8 +458,10 @@ export default function ListingForm({
   editing,
   providerGender = null,
   businessLabel,
+  details,
 }: {
   text: Text;
+  details: Dictionary["details"];
   categories: Category[];
   userId: string;
   locale: string;
@@ -478,6 +482,11 @@ export default function ListingForm({
   const allowed = category?.allowedModes ?? [];
   const isFood = category?.slug === "food";
   const isService = allowed.length === 1 && allowed[0] === "booking";
+  const parentSlug = categories.find((c) => c.id === category?.parentId)?.slug ?? null;
+  const ui = uiSlugOf(category?.slug, parentSlug);
+  // Cars, homes, businesses for sale: buyers message the seller (no checkout).
+  const contactOnly = isContactOnly(ui);
+  const shippable = canShip(ui);
 
   // Which ways to offer are ticked. Defaults to the first one the category allows.
   const [picked, setPicked] = useState<Partial<Record<DbMode, boolean>>>(() => {
@@ -490,7 +499,13 @@ export default function ListingForm({
 
   const mainCategories = categories.filter((c) => c.parentId === null && c.slug !== "services");
   const services = categories.filter((c) => c.parentId !== null);
-  const errorText = state.error ? text.errors[state.error] : null;
+  const errorText = !state.error
+    ? null
+    : state.error === "details"
+      ? details.errorField.replace("{field}", (details.labels as Record<string, string>)[state.field ?? ""] ?? state.field ?? "")
+      : state.error === "confirm"
+        ? details.errorConfirm
+        : text.errors[state.error];
 
   const modeBox = (m: DbMode, title: string, children: React.ReactNode) =>
     allowed.includes(m) && (
@@ -600,7 +615,7 @@ export default function ListingForm({
           />
           <p className="text-xs text-gray-500 mt-1">{text.descriptionHint}</p>
         </div>
-        {category && !isService && !isFood && (
+        {category && !isService && !isFood && !(ui && NO_CONDITION.includes(ui)) && (
           <div>
             <label className={label} htmlFor="condition">{text.condition}</label>
             <select id="condition" name="condition" defaultValue={v.condition ?? "good"} className={input}>
@@ -615,6 +630,17 @@ export default function ListingForm({
       <div className={section}>
         <Photos text={text} userId={userId} initial={editing?.photos} />
       </div>
+
+      {ui && (
+        <DetailsFields
+          key={ui}
+          category={ui}
+          modes={(["sale", "rental"] as const).filter((m) => isPicked(m))}
+          initial={v}
+          text={details}
+          className={section}
+        />
+      )}
 
       <div className={section}>
         <div>
@@ -637,16 +663,21 @@ export default function ListingForm({
               <>
                 <div>
                   {money("sale_price", text.price)}
-                  <p className="text-xs text-gray-500 mt-1">{text.priceAllInHint}</p>
+                  {!contactOnly && <p className="text-xs text-gray-500 mt-1">{text.priceAllInHint}</p>}
                 </div>
-                <div>
-                  <label className={label} htmlFor="quantity">{text.quantity}</label>
-                  <input id="quantity" name="quantity" type="number" min="1" max="10000" defaultValue={v.quantity ?? "1"} className={input} dir="ltr" />
-                </div>
-                <label className="flex items-center gap-2 text-sm sm:col-span-2">
-                  <input type="checkbox" name="sale_offers" defaultChecked={v.sale_offers === "on"} className="w-4 h-4 accent-[#7A1E2B]" />
-                  {text.acceptOffers}
-                </label>
+                {!contactOnly && (
+                  <>
+                    <div>
+                      <label className={label} htmlFor="quantity">{text.quantity}</label>
+                      <input id="quantity" name="quantity" type="number" min="1" max="10000" defaultValue={v.quantity ?? "1"} className={input} dir="ltr" />
+                    </div>
+                    <label className="flex items-center gap-2 text-sm sm:col-span-2">
+                      <input type="checkbox" name="sale_offers" defaultChecked={v.sale_offers === "on"} className="w-4 h-4 accent-[#7A1E2B]" />
+                      {text.acceptOffers}
+                    </label>
+                  </>
+                )}
+                {contactOnly && <p className="text-xs text-gray-600 sm:col-span-2">💬 {details.contactOnlyNote}</p>}
               </>,
             )}
             {modeBox(
@@ -794,7 +825,7 @@ export default function ListingForm({
         </div>
       )}
 
-      {category && (
+      {category && !contactOnly && (
         <div className={section}>
           <h2 className="font-semibold">{text.boostTitle}</h2>
           <p className="text-sm text-gray-600">{text.boostHelp}</p>
@@ -815,7 +846,8 @@ export default function ListingForm({
           countryCodes={countryCodes}
           initial={{ country: v.country, region: v.region, city: v.city }}
         />
-        {category && !isService && (
+        {category && !shippable && <input type="hidden" name="local_pickup" value="on" />}
+        {category && !isService && shippable && (
           <div className="flex flex-wrap gap-6 text-sm">
             <label className="flex items-center gap-2">
               <input type="checkbox" name="local_pickup" defaultChecked={v.local_pickup ? v.local_pickup === "on" : true} className="w-4 h-4 accent-[#7A1E2B]" />
@@ -833,7 +865,7 @@ export default function ListingForm({
             </label>
           </div>
         )}
-        {category && !isService && ships && (
+        {category && !isService && shippable && ships && (
           <div className="sm:w-64">
             <label className={label} htmlFor="shipping_price">{text.shippingPrice}</label>
             <input

@@ -40,7 +40,8 @@
     "more": "Mais",
     "food": "Comida",
     "instruments": "Instrumentos",
-    "other": "Outros"
+    "other": "Outros",
+    "businesses-for-sale": "Negócios à venda"
   },
   "featured": {
     "title": "Anúncios em destaque",
@@ -910,5 +911,179 @@
     "body": "Receba avisos de novas mensagens, ofertas, lances e pedidos.",
     "turnOn": "Ativar",
     "notNow": "Agora não"
+  },
+  "details": {
+    "title": "Detalhes",
+    "choose": "Escolha…",
+    "yes": "Sim",
+    "no": "Não",
+    "labels": {
+      "vehicle_type": "Tipo de veículo",
+      "year": "Ano",
+      "make": "Marca",
+      "model": "Modelo",
+      "trim": "Versão",
+      "mileage": "Quilometragem (odômetro, em milhas)",
+      "vin": "Número VIN",
+      "title_status": "Documento de propriedade",
+      "transmission": "Câmbio",
+      "fuel": "Combustível",
+      "drivetrain": "Tração",
+      "exterior_color": "Cor",
+      "owners": "Donos anteriores",
+      "property_type": "Tipo de imóvel",
+      "bedrooms": "Quartos",
+      "bathrooms": "Banheiros",
+      "square_feet": "Área (pés quadrados)",
+      "lot_acres": "Terreno (acres)",
+      "year_built": "Ano de construção",
+      "parking": "Estacionamento",
+      "laundry": "Lavanderia",
+      "furnished": "Mobiliado",
+      "hoa_monthly": "Taxa de condomínio por mês",
+      "available_from": "Disponível a partir de",
+      "lease_length": "Duração do contrato",
+      "pets": "Animais de estimação",
+      "utilities": "Contas incluídas",
+      "industry": "Setor",
+      "established_year": "Ano de fundação",
+      "annual_revenue": "Faturamento anual",
+      "cash_flow": "Fluxo de caixa anual (ganhos do dono)",
+      "employees": "Funcionários",
+      "real_estate": "Imóvel",
+      "inventory_included": "Estoque incluído",
+      "equipment_included": "Equipamentos e instalações incluídos",
+      "seller_financing": "Financiamento pelo vendedor",
+      "reason": "Motivo da venda",
+      "brand": "Marca",
+      "size": "Tamanho",
+      "metal": "Metal"
+    },
+    "hints": {
+      "vin": "17 caracteres, no painel ou na porta do motorista. Os compradores usam para ver o histórico do carro.",
+      "cash_flow": "Lucro antes dos impostos, mais o que o dono paga a si mesmo.",
+      "pets": "Animais de serviço e de assistência devem ser aceitos de qualquer forma."
+    },
+    "options": {
+      "vehicle_type": {
+        "car": "Carro",
+        "truck": "Picape",
+        "suv": "SUV",
+        "van": "Van",
+        "motorcycle": "Moto",
+        "rv": "Motorhome",
+        "boat": "Barco",
+        "trailer": "Reboque",
+        "other": "Outro"
+      },
+      "title_status": {
+        "clean": "Documento limpo",
+        "rebuilt": "Documento de reconstruído",
+        "salvage": "Documento de sinistro (salvage)",
+        "lien": "Ainda pagando (alienado)",
+        "no_title": "Sem documento"
+      },
+      "transmission": {
+        "automatic": "Automático",
+        "manual": "Manual",
+        "other": "Outro"
+      },
+      "fuel": {
+        "gasoline": "Gasolina",
+        "diesel": "Diesel",
+        "hybrid": "Híbrido",
+        "electric": "Elétrico",
+        "other": "Outro"
+      },
+      "drivetrain": {
+        "fwd": "Tração dianteira",
+        "rwd": "Tração traseira",
+        "awd": "Tração integral",
+        "4wd": "Tração 4x4"
+      },
+      "property_type": {
+        "house": "Casa",
+        "apartment": "Apartamento",
+        "condo": "Condomínio",
+        "townhouse": "Sobrado",
+        "room": "Quarto",
+        "mobile_home": "Casa móvel",
+        "land": "Terreno",
+        "commercial": "Comercial"
+      },
+      "parking": {
+        "garage": "Garagem",
+        "carport": "Cobertura para carro",
+        "driveway": "Entrada privativa",
+        "street": "Na rua",
+        "none": "Nenhum"
+      },
+      "laundry": {
+        "in_unit": "Na unidade",
+        "hookups": "Ligação para lavadora e secadora",
+        "on_site": "No prédio",
+        "none": "Nenhuma"
+      },
+      "lease_length": {
+        "month_to_month": "Mês a mês",
+        "6_months": "6 meses",
+        "12_months": "12 meses",
+        "flexible": "Flexível"
+      },
+      "pets": {
+        "allowed": "Aceita animais",
+        "cats_only": "Só gatos",
+        "dogs_only": "Só cachorros",
+        "none": "Não aceita animais"
+      },
+      "real_estate": {
+        "included": "Imóvel incluído",
+        "leased": "Alugado",
+        "none": "Sem imóvel (online ou móvel)"
+      },
+      "industry": {
+        "food": "Alimentação e restaurantes",
+        "retail": "Varejo",
+        "beauty": "Beleza e salões",
+        "health": "Saúde e fitness",
+        "home": "Serviços domésticos",
+        "auto": "Automotivo",
+        "professional": "Serviços profissionais",
+        "events": "Eventos",
+        "education": "Educação e cuidado infantil",
+        "pets": "Pets",
+        "online": "Negócio online",
+        "other": "Outro"
+      }
+    },
+    "confirms": {
+      "confirm_vehicle_title": "O documento está no meu nome (ou tenho os dados para quitar o financiamento), e vou entregar ao comprador o documento assinado com a quilometragem e o Formulário 130-U assinado.",
+      "confirm_fair_housing": "Meu anúncio segue a lei de moradia justa: descreve o imóvel, não quem deve morar nele (sem preferências de raça, cor, religião, sexo, deficiência, filhos ou família, ou origem nacional).",
+      "confirm_home_owner": "Sou dono deste imóvel ou tenho permissão por escrito do dono para vendê-lo, e vou entregar ao comprador a declaração do vendedor exigida por lei.",
+      "confirm_business_owner": "Sou dono deste negócio ou tenho permissão para vendê-lo, e os números acima são verdadeiros até onde sei.",
+      "confirm_authentic": "Este item de marca é original, não uma réplica ou falsificação."
+    },
+    "contactOnlyNote": "Os compradores mandam mensagem para combinar a venda. Carros, imóveis e negócios não são pagos pela Anston, então não há taxa. Os aluguéis continuam sendo reservados e pagos pela Anston.",
+    "contactTitle": "Interessado? Mande mensagem ao vendedor",
+    "contactNote": "Carros, imóveis e negócios são vendidos diretamente entre você e o vendedor. Sem pagamento online e sem taxa da Anston.",
+    "guide": {
+      "vehicles": "Antes de pagar: veja o veículo pessoalmente, confira se o VIN bate com o documento e consulte o histórico. No Texas, o vendedor assina o documento com a quilometragem e o Formulário 130-U, e você transfere no escritório de impostos do condado em até 30 dias.",
+      "homes": "Comprar um imóvel: feche por uma empresa de títulos ou advogado imobiliário, peça a declaração do vendedor e faça uma vistoria. Alugar: visite o lugar e leia o contrato antes de pagar qualquer coisa.",
+      "businesses-for-sale": "Antes de comprar: peça declarações de imposto e extratos bancários para conferir os números, e feche com um advogado empresarial ou um serviço de custódia (escrow)."
+    },
+    "safety": "Nunca faça transferências, envie cartões-presente ou pague sinal para alguém que você não conheceu, por algo que você não viu.",
+    "filters": {
+      "title": "Detalhes",
+      "make": "Marca",
+      "yearFrom": "Ano a partir de",
+      "maxMileage": "Quilometragem máx.",
+      "propertyType": "Tipo de imóvel",
+      "bedrooms": "Quartos",
+      "any": "Qualquer",
+      "apply": "Aplicar"
+    },
+    "errorField": "Confira: {field}.",
+    "errorConfirm": "Marque a caixa para confirmar antes de publicar.",
+    "businessPageOption": "Cadastre seu negócio (página do negócio)"
   }
 }
