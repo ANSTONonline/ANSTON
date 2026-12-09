@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireMember } from "@/lib/member";
+import { isCountry } from "@/lib/places";
 import { WEEKDAYS, isTimeZone, minutesFromTime, type Availability } from "@/lib/availability";
 import { BUSINESS_TYPES, DOC_BUCKET, DOC_KINDS, slugify } from "@/lib/business";
 import { AVATAR_BUCKET } from "@/lib/avatar";
@@ -56,7 +57,7 @@ export async function saveBusiness(_prev: BusinessFormState, fd: FormData): Prom
     address: orNull(text(fd, "address")),
     city: orNull(text(fd, "city", 100)),
     region: orNull(text(fd, "region", 100)),
-    country_code: /^[A-Z]{2}$/.test(country) ? country : null,
+    country_code: isCountry(country) ? country : null,
     hours: Object.keys(hours).length ? hours : null,
     time_zone: tz,
     legal_name: legalName,

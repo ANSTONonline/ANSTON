@@ -18,6 +18,7 @@ export type SellErrorCode =
   | "price"
   | "photos"
   | "food"
+  | "foodPermit"
   | "license"
   | "location"
   | "region"
@@ -169,7 +170,15 @@ async function readListingForm(
   const attributes: Record<string, unknown> = {};
   if (isFood) {
     if (!checked(fd, "food_rules")) return { error: "food" };
+    // Homemade (cottage) food can't cross state lines, and most states don't
+    // allow it to be mailed at all, so it's pickup or local delivery only.
+    // Food from a licensed kitchen needs its permit or license number.
     attributes.homemade = checked(fd, "homemade");
+    if (!attributes.homemade) {
+      const permit = text(fd, "food_permit").slice(0, 60);
+      if (permit.length < 3) return { error: "foodPermit" };
+      attributes.food_permit = permit;
+    }
     const allergens = text(fd, "allergens").slice(0, 300);
     if (allergens) attributes.allergens = allergens;
   }
@@ -236,7 +245,7 @@ async function readListingForm(
     if ("error" in details) return { error: details.error, field: details.field };
     Object.assign(attributes, details.attributes);
   }
-  const ships = canShip(ui) && checked(fd, "ships");
+  const ships = canShip(ui) && !(isFood && attributes.homemade === true) && checked(fd, "ships");
 
   return {
     fields: {

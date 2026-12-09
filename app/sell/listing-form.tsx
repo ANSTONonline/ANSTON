@@ -478,6 +478,7 @@ export default function ListingForm({
   const auctionLocked = Boolean(editing?.auctionLocked);
   const [categoryId, setCategoryId] = useState(v.category ?? "");
   const [ships, setShips] = useState(v.ships === "on");
+  const [homemade, setHomemade] = useState(v.homemade === "on");
   const category = categories.find((c) => String(c.id) === categoryId);
   const allowed = category?.allowedModes ?? [];
   const isFood = category?.slug === "food";
@@ -486,7 +487,8 @@ export default function ListingForm({
   const ui = uiSlugOf(category?.slug, parentSlug);
   // Cars, homes, businesses for sale: buyers message the seller (no checkout).
   const contactOnly = isContactOnly(ui);
-  const shippable = canShip(ui);
+  // Homemade food is pickup or local delivery only (it can't be mailed).
+  const shippable = canShip(ui) && !(isFood && homemade);
 
   // Which ways to offer are ticked. Defaults to the first one the category allows.
   const [picked, setPicked] = useState<Partial<Record<DbMode, boolean>>>(() => {
@@ -766,9 +768,23 @@ export default function ListingForm({
         <div className={section}>
           <h2 className="font-semibold">{text.foodTitle}</h2>
           <label className="flex items-center gap-2 text-sm">
-            <input type="checkbox" name="homemade" defaultChecked={v.homemade === "on"} className="w-4 h-4 accent-[#7A1E2B]" />
+            <input
+              type="checkbox"
+              name="homemade"
+              checked={homemade}
+              onChange={(e) => setHomemade(e.target.checked)}
+              className="w-4 h-4 accent-[#7A1E2B]"
+            />
             {text.homemade}
           </label>
+          {homemade ? (
+            <p className="text-sm text-gray-600">{text.homemadeShipping}</p>
+          ) : (
+            <div>
+              <label className={label} htmlFor="food_permit">{text.foodPermit}</label>
+              <input id="food_permit" name="food_permit" required minLength={3} maxLength={60} defaultValue={v.food_permit} className={input} />
+            </div>
+          )}
           <div>
             <label className={label} htmlFor="allergens">{text.allergens}</label>
             <input id="allergens" name="allergens" maxLength={300} defaultValue={v.allergens} className={input} />

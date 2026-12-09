@@ -91,6 +91,7 @@ export default async function EditListingPage({ params }: { params: Promise<{ id
     boost: String(listing.boost_bps ?? 0),
     homemade: on(attributes.homemade === true),
     allergens: typeof attributes.allergens === "string" ? attributes.allergens : "",
+    food_permit: typeof attributes.food_permit === "string" ? attributes.food_permit : "",
     // They confirmed these when they first listed it.
     food_rules: "on",
     license_confirm: "on",

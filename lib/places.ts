@@ -4,19 +4,24 @@
 // the server.
 
 import { City, Country, State } from "country-state-city";
+import { BLOCKED_COUNTRIES, BLOCKED_REGIONS } from "@/lib/sanctions";
 
 export type Region = { code: string; name: string };
 
 export function allCountryCodes(): string[] {
-  return Country.getAllCountries().map((c) => c.isoCode);
+  return Country.getAllCountries()
+    .map((c) => c.isoCode)
+    .filter((c) => !BLOCKED_COUNTRIES.includes(c));
 }
 
 export function isCountry(code: string) {
-  return Boolean(Country.getCountryByCode(code));
+  return Boolean(Country.getCountryByCode(code)) && !BLOCKED_COUNTRIES.includes(code);
 }
 
 export function regionsOf(country: string): Region[] {
+  const blocked = BLOCKED_REGIONS[country] ?? [];
   return State.getStatesOfCountry(country)
+    .filter((s) => !blocked.includes(s.isoCode))
     .map((s) => ({ code: s.isoCode, name: s.name }))
     .sort((a, b) => a.name.localeCompare(b.name));
 }

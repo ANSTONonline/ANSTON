@@ -3,7 +3,7 @@
 // in other languages show a short note saying so (see i18n dictionaries).
 // When anything here changes, update EFFECTIVE_DATE.
 
-export const EFFECTIVE_DATE = "December 8, 2026";
+export const EFFECTIVE_DATE = "December 9, 2026";
 export const CONTACT_EMAIL = "support@myanston.com";
 
 export type LegalSection = { heading: string; paragraphs?: string[]; bullets?: string[]; after?: string[] };
@@ -139,6 +139,7 @@ export const termsOfService: LegalDoc = {
         "You must give accurate information and keep your account details up to date.",
         "You may have one personal account. You are responsible for everything that happens under your account, so keep your password safe and tell us right away if you think someone else is using it.",
         "You may not use Anston if we have suspended or banned you, or if the law where you live does not allow it.",
+        "You may not use Anston if you are located in, or ordinarily live in, a country or region under comprehensive US sanctions or where our payment provider cannot operate (currently Cuba, Iran, North Korea, Syria, Russia, Belarus, and the Crimea, Donetsk and Luhansk regions of Ukraine), or if you are on a US government list of restricted parties. Payouts are only available in countries our payment provider supports.",
       ],
     },
     {
@@ -161,7 +162,8 @@ export const termsOfService: LegalDoc = {
         "Vehicles: the details you give (year, make, model, mileage, title status and VIN) are true, and the title is in your name or you can pay off any lien at the sale. When you sell, you give the buyer everything the law requires to transfer ownership (in Texas, the signed title with the odometer reading and a signed Application for Texas Title, Form 130-U).",
         "Homes and apartments: you own the property or are allowed to sell or rent it, your listing follows fair housing laws (it describes the property, not who may live there, and states no preference based on race, color, religion, sex, disability, familial status or national origin), and you give buyers the disclosures the law requires, such as the Texas seller's disclosure notice.",
         "Businesses for sale: you own the business or are allowed to sell it, and the revenue, cash flow and other figures you give are true to the best of your knowledge.",
-        "For homemade food, you follow your local food laws (in Texas, the cottage food rules, including labeling and the items allowed). Homemade food is not inspected by Anston or, in many places, by any health department. Buyers eat it at their own risk, and sellers are fully responsible for its safety, ingredients and allergen information.",
+        "For homemade food, you follow the cottage food laws of the state or country where you make it (in Texas, the cottage food rules, including registration where required, labeling and the items allowed). Homemade food is pickup or local delivery only: it is never shipped and never sold across state lines. Homemade food is not inspected by Anston or, in many places, by any health department. Buyers eat it at their own risk, and sellers are fully responsible for its safety, ingredients and allergen information.",
+        "For food made in a licensed kitchen, the permit or license number you give is real and current, and you follow every food safety, labeling and shipping law that applies to you and to where you send it.",
       ],
     },
     {
@@ -206,6 +208,7 @@ export const termsOfService: LegalDoc = {
         "You keep ownership of the listings, photos, messages and reviews you post (\"your content\"). By posting it, you give Anston a worldwide, non-exclusive, royalty-free license to host, store, display, reproduce, translate, and adapt it as needed to run and promote the Service. This license ends when you delete your content, except for copies kept for legal reasons or already shared by other users.",
         "Reviews must be honest and about a real purchase or booking. Only the buyer of an order can review its seller, once per order. We may remove reviews that are fake, abusive, off-topic, or that share someone's personal information.",
         "You are responsible for your content. Don't post anything false, misleading, hateful, harassing, or that breaks someone else's rights or the law.",
+        "Copyright complaints: if you believe something on Anston copies your work without permission, email support@myanston.com with the subject \"Copyright notice\" and include: your name, address, phone number and email; a description of the work you own; the link to the listing or content on Anston; a statement that you believe in good faith the use is not authorized by you, your agent or the law; a statement that the information in your notice is accurate and, under penalty of perjury, that you are the owner or allowed to act for the owner; and your physical or electronic signature. We will remove or disable the content and tell the person who posted it. If they believe it was removed by mistake, they may send us a counter-notice as described in the US Digital Millennium Copyright Act (17 U.S.C. § 512). We close the accounts of people who repeatedly infringe others' rights.",
       ],
     },
     {
