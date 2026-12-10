@@ -8,6 +8,7 @@ import { MAX_PHOTOS, PHOTO_BUCKET, getCategories, type DbMode } from "@/lib/cata
 import { requireMember } from "@/lib/member";
 import { checkLocation } from "@/lib/places";
 import { WEEKDAYS, isTimeZone, minutesFromTime, type Availability } from "@/lib/availability";
+import { checkBrands, luxuryPriceTooLow } from "@/lib/counterfeit";
 import { AUCTION_DAYS, CONDITIONS, CURRENCIES, RATE_UNITS, BOOST_OPTIONS, REFUND_DAYS, SESSION_MINUTES } from "@/lib/sell-options";
 
 export type SellErrorCode =
@@ -27,6 +28,8 @@ export type SellErrorCode =
   | "rentalDates"
   | "details"
   | "confirm"
+  | "counterfeit"
+  | "authenticity"
   | "generic";
 
 // `field`: which detail was wrong (for "details" / "confirm").
@@ -117,6 +120,7 @@ function parseRentalDates(raw: string): { from: string; to: string }[] | null | 
 }
 
 type ParsedListing = {
+  hold: boolean; // luxury brand at a too-low price: hide it until an admin checks
   fields: Record<string, unknown>;
   modes: ModeRow[];
   photos: string[];
@@ -238,7 +242,19 @@ async function readListingForm(
   }
   const ships = canShip(ui) && checked(fd, "ships");
 
+  // Counterfeit checks (see lib/counterfeit.ts): words that describe a fake
+  // block the listing; a brand that's often faked needs the seller to confirm
+  // it's authentic; a luxury brand priced far too low is held for review.
+  const brandCheck = checkBrands(title, description);
+  if (brandCheck.fakeTerm) return { error: "counterfeit", field: brandCheck.fakeTerm };
+  const authenticityConfirmed = checked(fd, "authenticity_confirm");
+  if (brandCheck.brands.length > 0 && !authenticityConfirmed) return { error: "authenticity", field: brandCheck.brands.join(", ") };
+  const prices = modes.flatMap((m) => [m.price_cents, m.start_price_cents]).filter((c): c is number => c !== null);
+  const lowest = prices.length > 0 ? Math.min(...prices) : null;
+  const hold = luxuryPriceTooLow(brandCheck, currency, lowest);
+
   return {
+    hold,
     fields: {
       category_id: category.id,
       title,
@@ -256,6 +272,8 @@ async function readListingForm(
       ships,
       shipping_cents: ships ? cents(text(fd, "shipping_price")) ?? 0 : 0,
       local_pickup: canShip(ui) ? checked(fd, "local_pickup") : true,
+      brand_flags: brandCheck.brands,
+      authenticity_confirmed: brandCheck.brands.length > 0 && authenticityConfirmed,
     },
     modes,
     photos,
@@ -287,7 +305,7 @@ export async function createListing(_prev: SellState, fd: FormData): Promise<Sel
 
   const { data: listing, error } = await supabase
     .from("listings")
-    .insert({ ...parsed.fields, seller_id: user.id, language: await getLocale(), status: "active" })
+    .insert({ ...parsed.fields, seller_id: user.id, language: await getLocale(), status: parsed.hold ? "suspended" : "active" })
     .select("id")
     .single();
   if (error || !listing) {
@@ -314,7 +332,7 @@ export async function createListing(_prev: SellState, fd: FormData): Promise<Sel
   revalidatePath("/");
   revalidatePath("/browse");
   await saveProviderGender(supabase, user.id, fd);
-  redirect(`/listing/${listing.id}?created=1`);
+  redirect(`/listing/${listing.id}?created=1${parsed.hold ? "&held=1" : ""}`);
 }
 
 // Saves changes to an existing listing. An auction that already has bids
@@ -327,7 +345,7 @@ export async function updateListing(listingId: string, _prev: SellState, fd: For
 
   const { data: current } = await supabase
     .from("listings")
-    .select("id, seller_id, listing_modes ( * ), listing_images ( storage_path )")
+    .select("id, seller_id, status, listing_modes ( * ), listing_images ( storage_path )")
     .eq("id", listingId)
     .maybeSingle();
   if (!current || current.seller_id !== user.id) notFound();
@@ -352,7 +370,13 @@ export async function updateListing(listingId: string, _prev: SellState, fd: For
   }
   if (modes.length === 0) return { error: "modes", values };
 
-  const { error } = await supabase.from("listings").update(parsed.fields).eq("id", listingId).eq("seller_id", user.id);
+  // A luxury brand edited down to a too-low price is held for review too.
+  const held = parsed.hold && current.status === "active";
+  const { error } = await supabase
+    .from("listings")
+    .update(held ? { ...parsed.fields, status: "suspended" } : parsed.fields)
+    .eq("id", listingId)
+    .eq("seller_id", user.id);
   if (error) {
     console.error("updateListing", error.message);
     return { error: "generic", values };
@@ -394,7 +418,7 @@ export async function updateListing(listingId: string, _prev: SellState, fd: For
   revalidatePath("/browse");
   revalidatePath("/");
   await saveProviderGender(supabase, user.id, fd);
-  redirect(`/listing/${listingId}?updated=1`);
+  redirect(`/listing/${listingId}?updated=1${held ? "&held=1" : ""}`);
 }
 
 // Removes a photo the person uploaded but then took out of the form.

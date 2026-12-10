@@ -80,7 +80,8 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Policy",
-    "follow": "Follow us"
+    "follow": "Follow us",
+    "ip": "Copyright & IP"
   },
   "browse": {
     "title": "Browse listings",
@@ -210,7 +211,9 @@
     "calEnd": "End",
     "calTaken": "Some of those dates are already booked. Pick different dates.",
     "calClear": "Clear dates",
-    "offerYouPay": "If accepted, you'll pay {amount} (plus any shipping)."
+    "offerYouPay": "If accepted, you'll pay {amount} (plus any shipping).",
+    "reportIpLink": "Own the brand or copyright? Report it here",
+    "heldNote": "Your listing is on hold while we check that the item is genuine. This usually takes 1 to 2 days, and we'll email you."
   },
   "cart": {
     "title": "Your cart",
@@ -309,7 +312,9 @@
       "cityMismatch": "That city isn't in the state and country you picked. Please check your location.",
       "refund": "Please choose whether you accept refunds.",
       "availability": "Choose at least one day, with hours long enough for one session.",
-      "rentalDates": "Check the available dates: each needs a start and an end, the end can't be before the start, and dates must be within the next 2 years."
+      "rentalDates": "Check the available dates: each needs a start and an end, the end can't be before the start, and dates must be within the next 2 years.",
+      "counterfeit": "Anston doesn't allow counterfeits. Please remove \"{term}\" and only list genuine items.",
+      "authenticity": "Your listing mentions {brands}. Brands like this are often faked, so please confirm the item is genuine below."
     },
     "editTitle": "Edit listing",
     "saveChanges": "Save changes",
@@ -364,7 +369,8 @@
     "shapeWide": "Wide",
     "shapeTall": "Tall",
     "savePhoto": "Save photo",
-    "editFailed": "Couldn't save the edited photo. Please try again."
+    "editFailed": "Couldn't save the edited photo. Please try again.",
+    "authenticityConfirm": "I confirm this item is genuine (not a counterfeit or replica), and I can show proof such as a receipt or serial number if Anston asks."
   },
   "account": {
     "title": "Your account",
@@ -507,7 +513,13 @@
       "title": "Cookie Policy"
     },
     "updated": "Last updated: {date}",
-    "englishNote": "This document is written in English, which is the official version."
+    "englishNote": "This document is written in English, which is the official version.",
+    "ip": {
+      "title": "Copyright & IP Policy"
+    },
+    "reportIp": {
+      "title": "Report a copyright or trademark problem"
+    }
   },
   "messages": {
     "title": "Messages",

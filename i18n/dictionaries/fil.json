@@ -80,7 +80,8 @@
     "privacy": "Patakaran sa Privacy",
     "terms": "Mga Tuntunin ng Serbisyo",
     "cookies": "Patakaran sa Cookie",
-    "follow": "I-follow kami"
+    "follow": "I-follow kami",
+    "ip": "Copyright at IP"
   },
   "browse": {
     "title": "Mag-browse ng mga listing",
@@ -210,7 +211,9 @@
     "calEnd": "Katapusan",
     "calTaken": "May mga petsang naka-book na. Pumili ng ibang petsa.",
     "calClear": "Burahin ang mga petsa",
-    "offerYouPay": "Kapag tinanggap, magbabayad ka ng {amount} (dagdag ang shipping kung mayroon)."
+    "offerYouPay": "Kapag tinanggap, magbabayad ka ng {amount} (dagdag ang shipping kung mayroon).",
+    "reportIpLink": "May-ari ka ng brand o copyright? Mag-ulat dito",
+    "heldNote": "Naka-hold ang listing mo habang sinusuri namin kung orihinal ang item. Karaniwang 1 hanggang 2 araw ito, at mag-e-email kami sa iyo."
   },
   "cart": {
     "title": "Ang cart mo",
@@ -309,7 +312,9 @@
       "cityMismatch": "Wala ang lungsod na iyan sa estado at bansang pinili mo. Pakitingnan ang lokasyon mo.",
       "refund": "Piliin kung tumatanggap ka ng refund.",
       "availability": "Pumili ng kahit isang araw, na may sapat na oras para sa isang session.",
-      "rentalDates": "Tingnan ang mga available na petsa: bawat isa ay may simula at katapusan, hindi puwedeng mauna ang katapusan sa simula, at dapat ay sa loob ng susunod na 2 taon."
+      "rentalDates": "Tingnan ang mga available na petsa: bawat isa ay may simula at katapusan, hindi puwedeng mauna ang katapusan sa simula, at dapat ay sa loob ng susunod na 2 taon.",
+      "counterfeit": "Hindi pinapayagan ng Anston ang mga peke. Pakitanggal ang \"{term}\" at orihinal na item lang ang ilista.",
+      "authenticity": "Binabanggit ng listing mo ang {brands}. Madalas pinepeke ang ganitong mga brand, kaya pakikumpirma sa ibaba na orihinal ang item."
     },
     "editTitle": "I-edit ang listing",
     "saveChanges": "I-save ang mga pagbabago",
@@ -364,7 +369,8 @@
     "shapeWide": "Malapad",
     "shapeTall": "Matangkad",
     "savePhoto": "I-save ang photo",
-    "editFailed": "Hindi ma-save ang na-edit na photo. Subukan ulit."
+    "editFailed": "Hindi ma-save ang na-edit na photo. Subukan ulit.",
+    "authenticityConfirm": "Kinukumpirma ko na orihinal ang item na ito (hindi peke o replica), at makakapagpakita ako ng patunay tulad ng resibo o serial number kung hihingin ng Anston."
   },
   "account": {
     "title": "Ang account mo",
@@ -507,7 +513,13 @@
       "title": "Patakaran sa Cookie"
     },
     "updated": "Huling na-update: {date}",
-    "englishNote": "Nakasulat sa Ingles ang dokumentong ito, at ang bersyong Ingles ang opisyal."
+    "englishNote": "Nakasulat sa Ingles ang dokumentong ito, at ang bersyong Ingles ang opisyal.",
+    "ip": {
+      "title": "Patakaran sa Copyright at IP"
+    },
+    "reportIp": {
+      "title": "Mag-ulat ng problema sa copyright o trademark"
+    }
   },
   "messages": {
     "title": "Mga mensahe",

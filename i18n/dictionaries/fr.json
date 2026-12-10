@@ -80,7 +80,8 @@
     "privacy": "Politique de confidentialité",
     "terms": "Conditions d'utilisation",
     "cookies": "Politique relative aux cookies",
-    "follow": "Suivez-nous"
+    "follow": "Suivez-nous",
+    "ip": "Droits d'auteur et PI"
   },
   "browse": {
     "title": "Parcourir les annonces",
@@ -210,7 +211,9 @@
     "calEnd": "Fin",
     "calTaken": "Certaines de ces dates sont déjà réservées. Choisissez d'autres dates.",
     "calClear": "Effacer les dates",
-    "offerYouPay": "Si elle est acceptée, vous paierez {amount} (plus la livraison, le cas échéant)."
+    "offerYouPay": "Si elle est acceptée, vous paierez {amount} (plus la livraison, le cas échéant).",
+    "reportIpLink": "Vous êtes titulaire de la marque ou des droits d'auteur ? Signalez-le ici",
+    "heldNote": "Votre annonce est en attente pendant que nous vérifions que l'article est authentique. Cela prend généralement 1 à 2 jours, et nous vous enverrons un e-mail."
   },
   "cart": {
     "title": "Votre panier",
@@ -309,7 +312,9 @@
       "cityMismatch": "Cette ville ne se trouve pas dans l'État et le pays choisis. Vérifiez votre localisation.",
       "refund": "Indiquez si vous acceptez les remboursements.",
       "availability": "Choisissez au moins un jour, avec des horaires assez longs pour une séance.",
-      "rentalDates": "Vérifiez les dates disponibles : chacune a un début et une fin, la fin ne peut pas précéder le début, et elles doivent être dans les 2 prochaines années."
+      "rentalDates": "Vérifiez les dates disponibles : chacune a un début et une fin, la fin ne peut pas précéder le début, et elles doivent être dans les 2 prochaines années.",
+      "counterfeit": "Anston n'autorise pas les contrefaçons. Veuillez supprimer « {term} » et ne publier que des articles authentiques.",
+      "authenticity": "Votre annonce mentionne {brands}. Ces marques sont souvent contrefaites : veuillez confirmer ci-dessous que l'article est authentique."
     },
     "editTitle": "Modifier l'annonce",
     "saveChanges": "Enregistrer les modifications",
@@ -364,7 +369,8 @@
     "shapeWide": "Paysage",
     "shapeTall": "Portrait",
     "savePhoto": "Enregistrer la photo",
-    "editFailed": "Impossible d'enregistrer la photo modifiée. Réessayez."
+    "editFailed": "Impossible d'enregistrer la photo modifiée. Réessayez.",
+    "authenticityConfirm": "Je confirme que cet article est authentique (pas une contrefaçon ni une réplique) et je peux fournir une preuve, comme un reçu ou un numéro de série, si Anston le demande."
   },
   "account": {
     "title": "Votre compte",
@@ -507,7 +513,13 @@
       "title": "Politique relative aux cookies"
     },
     "updated": "Dernière mise à jour : {date}",
-    "englishNote": "Ce document est rédigé en anglais, qui en est la version officielle."
+    "englishNote": "Ce document est rédigé en anglais, qui en est la version officielle.",
+    "ip": {
+      "title": "Politique de droits d'auteur et PI"
+    },
+    "reportIp": {
+      "title": "Signaler un problème de droits d'auteur ou de marque"
+    }
   },
   "messages": {
     "title": "Messages",

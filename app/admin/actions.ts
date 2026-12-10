@@ -30,11 +30,11 @@ export async function resolveReport(fd: FormData) {
   const supabase = admin.supabase;
   const id = text(fd, "id");
   const outcome = text(fd, "outcome");
-  if (!isId(id) || !["dismiss", "hold", "remove", "suspend"].includes(outcome)) return;
+  if (!isId(id) || !["dismiss", "hold", "remove", "strike", "suspend"].includes(outcome)) return;
 
   const { data: report } = await supabase
     .from("reports")
-    .select("id, listing_id, listing:listings ( seller_id )")
+    .select("id, listing_id, reason, listing:listings ( seller_id )")
     .eq("id", id)
     .maybeSingle();
   if (!report) return;
@@ -59,6 +59,17 @@ export async function resolveReport(fd: FormData) {
       .in("status", ["open", "reviewing"]);
   } else {
     await supabase.from("reports").update({ status: "actioned", ...done }).eq("id", id);
+  }
+
+  // Counterfeit or IP: removing the listing also gives the seller a strike.
+  if (outcome === "strike" && listing?.seller_id && report.listing_id) {
+    const { error } = await supabase.rpc("add_ip_strike", {
+      p_seller: listing.seller_id,
+      p_listing: report.listing_id,
+      p_source: "report",
+      p_reason: report.reason === "counterfeit" ? "counterfeit item" : "uses someone else's copyright or trademark",
+    });
+    if (error) console.error("resolveReport strike", error.message);
   }
 
   if (outcome === "suspend" && listing?.seller_id) {
@@ -120,4 +131,117 @@ export async function reviewBusiness(fd: FormData) {
   if (error) console.error("review business", error.message);
   revalidatePath("/admin/businesses");
   revalidatePath("/businesses");
+}
+
+// ---------------------------------------------------------------------------
+// Copyright and trademark claims (/admin/ip)
+// ---------------------------------------------------------------------------
+
+// remove: take down every listing in the claim and give each seller a strike.
+// dismiss: not valid (not their brand, not a real copy, missing info).
+// restore: the seller sent a valid counter-notice (or proof it's genuine):
+//   bring the listings back and take the strikes away.
+export async function resolveIpClaim(fd: FormData) {
+  const admin = await requireAdmin();
+  const supabase = admin.supabase;
+  const id = text(fd, "id");
+  const outcome = text(fd, "outcome");
+  if (!isId(id) || !["remove", "dismiss", "restore"].includes(outcome)) return;
+
+  const { data: claim } = await supabase.from("ip_claims").select("id, claim_type, listing_ids").eq("id", id).maybeSingle();
+  if (!claim) return;
+  const listingIds = (claim.listing_ids ?? []) as string[];
+  const done = { resolved_by: admin.user.id, resolved_at: new Date().toISOString(), admin_note: text(fd, "note").slice(0, 2000) || null };
+
+  if (outcome === "remove" && listingIds.length > 0) {
+    const { data: listings } = await supabase.from("listings").select("id, seller_id").in("id", listingIds);
+    await supabase.from("listings").update({ status: "removed" }).in("id", listingIds);
+    const reason =
+      claim.claim_type === "counterfeit"
+        ? "a brand owner reported it as counterfeit"
+        : claim.claim_type === "trademark"
+          ? "a trademark owner reported it"
+          : "a copyright owner reported it";
+    for (const l of listings ?? []) {
+      const { error } = await supabase.rpc("add_ip_strike", { p_seller: l.seller_id, p_listing: l.id, p_source: "ip_claim", p_reason: reason });
+      if (error) console.error("resolveIpClaim strike", error.message);
+    }
+  }
+
+  if (outcome === "restore" && listingIds.length > 0) {
+    await supabase.from("listings").update({ status: "active" }).in("id", listingIds).eq("status", "removed");
+    await supabase.from("ip_strikes").delete().in("listing_id", listingIds).eq("source", "ip_claim");
+  }
+
+  const status = outcome === "remove" ? "actioned" : outcome === "restore" ? "restored" : "dismissed";
+  const { error } = await supabase.from("ip_claims").update({ status, ...done }).eq("id", id);
+  if (error) console.error("resolveIpClaim", error.message);
+  revalidatePath("/admin/ip");
+  for (const l of listingIds) revalidatePath(`/listing/${l}`);
+  refresh();
+}
+
+// ---------------------------------------------------------------------------
+// Brand checks (/admin/brands)
+// ---------------------------------------------------------------------------
+
+// approve: looks genuine (makes a held listing live).
+// hold: hide it and ask the seller for proof (email them).
+// remove: counterfeit: remove it and give the seller a strike.
+export async function reviewBrand(fd: FormData) {
+  const admin = await requireAdmin();
+  const supabase = admin.supabase;
+  const id = text(fd, "id");
+  const decision = text(fd, "decision");
+  if (!isId(id) || !["approve", "hold", "remove"].includes(decision)) return;
+
+  const { data: listing } = await supabase.from("listings").select("id, seller_id, status").eq("id", id).maybeSingle();
+  if (!listing) return;
+  const reviewed = new Date().toISOString();
+
+  if (decision === "approve") {
+    const update: Record<string, unknown> = { brand_reviewed_at: reviewed };
+    if (listing.status === "suspended") update.status = "active";
+    await supabase.from("listings").update(update).eq("id", id);
+  } else if (decision === "hold") {
+    await supabase.from("listings").update({ status: "suspended" }).eq("id", id);
+  } else {
+    await supabase.from("listings").update({ status: "removed", brand_reviewed_at: reviewed }).eq("id", id);
+    const { error } = await supabase.rpc("add_ip_strike", {
+      p_seller: listing.seller_id,
+      p_listing: id,
+      p_source: "brand_check",
+      p_reason: "counterfeit item",
+    });
+    if (error) console.error("reviewBrand strike", error.message);
+  }
+  revalidatePath("/admin/brands");
+  refresh(id);
+}
+
+// Take back a strike given by mistake.
+export async function removeStrike(fd: FormData) {
+  const admin = await requireAdmin();
+  const id = text(fd, "id");
+  const back = text(fd, "back");
+  if (!isId(id)) return;
+  const { error } = await admin.supabase.from("ip_strikes").delete().eq("id", id);
+  if (error) console.error("removeStrike", error.message);
+  if (back.startsWith("/admin/members/")) revalidatePath(back);
+}
+
+// ---------------------------------------------------------------------------
+// INFORM Consumers Act (/admin/inform)
+// ---------------------------------------------------------------------------
+export async function setInformVerified(fd: FormData) {
+  const admin = await requireAdmin();
+  const id = text(fd, "id");
+  if (!isId(id)) return;
+  const verified = text(fd, "verified") === "true";
+  const { error } = await admin.supabase
+    .from("profiles")
+    .update({ inform_verified_at: verified ? new Date().toISOString() : null, inform_note: text(fd, "note").slice(0, 1000) || null })
+    .eq("id", id);
+  if (error) console.error("setInformVerified", error.message);
+  revalidatePath("/admin/inform");
 }

@@ -80,7 +80,8 @@
     "privacy": "Kebijakan Privasi",
     "terms": "Ketentuan Layanan",
     "cookies": "Kebijakan Cookie",
-    "follow": "Ikuti kami"
+    "follow": "Ikuti kami",
+    "ip": "Hak Cipta & KI"
   },
   "browse": {
     "title": "Lihat iklan",
@@ -210,7 +211,9 @@
     "calEnd": "Selesai",
     "calTaken": "Sebagian tanggal itu sudah dipesan. Pilih tanggal lain.",
     "calClear": "Hapus tanggal",
-    "offerYouPay": "Jika diterima, Anda membayar {amount} (ditambah ongkir, jika ada)."
+    "offerYouPay": "Jika diterima, Anda membayar {amount} (ditambah ongkir, jika ada).",
+    "reportIpLink": "Pemilik merek atau hak cipta? Laporkan di sini",
+    "heldNote": "Listing Anda ditahan sementara kami memeriksa keaslian barang. Biasanya memakan waktu 1 sampai 2 hari, dan kami akan mengirimi Anda email."
   },
   "cart": {
     "title": "Keranjang Anda",
@@ -309,7 +312,9 @@
       "cityMismatch": "Kota itu tidak ada di provinsi dan negara yang Anda pilih. Periksa lokasi Anda.",
       "refund": "Pilih apakah Anda menerima pengembalian dana.",
       "availability": "Pilih minimal satu hari, dengan jam yang cukup untuk satu sesi.",
-      "rentalDates": "Periksa tanggal tersedia: setiap rentang butuh awal dan akhir, akhir tidak boleh sebelum awal, dan tanggal harus dalam 2 tahun ke depan."
+      "rentalDates": "Periksa tanggal tersedia: setiap rentang butuh awal dan akhir, akhir tidak boleh sebelum awal, dan tanggal harus dalam 2 tahun ke depan.",
+      "counterfeit": "Anston tidak mengizinkan barang palsu. Hapus \"{term}\" dan hanya jual barang asli.",
+      "authenticity": "Listing Anda menyebut {brands}. Merek seperti ini sering dipalsukan, jadi konfirmasikan di bawah bahwa barang ini asli."
     },
     "editTitle": "Edit iklan",
     "saveChanges": "Simpan perubahan",
@@ -364,7 +369,8 @@
     "shapeWide": "Lebar",
     "shapeTall": "Tinggi",
     "savePhoto": "Simpan foto",
-    "editFailed": "Foto yang diedit tidak bisa disimpan. Coba lagi."
+    "editFailed": "Foto yang diedit tidak bisa disimpan. Coba lagi.",
+    "authenticityConfirm": "Saya menyatakan barang ini asli (bukan palsu atau replika), dan saya dapat menunjukkan bukti seperti struk atau nomor seri jika Anston memintanya."
   },
   "account": {
     "title": "Akun Anda",
@@ -507,7 +513,13 @@
       "title": "Kebijakan Cookie"
     },
     "updated": "Terakhir diperbarui: {date}",
-    "englishNote": "Dokumen ini ditulis dalam bahasa Inggris, dan versi bahasa Inggris adalah versi resmi."
+    "englishNote": "Dokumen ini ditulis dalam bahasa Inggris, dan versi bahasa Inggris adalah versi resmi.",
+    "ip": {
+      "title": "Kebijakan Hak Cipta & KI"
+    },
+    "reportIp": {
+      "title": "Laporkan masalah hak cipta atau merek dagang"
+    }
   },
   "messages": {
     "title": "Pesan",

@@ -35,7 +35,7 @@ export default async function EditListingPage({ params }: { params: Promise<{ id
   const { data: listing } = await supabase
     .from("listings")
     .select(
-      `id, seller_id, category_id, title, description, condition, currency, quantity, attributes,
+      `id, seller_id, category_id, title, description, condition, currency, quantity, attributes, authenticity_confirmed,
        country_code, region, city, ships, local_pickup, shipping_cents, refund_policy, refund_days, boost_bps,
        listing_modes ( * ), listing_images ( storage_path, position )`,
     )
@@ -94,6 +94,7 @@ export default async function EditListingPage({ params }: { params: Promise<{ id
     // They confirmed these when they first listed it.
     food_rules: "on",
     license_confirm: "on",
+    authenticity_confirm: listing.authenticity_confirmed ? "on" : "",
   };
   // Car, home, business... details (and the promises they ticked).
   const categories = await getCategories(locale);

@@ -5,7 +5,7 @@ import { getLocale } from "@/i18n/server";
 import { formatPrice } from "@/lib/listings";
 import { requireMember } from "@/lib/member";
 import { ConfirmButton, LocalTime } from "../../../listing/[id]/listing-actions";
-import { setListingSuspended, setSuspended } from "../../actions";
+import { removeStrike, setListingSuspended, setSuspended } from "../../actions";
 import AdminNav from "../../admin-nav";
 
 export const metadata: Metadata = { title: "Member | Anston", robots: { index: false } };
@@ -89,7 +89,7 @@ export default async function MemberPage({ params }: { params: Params }) {
     iso ? <LocalTime iso={iso} locale={locale} withTime={withTime} /> : "—";
 
   const orderSelect = "id, created_at, status, total_cents, currency, listing:listings ( id, title )";
-  const [listings, purchases, sales, offers, bids, bookings, chats, reportsFiled, reportsAgainst] = await Promise.all([
+  const [listings, purchases, sales, offers, bids, bookings, chats, reportsFiled, reportsAgainst, strikes] = await Promise.all([
     supabase.from("listings").select("id, title, status, created_at").eq("seller_id", id).order("created_at", { ascending: false }).limit(100),
     supabase.from("orders").select(orderSelect).eq("buyer_id", id).order("created_at", { ascending: false }).limit(100),
     supabase.from("orders").select(orderSelect).eq("seller_id", id).order("created_at", { ascending: false }).limit(100),
@@ -104,8 +104,9 @@ export default async function MemberPage({ params }: { params: Params }) {
       .limit(50),
     supabase.from("reports").select("id, reason, status, created_at, listing:listings ( id, title )").eq("reporter_id", id).order("created_at", { ascending: false }).limit(50),
     supabase.from("reports").select("id, reason, status, created_at, listing:listings!inner ( id, title, seller_id )").eq("listing.seller_id", id).order("created_at", { ascending: false }).limit(50),
+    supabase.from("ip_strikes").select("id, source, reason, created_at, listing:listings ( id, title )").eq("seller_id", id).order("created_at", { ascending: false }).limit(50),
   ]);
-  for (const r of [listings, purchases, sales, offers, bids, bookings, chats, reportsFiled, reportsAgainst]) {
+  for (const r of [listings, purchases, sales, offers, bids, bookings, chats, reportsFiled, reportsAgainst, strikes]) {
     if (r.error) console.error("admin member page", r.error.message);
   }
 
@@ -123,6 +124,8 @@ export default async function MemberPage({ params }: { params: Params }) {
   const C = (chats.data ?? []) as unknown as Chat[];
   const RF = (reportsFiled.data ?? []) as unknown as Report[];
   const RA = (reportsAgainst.data ?? []) as unknown as Report[];
+  type Strike = { id: string; source: string; reason: string; created_at: string; listing: ListingRef };
+  const ST = (strikes.data ?? []) as unknown as Strike[];
   const location = [m.city, m.region, m.country_code].filter(Boolean).join(", ");
 
   const orderList = (rows: OrderRow[]) =>
@@ -274,6 +277,25 @@ export default async function MemberPage({ params }: { params: Params }) {
           <p className="text-xs text-gray-500 mt-2">Message text is private and isn&apos;t shown here.</p>
         </Section>
 
+        <Section title="Counterfeit / IP strikes (3 in 12 months suspends)" count={ST.length}>
+          {ST.length === 0 ? empty : (
+            <ul className="divide-y text-sm">
+              {ST.map((st) => (
+                <li key={st.id} className="py-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <ListingLink listing={st.listing} />
+                  <Pill tone="red">{st.source.replace("_", " ")}</Pill>
+                  <span className="text-gray-600">{st.reason}</span>
+                  <span className="text-gray-500">{time(st.created_at, false)}</span>
+                  <form action={removeStrike} className="ms-auto">
+                    <input type="hidden" name="id" value={st.id} />
+                    <input type="hidden" name="back" value={`/admin/members/${id}`} />
+                    <ConfirmButton message="Remove this strike?" className="text-xs underline">Remove strike</ConfirmButton>
+                  </form>
+                </li>
+              ))}
+            </ul>
+          )}
+        </Section>
         <Section title="Reports on their listings" count={RA.length}>
           {RA.length === 0 ? empty : (
             <ul className="divide-y text-sm">
