@@ -3,7 +3,7 @@
 // in other languages show a short note saying so (see i18n dictionaries).
 // When anything here changes, update EFFECTIVE_DATE.
 
-export const EFFECTIVE_DATE = "December 9, 2026";
+export const EFFECTIVE_DATE = "December 10, 2026";
 export const CONTACT_EMAIL = "support@myanston.com";
 
 export type LegalSection = { heading: string; paragraphs?: string[]; bullets?: string[]; after?: string[] };
@@ -58,7 +58,8 @@ export const privacyPolicy: LegalDoc = {
         "To create and run your account and let you log in.",
         "To show your listings, and your username, to other users.",
         "To make bids, offers, rentals, bookings and messages work between buyers and sellers.",
-        "To send account emails or texts, such as verification links and codes and password resets, and emails about activity on your listings and deals (new messages, offers, bids and booking requests). You can turn activity emails off on your account page.",
+        "To send account emails or texts, such as verification links and codes and password resets, and emails about activity on your listings and deals (new messages, offers, bids and booking requests). You can turn activity emails off on your account page. If you sign up with a phone number, we text you only verification codes and account security messages; message and data rates may apply, and you can reply STOP to opt out of texts.",
+        "To send you news and special offers by email, only if you choose to get them (at sign-up or on your account page). You can turn them off at any time on your account page or with the unsubscribe link in any marketing email.",
         "To keep the marketplace safe: checking ages, reviewing reports, and preventing fraud, spam and prohibited listings.",
         "To answer your questions and improve the Service. Authorized Anston staff can view your account details and activity (such as your email or phone number, listings, orders, offers and bids) to give support, resolve problems and enforce our rules.",
         "To meet legal obligations.",
@@ -154,14 +155,17 @@ export const termsOfService: LegalDoc = {
         "You must give accurate information and keep your account details up to date.",
         "You may have one personal account. You are responsible for everything that happens under your account, so keep your password safe and tell us right away if you think someone else is using it.",
         "You may not use Anston if we have suspended or banned you, or if the law where you live does not allow it.",
+        "Because of U.S. sanctions laws, Anston is not available to people in Cuba, Iran, North Korea, Syria, or the Crimea, Donetsk or Luhansk regions of Ukraine, or to anyone on a U.S. government sanctions list, and you may not use Anston to buy from, sell to or deal with them.",
       ],
     },
     {
       heading: "2. Anston is a marketplace",
       paragraphs: [
         "Anston provides a place for people to list, find and arrange deals with each other. Unless we clearly say otherwise, we are not the buyer, seller, renter, landlord or service provider, and we are not a party to the deals between users. We do not own, inspect, or guarantee the items and services listed, and we do not employ the people who offer services. Users are responsible for their listings, their deals and their conduct.",
+        "To be clear: Anston is a technology platform only. Anston is not a motor vehicle dealer, real estate broker or agent, auctioneer, employer, staffing agency, food producer or escrow agent. Anston does not take ownership of any item, vehicle, property or business listed, does not negotiate for anyone, and does not hold titles or deeds. Auctions on Anston are run entirely online by the sellers who create them, with bids placed through the website; Anston does not conduct live-bid auctions. Sellers who need a license to sell (for example, a dealer license for selling vehicles as a business, or a real estate license for selling property for others) are responsible for having it.",
         "Buyers can pay for items through Anston checkout, which is run by Stripe. The payment goes to Anston, which collects it on the seller's behalf and sends the seller their share once they have set up payouts (\"Get paid\"). Until then, the seller's money is held for them. It is not refunded to the buyer just because payouts are not set up yet, and we will remind the seller by email. Sellers' money is sent no sooner than 7 days after the purchase, and not while a refund request is open. For deals arranged in person, buyers and sellers arrange payment and handover between themselves: please meet in safe, public places, inspect items before paying, and never send money to someone you don't trust.",
         "Payment processing services for sellers on Anston are provided by Stripe and are subject to the Stripe Connected Account Agreement, which includes the Stripe Terms of Service (together, the \"Stripe Services Agreement\"). By setting up payouts, you agree to be bound by the Stripe Services Agreement, as Stripe may change it from time to time. As a condition of Anston enabling payment processing through Stripe, you agree to give Anston accurate and complete information about you and your business, and you authorize Anston to share it and transaction information related to your use of the payment processing services provided by Stripe.",
+        "Sales tax: for sales paid through Anston checkout, Anston acts as the marketplace provider (also called marketplace facilitator) and collects and pays the sales tax the law requires on those sales, including in Texas. Anston certifies to its sellers that it collects and remits sales and use tax on their sales made through Anston checkout, so sellers do not collect it again on those sales. Sales tax is added at checkout based on the buyer's address and is not part of the seller's payout. Sellers remain responsible for taxes on their income, for any tax permits their own state requires (Texas sellers may still need a Texas sales tax permit and must report marketplace sales on their returns), and for taxes on deals arranged outside Anston checkout.",
         "Sellers are responsible for honoring their refund policy and for any taxes on their income. Because Anston collects payments, refunds and card disputes are handled through Anston. Buyers can request a refund on the order page within 7 days of paying; after that, refund requests are not accepted (refunds required by law still apply). The seller, or Anston, approves or declines each request, and an approved refund returns the buyer's full payment. If a buyer is refunded or wins a dispute on a sale, Anston may recover the seller's share from money held for the seller or from their future payouts.",
       ],
     },
@@ -177,7 +181,7 @@ export const termsOfService: LegalDoc = {
         "Vehicles: the details you give (year, make, model, mileage, title status and VIN) are true, and the title is in your name or you can pay off any lien at the sale. When you sell, you give the buyer everything the law requires to transfer ownership (in Texas, the signed title with the odometer reading and a signed Application for Texas Title, Form 130-U).",
         "Homes and apartments: you own the property or are allowed to sell or rent it, your listing follows fair housing laws (it describes the property, not who may live there, and states no preference based on race, color, religion, sex, disability, familial status or national origin), and you give buyers the disclosures the law requires, such as the Texas seller's disclosure notice.",
         "Businesses for sale: you own the business or are allowed to sell it, and the revenue, cash flow and other figures you give are true to the best of your knowledge.",
-        "For homemade food, you follow your local food laws (in Texas, the cottage food rules, including labeling and the items allowed). Homemade food is not inspected by Anston or, in many places, by any health department. Buyers eat it at their own risk, and sellers are fully responsible for its safety, ingredients and allergen information.",
+        "For homemade food, you follow your state's food laws (in Texas, the cottage food rules, including labeling, the items allowed and the yearly sales limit). Homemade food is local only on Anston: it can't be shipped, and it must be picked up by the buyer or delivered in person by you (or your employee or household member) within your state. Homemade food is not inspected by Anston or, in many places, by any health department. Buyers eat it at their own risk, and sellers are fully responsible for its safety, ingredients and allergen information.",
       ],
     },
     {

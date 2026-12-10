@@ -274,6 +274,7 @@ function SignUpForm({
             className={input}
           />
           <span className="text-xs text-gray-500">{text.phoneHint}</span>
+          <span className="block text-xs text-gray-500 mt-1">{text.smsConsent}</span>
         </label>
       )}
 
@@ -295,6 +296,10 @@ function SignUpForm({
       </label>
 
       <TermsCheckbox text={text} legal={legal} />
+      <label className="flex items-start gap-2 text-sm">
+        <input type="checkbox" name="marketing" defaultChecked={state.values?.marketing === "on"} className="w-4 h-4 mt-0.5 accent-[#7A1E2B]" />
+        <span>{text.marketingOptIn}</span>
+      </label>
       <ErrorMessage state={state} text={text} />
       <button type="submit" disabled={pending || !usernameOk || !passwordValid} className={primary}>
         {pending ? text.working : text.createAccount}

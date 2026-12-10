@@ -370,7 +370,8 @@
     "shapeTall": "Vertical",
     "savePhoto": "Salvar foto",
     "editFailed": "Não foi possível salvar a foto editada. Tente de novo.",
-    "authenticityConfirm": "Confirmo que este item é original (não é falsificado nem réplica) e posso mostrar uma prova, como recibo ou número de série, se a Anston pedir."
+    "authenticityConfirm": "Confirmo que este item é original (não é falsificado nem réplica) e posso mostrar uma prova, como recibo ou número de série, se a Anston pedir.",
+    "homemadeLocal": "Na Anston, comida caseira é apenas local: os compradores retiram ou você entrega em mãos dentro do seu estado. Não pode ser enviada."
   },
   "account": {
     "title": "Sua conta",
@@ -455,7 +456,9 @@
     "save": "Salvar",
     "emailsTitle": "Notificações por e-mail",
     "emailsLabel": "Envie-me um e-mail sobre novas mensagens, ofertas, lances e pedidos de reserva.",
-    "emailsSaved": "Suas configurações de e-mail foram salvas."
+    "emailsSaved": "Suas configurações de e-mail foram salvas.",
+    "smsConsent": "Ao se cadastrar com um número de telefone, você concorda em receber SMS da Anston com códigos de verificação. Podem ser cobradas tarifas de mensagens e dados. Responda STOP para cancelar.",
+    "marketingOptIn": "Envie-me novidades e ofertas especiais da Anston por e-mail (opcional)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Onde você ou sua empresa está. Não pode ser alterado depois.",
     "countryMissing": "Escolha seu país.",
     "secureNote": "Leva cerca de 5 minutos na página segura da Stripe. A Anston nunca vê seu documento nem seus dados bancários.",
-    "heldCount": "Vendas aguardando repasse para você: {n}. Adicione seus dados bancários para receber o dinheiro."
+    "heldCount": "Vendas aguardando repasse para você: {n}. Adicione seus dados bancários para receber o dinheiro.",
+    "taxNote": "Imposto sobre vendas: nas vendas pagas pelo checkout da Anston, a Anston é a provedora do marketplace, então cobra e paga o imposto dessas vendas por você. O imposto é adicionado ao comprador no checkout e não faz parte do seu repasse."
   },
   "checkout": {
     "buyNow": "Comprar agora",
@@ -772,11 +776,13 @@
       "suspended": "Sua conta está suspensa.",
       "setup": "Os pagamentos online ainda não estão ativados. Volte em breve.",
       "error": "Algo deu errado ao iniciar o pagamento. Tente novamente.",
-      "cancelled": "Pagamento cancelado. Você não foi cobrado."
+      "cancelled": "Pagamento cancelado. Você não foi cobrado.",
+      "local": "Comida caseira é apenas local. Confirme que vai retirar ou receber a entrega em mãos e tente novamente."
     },
     "item": "Item",
     "serviceFee": "Taxa de serviço ({n}%)",
-    "serviceFeePlain": "Taxa de serviço"
+    "serviceFeePlain": "Taxa de serviço",
+    "localConfirm": "Isto é comida caseira, então é apenas local: vou retirar ou o vendedor vai entregar em mãos em {place}. Não pode ser enviada."
   },
   "profile": {
     "title": "Foto de perfil e dados",

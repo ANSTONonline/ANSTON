@@ -4,15 +4,19 @@
 // the server.
 
 import { City, Country, State } from "country-state-city";
+import { isSanctionedCountry } from "./sanctions";
 
 export type Region = { code: string; name: string };
 
+// Every country except those under full U.S. sanctions (see lib/sanctions.ts).
 export function allCountryCodes(): string[] {
-  return Country.getAllCountries().map((c) => c.isoCode);
+  return Country.getAllCountries()
+    .map((c) => c.isoCode)
+    .filter((code) => !isSanctionedCountry(code));
 }
 
 export function isCountry(code: string) {
-  return Boolean(Country.getCountryByCode(code));
+  return Boolean(Country.getCountryByCode(code)) && !isSanctionedCountry(code);
 }
 
 export function regionsOf(country: string): Region[] {

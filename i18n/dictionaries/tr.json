@@ -370,7 +370,8 @@
     "shapeTall": "Dikey",
     "savePhoto": "Fotoğrafı kaydet",
     "editFailed": "Düzenlenen fotoğraf kaydedilemedi. Tekrar deneyin.",
-    "authenticityConfirm": "Bu ürünün orijinal olduğunu (sahte veya replika olmadığını) onaylıyorum ve Anston isterse fiş veya seri numarası gibi bir kanıt gösterebilirim."
+    "authenticityConfirm": "Bu ürünün orijinal olduğunu (sahte veya replika olmadığını) onaylıyorum ve Anston isterse fiş veya seri numarası gibi bir kanıt gösterebilirim.",
+    "homemadeLocal": "Anston'da ev yapımı yiyecekler yalnızca yereldir: alıcılar kendileri alır veya siz eyaletiniz içinde elden teslim edersiniz. Kargoyla gönderilemez."
   },
   "account": {
     "title": "Hesabınız",
@@ -455,7 +456,9 @@
     "save": "Kaydet",
     "emailsTitle": "E-posta bildirimleri",
     "emailsLabel": "Yeni mesajlar, teklifler, açık artırma teklifleri ve rezervasyon talepleri için bana e-posta gönder.",
-    "emailsSaved": "E-posta ayarlarınız kaydedildi."
+    "emailsSaved": "E-posta ayarlarınız kaydedildi.",
+    "smsConsent": "Telefon numarasıyla kaydolarak Anston'dan doğrulama kodu içeren SMS'ler almayı kabul edersiniz. Mesaj ve veri ücretleri uygulanabilir. Durdurmak için STOP yazarak yanıtlayın.",
+    "marketingOptIn": "Anston'un haberlerini ve özel tekliflerini bana e-postayla gönderin (isteğe bağlı)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Sizin veya işletmenizin bulunduğu yer. Daha sonra değiştirilemez.",
     "countryMissing": "Lütfen ülkenizi seçin.",
     "secureNote": "Stripe'ın güvenli sayfasında yaklaşık 5 dakika sürer. Anston kimliğinizi veya banka bilgilerinizi asla görmez.",
-    "heldCount": "Size ödenmeyi bekleyen satışlar: {n}. Parayı almak için banka bilgilerinizi ekleyin."
+    "heldCount": "Size ödenmeyi bekleyen satışlar: {n}. Parayı almak için banka bilgilerinizi ekleyin.",
+    "taxNote": "Satış vergisi: Anston ödemesiyle yapılan satışlarda Anston pazar yeri sağlayıcısıdır; bu satışların satış vergisini sizin adınıza tahsil eder ve öder. Vergi ödeme sırasında alıcıya eklenir ve ödemenize dahil değildir."
   },
   "checkout": {
     "buyNow": "Hemen al",
@@ -772,11 +776,13 @@
       "suspended": "Hesabın askıya alındı.",
       "setup": "Çevrimiçi ödemeler henüz açılmadı. Lütfen kısa süre sonra tekrar bak.",
       "error": "Ödeme başlatılırken bir sorun oluştu. Lütfen tekrar dene.",
-      "cancelled": "Ödeme iptal edildi. Senden ücret alınmadı."
+      "cancelled": "Ödeme iptal edildi. Senden ücret alınmadı.",
+      "local": "Ev yapımı yiyecekler yalnızca yereldir. Lütfen kendiniz alacağınızı veya elden teslim alacağınızı onaylayıp tekrar deneyin."
     },
     "item": "Ürün",
     "serviceFee": "Hizmet bedeli (%{n})",
-    "serviceFeePlain": "Hizmet bedeli"
+    "serviceFeePlain": "Hizmet bedeli",
+    "localConfirm": "Bu ev yapımı bir yiyecek, bu yüzden yalnızca yerel: {place} içinde kendim alacağım veya satıcı elden teslim edecek. Kargoyla gönderilemez."
   },
   "profile": {
     "title": "Profil fotoğrafı ve bilgiler",

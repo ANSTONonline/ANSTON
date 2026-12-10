@@ -80,7 +80,7 @@ export default async function Home() {
             </span>
           ))}
         </div>
-        <h2 className="winter-text relative text-5xl font-bold mb-4 tracking-wide">Anston</h2>
+        <h1 className="winter-text relative text-5xl font-bold mb-4 tracking-wide">Anston</h1>
         <p className="winter-text relative text-xl mb-2">{t.hero.tagline}</p>
         <p className="winter-text relative text-sm mb-8 opacity-90">{t.hero.modes}</p>
         <div className="relative flex gap-4">
@@ -100,7 +100,7 @@ export default async function Home() {
 
       {/* Categories */}
       <section className="px-4 sm:px-8 py-16 bg-gray-50">
-        <h3 className="text-3xl font-bold text-center mb-1">{t.categories.title}</h3>
+        <h2 className="text-3xl font-bold text-center mb-1">{t.categories.title}</h2>
         <p className="text-gray-500 text-center mb-10">{t.categories.subtitle}</p>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
@@ -124,7 +124,7 @@ export default async function Home() {
       {/* Featured Listings */}
       <section className="px-4 sm:px-8 py-16 max-w-6xl mx-auto">
         <div className="flex items-center justify-between mb-2">
-          <h3 className="text-3xl font-bold">{t.featured.title}</h3>
+          <h2 className="text-3xl font-bold">{t.featured.title}</h2>
           <Link href="/browse" className="border rounded-full px-4 py-2 text-sm font-medium hover:border-[#7A1E2B]">
             {t.featured.viewAll}
           </Link>

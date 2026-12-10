@@ -240,7 +240,8 @@ async function readListingForm(
     if ("error" in details) return { error: details.error, field: details.field };
     Object.assign(attributes, details.attributes);
   }
-  const ships = canShip(ui) && checked(fd, "ships");
+  // Homemade food is local only: picked up or delivered in person, never shipped.
+  const ships = canShip(ui) && checked(fd, "ships") && attributes.homemade !== true;
 
   // Counterfeit checks (see lib/counterfeit.ts): words that describe a fake
   // block the listing; a brand that's often faked needs the seller to confirm
@@ -271,7 +272,7 @@ async function readListingForm(
       boost_bps: contactOnly ? 0 : boostBps,
       ships,
       shipping_cents: ships ? cents(text(fd, "shipping_price")) ?? 0 : 0,
-      local_pickup: canShip(ui) ? checked(fd, "local_pickup") : true,
+      local_pickup: canShip(ui) && attributes.homemade !== true ? checked(fd, "local_pickup") : true,
       brand_flags: brandCheck.brands,
       authenticity_confirmed: brandCheck.brands.length > 0 && authenticityConfirmed,
     },

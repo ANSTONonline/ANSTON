@@ -370,7 +370,8 @@
     "shapeTall": "纵向",
     "savePhoto": "保存照片",
     "editFailed": "无法保存编辑后的照片，请重试。",
-    "authenticityConfirm": "我确认此商品为正品（非假冒或仿制品），如 Anston 要求，我可以提供收据或序列号等证明。"
+    "authenticityConfirm": "我确认此商品为正品（非假冒或仿制品），如 Anston 要求，我可以提供收据或序列号等证明。",
+    "homemadeLocal": "在 Anston 上，自制食品仅限本地：买家自取或由您在本州内当面送达。不可邮寄。"
   },
   "account": {
     "title": "我的账户",
@@ -455,7 +456,9 @@
     "save": "保存",
     "emailsTitle": "电子邮件通知",
     "emailsLabel": "有新消息、报价、出价或预订请求时给我发邮件。",
-    "emailsSaved": "您的电子邮件设置已保存。"
+    "emailsSaved": "您的电子邮件设置已保存。",
+    "smsConsent": "使用手机号注册即表示您同意接收 Anston 发送的验证码短信。可能产生短信和流量费用。回复 STOP 退订。",
+    "marketingOptIn": "通过电子邮件向我发送 Anston 的新闻和特别优惠（可选）。"
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "你或你的企业所在地。之后无法更改。",
     "countryMissing": "请选择你的国家/地区。",
     "secureNote": "在 Stripe 安全页面上大约需要 5 分钟。Anston 永远看不到你的身份证件或银行信息。",
-    "heldCount": "等待打款给你的销售：{n} 笔。添加银行信息即可收款。"
+    "heldCount": "等待打款给你的销售：{n} 笔。添加银行信息即可收款。",
+    "taxNote": "销售税：通过 Anston 结账付款的销售，由 Anston 作为平台方代您收取并缴纳销售税。税款在结账时向买家收取，不计入您的收款。"
   },
   "checkout": {
     "buyNow": "立即购买",
@@ -772,11 +776,13 @@
       "suspended": "您的账户已被暂停。",
       "setup": "在线支付尚未开通，请稍后再来。",
       "error": "开始结账时出错，请重试。",
-      "cancelled": "已取消结账，您未被扣款。"
+      "cancelled": "已取消结账，您未被扣款。",
+      "local": "自制食品仅限本地。请确认您将自取或由卖家当面送达，然后重试。"
     },
     "item": "商品",
     "serviceFee": "服务费（{n}%）",
-    "serviceFeePlain": "服务费"
+    "serviceFeePlain": "服务费",
+    "localConfirm": "这是自制食品，仅限本地：我将在 {place} 自取或由卖家当面送达。不可邮寄。"
   },
   "profile": {
     "title": "头像和资料",

@@ -370,7 +370,8 @@
     "shapeTall": "Verticale",
     "savePhoto": "Salva foto",
     "editFailed": "Impossibile salvare la foto modificata. Riprova.",
-    "authenticityConfirm": "Confermo che questo articolo è autentico (non è un falso né una replica) e posso mostrare una prova, come una ricevuta o un numero di serie, se Anston lo richiede."
+    "authenticityConfirm": "Confermo che questo articolo è autentico (non è un falso né una replica) e posso mostrare una prova, come una ricevuta o un numero di serie, se Anston lo richiede.",
+    "homemadeLocal": "Su Anston il cibo fatto in casa è solo locale: gli acquirenti lo ritirano o lo consegni di persona nel tuo stato. Non può essere spedito."
   },
   "account": {
     "title": "Il tuo account",
@@ -455,7 +456,9 @@
     "save": "Salva",
     "emailsTitle": "Notifiche via email",
     "emailsLabel": "Inviami un'email per nuovi messaggi, offerte, puntate e richieste di prenotazione.",
-    "emailsSaved": "Le impostazioni email sono state salvate."
+    "emailsSaved": "Le impostazioni email sono state salvate.",
+    "smsConsent": "Registrandoti con un numero di telefono, accetti di ricevere SMS da Anston con codici di verifica. Potrebbero essere applicati costi per messaggi e dati. Rispondi STOP per disattivarli.",
+    "marketingOptIn": "Inviatemi via email novità e offerte speciali di Anston (facoltativo)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Dove hai sede tu o la tua attività. Non si può cambiare in seguito.",
     "countryMissing": "Scegli il tuo paese.",
     "secureNote": "Circa 5 minuti sulla pagina sicura di Stripe. Anston non vede mai il tuo documento né i tuoi dati bancari.",
-    "heldCount": "Vendite in attesa di pagamento a te: {n}. Aggiungi i dati bancari per ricevere il denaro."
+    "heldCount": "Vendite in attesa di pagamento a te: {n}. Aggiungi i dati bancari per ricevere il denaro.",
+    "taxNote": "Imposta sulle vendite: per le vendite pagate con il checkout di Anston, Anston è il gestore del marketplace, quindi riscuote e versa l'imposta su quelle vendite per te. L'imposta viene aggiunta all'acquirente al pagamento e non fa parte del tuo pagamento."
   },
   "checkout": {
     "buyNow": "Compra ora",
@@ -772,11 +776,13 @@
       "suspended": "Il tuo account è sospeso.",
       "setup": "I pagamenti online non sono ancora attivi. Torna presto.",
       "error": "Si è verificato un problema nell'avvio del pagamento. Riprova.",
-      "cancelled": "Pagamento annullato. Non ti è stato addebitato nulla."
+      "cancelled": "Pagamento annullato. Non ti è stato addebitato nulla.",
+      "local": "Il cibo fatto in casa è solo locale. Conferma che lo ritirerai o lo riceverai di persona, poi riprova."
     },
     "item": "Articolo",
     "serviceFee": "Commissione di servizio ({n}%)",
-    "serviceFeePlain": "Commissione di servizio"
+    "serviceFeePlain": "Commissione di servizio",
+    "localConfirm": "È cibo fatto in casa, quindi solo locale: lo ritirerò o il venditore me lo consegnerà di persona a {place}. Non può essere spedito."
   },
   "profile": {
     "title": "Foto profilo e dati",

@@ -370,7 +370,8 @@
     "shapeTall": "Portrait",
     "savePhoto": "Enregistrer la photo",
     "editFailed": "Impossible d'enregistrer la photo modifiée. Réessayez.",
-    "authenticityConfirm": "Je confirme que cet article est authentique (pas une contrefaçon ni une réplique) et je peux fournir une preuve, comme un reçu ou un numéro de série, si Anston le demande."
+    "authenticityConfirm": "Je confirme que cet article est authentique (pas une contrefaçon ni une réplique) et je peux fournir une preuve, comme un reçu ou un numéro de série, si Anston le demande.",
+    "homemadeLocal": "Sur Anston, les plats faits maison sont uniquement locaux : les acheteurs viennent les chercher ou vous les livrez en main propre dans votre État. Ils ne peuvent pas être expédiés."
   },
   "account": {
     "title": "Votre compte",
@@ -455,7 +456,9 @@
     "save": "Enregistrer",
     "emailsTitle": "Notifications par e-mail",
     "emailsLabel": "M'envoyer un e-mail pour les nouveaux messages, offres, enchères et demandes de réservation.",
-    "emailsSaved": "Vos préférences d'e-mail ont été enregistrées."
+    "emailsSaved": "Vos préférences d'e-mail ont été enregistrées.",
+    "smsConsent": "En vous inscrivant avec un numéro de téléphone, vous acceptez de recevoir des SMS d'Anston contenant des codes de vérification. Des frais de messages et de données peuvent s'appliquer. Répondez STOP pour vous désabonner.",
+    "marketingOptIn": "Envoyez-moi par e-mail les nouveautés et offres spéciales d'Anston (facultatif)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Là où vous ou votre entreprise êtes établis. Impossible de le modifier ensuite.",
     "countryMissing": "Veuillez choisir votre pays.",
     "secureNote": "Environ 5 minutes sur la page sécurisée de Stripe. Anston ne voit jamais votre pièce d'identité ni vos coordonnées bancaires.",
-    "heldCount": "Ventes en attente de paiement : {n}. Ajoutez vos coordonnées bancaires pour recevoir l'argent."
+    "heldCount": "Ventes en attente de paiement : {n}. Ajoutez vos coordonnées bancaires pour recevoir l'argent.",
+    "taxNote": "Taxe de vente : pour les ventes payées via le paiement Anston, Anston est le fournisseur de la place de marché ; il perçoit et reverse la taxe de vente pour vous. Elle est ajoutée pour l'acheteur au paiement et ne fait pas partie de votre versement."
   },
   "checkout": {
     "buyNow": "Acheter maintenant",
@@ -772,11 +776,13 @@
       "suspended": "Votre compte est suspendu.",
       "setup": "Les paiements en ligne ne sont pas encore activés. Revenez bientôt.",
       "error": "Un problème est survenu au démarrage du paiement. Veuillez réessayer.",
-      "cancelled": "Paiement annulé. Vous n'avez pas été débité."
+      "cancelled": "Paiement annulé. Vous n'avez pas été débité.",
+      "local": "Les plats faits maison sont uniquement locaux. Confirmez que vous viendrez les chercher ou qu'ils vous seront remis en main propre, puis réessayez."
     },
     "item": "Article",
     "serviceFee": "Frais de service ({n} %)",
-    "serviceFeePlain": "Frais de service"
+    "serviceFeePlain": "Frais de service",
+    "localConfirm": "C'est un plat fait maison, donc uniquement local : je viendrai le chercher ou le vendeur me le remettra en main propre à {place}. Il ne peut pas être expédié."
   },
   "profile": {
     "title": "Photo de profil et infos",

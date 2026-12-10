@@ -370,7 +370,8 @@
     "shapeTall": "Matangkad",
     "savePhoto": "I-save ang photo",
     "editFailed": "Hindi ma-save ang na-edit na photo. Subukan ulit.",
-    "authenticityConfirm": "Kinukumpirma ko na orihinal ang item na ito (hindi peke o replica), at makakapagpakita ako ng patunay tulad ng resibo o serial number kung hihingin ng Anston."
+    "authenticityConfirm": "Kinukumpirma ko na orihinal ang item na ito (hindi peke o replica), at makakapagpakita ako ng patunay tulad ng resibo o serial number kung hihingin ng Anston.",
+    "homemadeLocal": "Sa Anston, lokal lang ang lutong-bahay na pagkain: kinukuha ito ng mamimili o personal mong inihahatid sa loob ng iyong estado. Hindi ito maipapadala."
   },
   "account": {
     "title": "Ang account mo",
@@ -455,7 +456,9 @@
     "save": "I-save",
     "emailsTitle": "Mga abiso sa email",
     "emailsLabel": "I-email ako tungkol sa mga bagong mensahe, alok, bid at kahilingan sa booking.",
-    "emailsSaved": "Na-save ang iyong mga setting sa email."
+    "emailsSaved": "Na-save ang iyong mga setting sa email.",
+    "smsConsent": "Sa pag-sign up gamit ang numero ng telepono, pumapayag kang makatanggap ng text mula sa Anston na may verification code. Maaaring may singil sa mensahe at data. Mag-reply ng STOP para huminto.",
+    "marketingOptIn": "I-email sa akin ang mga balita at espesyal na alok ng Anston (opsyonal)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Kung saan ka o ang negosyo mo nakabase. Hindi na ito mababago mamaya.",
     "countryMissing": "Pumili ng iyong bansa.",
     "secureNote": "Mga 5 minuto sa secure na page ng Stripe. Hindi kailanman nakikita ng Anston ang ID o bank details mo.",
-    "heldCount": "Mga benta na naghihintay ng payout sa iyo: {n}. Idagdag ang bank details mo para matanggap ang pera."
+    "heldCount": "Mga benta na naghihintay ng payout sa iyo: {n}. Idagdag ang bank details mo para matanggap ang pera.",
+    "taxNote": "Sales tax: para sa mga benta na binayaran sa checkout ng Anston, ang Anston ang marketplace provider kaya ito ang nangongolekta at nagbabayad ng sales tax para sa iyo. Idinadagdag ang buwis sa mamimili sa checkout at hindi kasama sa payout mo."
   },
   "checkout": {
     "buyNow": "Bilhin ngayon",
@@ -772,11 +776,13 @@
       "suspended": "Suspendido ang account mo.",
       "setup": "Hindi pa naka-on ang online na bayad. Bumalik ulit sa lalong madaling panahon.",
       "error": "Nagkaproblema sa pagsisimula ng checkout. Pakisubukang muli.",
-      "cancelled": "Kinansela ang checkout. Hindi ka siningil."
+      "cancelled": "Kinansela ang checkout. Hindi ka siningil.",
+      "local": "Lokal lang ang lutong-bahay na pagkain. Pakikumpirma na kukunin mo ito o personal itong ihahatid sa iyo, saka subukang muli."
     },
     "item": "Item",
     "serviceFee": "Service fee ({n}%)",
-    "serviceFeePlain": "Service fee"
+    "serviceFeePlain": "Service fee",
+    "localConfirm": "Lutong-bahay na pagkain ito kaya lokal lang: kukunin ko ito o personal na ihahatid ng nagbebenta sa {place}. Hindi ito maipapadala."
   },
   "profile": {
     "title": "Profile photo at detalye",
