@@ -314,7 +314,8 @@
       "availability": "Escolha pelo menos um dia, com horário suficiente para uma sessão.",
       "rentalDates": "Confira as datas disponíveis: cada uma precisa de início e fim, o fim não pode ser antes do início e as datas devem estar nos próximos 2 anos.",
       "counterfeit": "A Anston não permite falsificações. Remova \"{term}\" e anuncie apenas itens originais.",
-      "authenticity": "Seu anúncio menciona {brands}. Marcas assim são falsificadas com frequência, então confirme abaixo que o item é original."
+      "authenticity": "Seu anúncio menciona {brands}. Marcas assim são falsificadas com frequência, então confirme abaixo que o item é original.",
+      "prohibited": "A Anston não permite este item (por exemplo, fogos de artifício, vapes, tabaco, armas de fogo, munição ou medicamentos com receita). Veja a seção 4 dos Termos para saber o que não é permitido."
     },
     "editTitle": "Editar anúncio",
     "saveChanges": "Salvar alterações",

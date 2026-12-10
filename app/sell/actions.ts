@@ -9,6 +9,7 @@ import { requireMember } from "@/lib/member";
 import { checkLocation } from "@/lib/places";
 import { WEEKDAYS, isTimeZone, minutesFromTime, type Availability } from "@/lib/availability";
 import { checkBrands, luxuryPriceTooLow } from "@/lib/counterfeit";
+import { findProhibited } from "@/lib/prohibited";
 import { AUCTION_DAYS, CONDITIONS, CURRENCIES, RATE_UNITS, BOOST_OPTIONS, REFUND_DAYS, SESSION_MINUTES } from "@/lib/sell-options";
 
 export type SellErrorCode =
@@ -30,6 +31,7 @@ export type SellErrorCode =
   | "confirm"
   | "counterfeit"
   | "authenticity"
+  | "prohibited"
   | "generic";
 
 // `field`: which detail was wrong (for "details" / "confirm").
@@ -246,6 +248,10 @@ async function readListingForm(
   // Counterfeit checks (see lib/counterfeit.ts): words that describe a fake
   // block the listing; a brand that's often faked needs the seller to confirm
   // it's authentic; a luxury brand priced far too low is held for review.
+  // Items Anston doesn't allow at all (Terms section 4), like fireworks.
+  const prohibited = findProhibited(title, description);
+  if (prohibited) return { error: "prohibited", field: prohibited };
+
   const brandCheck = checkBrands(title, description);
   if (brandCheck.fakeTerm) return { error: "counterfeit", field: brandCheck.fakeTerm };
   const authenticityConfirmed = checked(fd, "authenticity_confirm");

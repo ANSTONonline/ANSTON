@@ -314,7 +314,8 @@
       "availability": "Pumili ng kahit isang araw, na may sapat na oras para sa isang session.",
       "rentalDates": "Tingnan ang mga available na petsa: bawat isa ay may simula at katapusan, hindi puwedeng mauna ang katapusan sa simula, at dapat ay sa loob ng susunod na 2 taon.",
       "counterfeit": "Hindi pinapayagan ng Anston ang mga peke. Pakitanggal ang \"{term}\" at orihinal na item lang ang ilista.",
-      "authenticity": "Binabanggit ng listing mo ang {brands}. Madalas pinepeke ang ganitong mga brand, kaya pakikumpirma sa ibaba na orihinal ang item."
+      "authenticity": "Binabanggit ng listing mo ang {brands}. Madalas pinepeke ang ganitong mga brand, kaya pakikumpirma sa ibaba na orihinal ang item.",
+      "prohibited": "Hindi pinapayagan ng Anston ang item na ito (halimbawa paputok, vape, tabako, baril, bala o gamot na may reseta). Tingnan ang seksyon 4 ng Mga Tuntunin para sa mga hindi pinapayagan."
     },
     "editTitle": "I-edit ang listing",
     "saveChanges": "I-save ang mga pagbabago",
