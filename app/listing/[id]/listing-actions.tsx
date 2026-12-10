@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { allInCents } from "@/lib/fees";
 import { useActionState, useEffect, useState } from "react";
 import type { Dictionary } from "@/i18n/server";
@@ -318,6 +319,7 @@ export function ReportForm({ listingId, text }: { listingId: string; text: Text 
       <label className="block text-sm" htmlFor="report-details">{text.reportDetails}</label>
       <textarea id="report-details" name="details" rows={2} maxLength={2000} className={input} />
       <Feedback state={state} text={text} success={text.reportSent} />
+      <Link href="/report-ip" className="block text-xs text-gray-500 hover:underline">{text.reportIpLink}</Link>
       {!state.ok && (
         <button type="submit" disabled={pending} className="w-full border py-2 rounded-lg text-sm">
           {text.report}
@@ -332,14 +334,20 @@ export function ConfirmButton({
   message,
   className,
   children,
+  name,
+  value,
 }: {
   message: string;
   className?: string;
   children: React.ReactNode;
+  name?: string;
+  value?: string;
 }) {
   return (
     <button
       type="submit"
+      name={name}
+      value={value}
       className={className}
       onClick={(e) => {
         if (!window.confirm(message)) e.preventDefault();

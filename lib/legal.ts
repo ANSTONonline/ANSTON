@@ -3,10 +3,23 @@
 // in other languages show a short note saying so (see i18n dictionaries).
 // When anything here changes, update EFFECTIVE_DATE.
 
-export const EFFECTIVE_DATE = "December 8, 2026";
+export const EFFECTIVE_DATE = "December 9, 2026";
 export const CONTACT_EMAIL = "support@myanston.com";
 
 export type LegalSection = { heading: string; paragraphs?: string[]; bullets?: string[]; after?: string[] };
+
+// Anston's designated agent for copyright notices, as registered with the
+// U.S. Copyright Office (registration DMCA-1089061). If any of this changes,
+// update the registration at dmca.copyright.gov too ($6), so they match.
+// Renew the registration before December 2029.
+export const DMCA_AGENT = {
+  name: "Copyright Agent",
+  organization: "Anston LLC",
+  address: ["11222 Richmond Ave, Suite 295", "Houston, TX 77082", "United States"],
+  phone: "(832) 377-1893",
+  email: "support@myanston.com",
+  registration: "DMCA-1089061",
+};
 export type LegalDoc = { title: string; intro: string[]; sections: LegalSection[] };
 
 export const privacyPolicy: LegalDoc = {
@@ -25,6 +38,8 @@ export const privacyPolicy: LegalDoc = {
         "Activity on the marketplace: bids, offers, rental and booking requests (including the dates and notes you send), favorites, and reviews.",
         "Messages you send to other users through Anston.",
         "Reports you send us about listings or users, and anything you write to support@myanston.com.",
+        "Copyright and trademark complaints: the name, contact details and statements of the person or company that files one. As the law expects, we may send a copy of a complaint, including the complainant's name and contact details, to the seller whose listing was removed, and to Lumen or similar services that publish takedown notices.",
+        "High-volume sellers: if you make 200 or more sales and US $5,000 or more in sales through Anston in 12 months, US law (the INFORM Consumers Act) requires us to collect and verify your name, bank account, tax ID and contact details, and, at US $20,000 or more, to show buyers your name, address and a way to contact you.",
         "Payment details: card payments are handled by Stripe on Stripe's own secure pages. We never see or store your full card number. We keep a record of each order (items, amounts, status, and the shipping address you enter at checkout so the seller can ship it). Sellers who set up payouts give their identity and bank details to Stripe, not to us. We record what each seller is owed, held, and sent.",
       ],
     },
@@ -155,6 +170,7 @@ export const termsOfService: LegalDoc = {
       paragraphs: ["When you list something, you promise that:"],
       bullets: [
         "You have the right to sell, rent or offer it, and it is described honestly, with your own photos or photos you are allowed to use.",
+        "Branded items are genuine. If your listing names a brand, you confirm the item is authentic, and you will show proof (such as a receipt, certificate or serial number) if we ask. Don't describe an item as \"replica\", \"inspired by\", \"dupe\" or similar, and don't use a brand's name or logo just to get attention.",
         "The price and terms you set are real, and you will honor them.",
         "It follows the law where you and the buyer are, and these Terms.",
         "For services that need a license (for example drivers or childcare), you hold every license, permit and insurance the law requires where you work.",
@@ -220,9 +236,11 @@ export const termsOfService: LegalDoc = {
       ],
     },
     {
-      heading: "9. Reports, suspensions and closing your account",
+      heading: "9. Reports, counterfeits, suspensions and closing your account",
       paragraphs: [
         "You can report listings and users from the listing page or by emailing support@myanston.com. We may remove content, limit features, or suspend or close accounts that break these Terms or put others at risk. You may close your account at any time by emailing us. Sections of these Terms that by their nature should continue (such as Your content, Disclaimers, Limitation of liability, Indemnity and Disputes) continue after your account is closed.",
+        "Counterfeits and intellectual property: copyright and trademark owners can ask us to remove listings that infringe their rights, as explained in our Copyright & IP Policy (myanston.com/copyright). We check listings that name brands that are often copied, and we may hold a listing until we confirm it, ask you for proof that an item is genuine, and remove it if you can't provide it. If we remove a listing for being counterfeit or for infringing someone's rights, your account gets a strike. Three strikes in 12 months, or one serious case (for example, selling counterfeits in bulk), and we close your account. Money from a sale of a counterfeit item may be refunded to the buyer.",
+        "High-volume sellers: if you make 200 or more sales and US $5,000 or more in sales through Anston in any 12 months, you agree to give us, within 10 days of our request, your bank account details, tax ID, a working email and phone number, and (for businesses) a government-issued business ID, to confirm them every year, and to keep them up to date. If you sell US $20,000 or more in a year, we will show buyers your name, physical address and contact details as the law requires. We may suspend your selling until you provide this information.",
       ],
     },
     {
@@ -263,6 +281,85 @@ export const termsOfService: LegalDoc = {
     },
     {
       heading: "16. Contact us",
+      paragraphs: ["Anston LLC, Houston, Texas, USA. Email: support@myanston.com"],
+    },
+  ],
+};
+
+export const ipPolicy: LegalDoc = {
+  title: "Copyright & IP Policy",
+  intro: [
+    "Anston LLC (\"Anston\") respects the rights of creators and brand owners and expects everyone on Anston to do the same. Counterfeit goods, and listings that use someone else's copyrighted photos, text or designs or their trademarks without permission, are not allowed. This policy explains how rights owners can report them and what happens next.",
+  ],
+  sections: [
+    {
+      heading: "1. What is not allowed",
+      bullets: [
+        "Counterfeits: items that copy a brand's name, logo or design and are not made by that brand, including items described as \"replica\", \"1:1\", \"AAA quality\", \"mirror quality\", \"inspired by\" or \"dupe\".",
+        "Copyright infringement: photos, descriptions, videos, artwork, software, or other content copied from someone else without permission, and bootleg or pirated media.",
+        "Trademark misuse: using a brand name or logo in a way that could make buyers think the item is made by or connected to that brand when it is not.",
+      ],
+      after: [
+        "Before a listing goes live, Anston automatically checks for words that describe fakes and for brands that are often copied. Sellers must confirm that branded items are genuine, and listings of luxury brands at unusually low prices are held until our team reviews them.",
+      ],
+    },
+    {
+      heading: "2. Report a copyright or trademark problem",
+      paragraphs: [
+        "If you own a copyright or trademark (or are authorized to act for the owner) and believe a listing on Anston infringes it, use our online form at myanston.com/report-ip. It's the fastest way, and you don't need an Anston account. You can also send a written notice to our designated agent (section 4). Your notice must include:",
+      ],
+      bullets: [
+        "Your physical or electronic signature.",
+        "A description of the copyrighted work or trademark you believe is being infringed.",
+        "The link to each Anston listing you want removed (for example myanston.com/listing/…).",
+        "Your name, address, phone number and email address.",
+        "A statement that you believe in good faith that the use is not authorized by the owner, its agent, or the law.",
+        "A statement that the information in your notice is accurate and, under penalty of perjury, that you are the owner or authorized to act for the owner.",
+      ],
+      after: [
+        "Anyone can also report a listing they think is fake with the \"Report this listing\" button on the listing page.",
+        "Please be careful: under 17 U.S.C. § 512(f), a person who knowingly misrepresents that material is infringing can be liable for damages.",
+      ],
+    },
+    {
+      heading: "3. What happens after a report",
+      bullets: [
+        "We review every notice promptly and remove or disable access to listings that infringe.",
+        "We tell the seller that their listing was removed and why, and may send them a copy of the notice (including the rights owner's name and contact details).",
+        "The seller's account gets a strike. Three strikes in 12 months, or one serious case, closes the account (our repeat infringer policy).",
+        "Buyers of counterfeit items sold through Anston checkout may be refunded.",
+      ],
+    },
+    {
+      heading: "4. Designated agent for copyright notices",
+      paragraphs: [
+        "Anston's designated agent to receive notices of claimed copyright infringement, registered with the U.S. Copyright Office (registration DMCA-1089061), is:",
+      ],
+      bullets: [
+        "Copyright Agent, Anston LLC",
+        "11222 Richmond Ave, Suite 295, Houston, TX 77082, United States",
+        "Phone: (832) 377-1893",
+        "Email: support@myanston.com (please put \"Copyright notice\" in the subject)",
+      ],
+      after: ["This contact is only for copyright and trademark notices. For other questions, email support@myanston.com."],
+    },
+    {
+      heading: "5. Counter-notice (if your listing was removed by mistake)",
+      paragraphs: [
+        "If your listing was removed because of a copyright notice and you believe it was a mistake or that you have the right to use the material, you can send a counter-notice to our designated agent. It must include:",
+      ],
+      bullets: [
+        "Your physical or electronic signature.",
+        "The listing that was removed and where it appeared before it was removed.",
+        "A statement, under penalty of perjury, that you believe in good faith that the listing was removed as a result of mistake or misidentification.",
+        "Your name, address and phone number, and a statement that you consent to the jurisdiction of the federal district court for your address (or, if you are outside the United States, any judicial district in which Anston may be found), and that you will accept service of process from the person who sent the original notice or their agent.",
+      ],
+      after: [
+        "We will send your counter-notice to the person who filed the original notice. If they don't tell us within 10 business days that they have filed a court action to stop the infringement, we may restore your listing within 10 to 14 business days after we received your counter-notice. For trademark and counterfeit removals, reply to our email with proof that the item is genuine (such as a receipt or certificate of authenticity) and we will review it.",
+      ],
+    },
+    {
+      heading: "6. Contact",
       paragraphs: ["Anston LLC, Houston, Texas, USA. Email: support@myanston.com"],
     },
   ],

@@ -38,7 +38,7 @@ const danger = "border border-red-300 text-red-700 rounded-lg px-3 py-1.5 text-s
 
 function OutcomeButton({ id, outcome, label, confirm, className }: {
   id: string;
-  outcome: "dismiss" | "hold" | "remove" | "suspend";
+  outcome: "dismiss" | "hold" | "remove" | "strike" | "suspend";
   label: string;
   confirm?: string;
   className: string;
@@ -174,6 +174,15 @@ export default async function AdminPage({ searchParams }: { searchParams: Search
                           outcome="remove"
                           label="Remove listing"
                           confirm="Remove this listing? It will be hidden from everyone."
+                          className={danger}
+                        />
+                      )}
+                      {r.listing && r.reason === "counterfeit" && seller && (
+                        <OutcomeButton
+                          id={r.id}
+                          outcome="strike"
+                          label="Remove + counterfeit strike"
+                          confirm={`Remove this listing and give @${seller.username} a strike? 3 strikes in 12 months suspends them automatically.`}
                           className={danger}
                         />
                       )}

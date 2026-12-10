@@ -44,6 +44,7 @@ export default function SiteFooter({ t }: { t: Dictionary }) {
         <div className="flex gap-4 flex-wrap">
           <Link href="/privacy" className={link}>{t.footer.privacy}</Link>
           <Link href="/terms" className={link}>{t.footer.terms}</Link>
+          <Link href="/copyright" className={link}>{t.footer.ip}</Link>
           <Link href="/cookies" className={link}>{t.footer.cookies}</Link>
         </div>
       </div>

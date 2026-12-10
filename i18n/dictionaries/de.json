@@ -80,7 +80,8 @@
     "privacy": "Datenschutzerklärung",
     "terms": "Nutzungsbedingungen",
     "cookies": "Cookie-Richtlinie",
-    "follow": "Folge uns"
+    "follow": "Folge uns",
+    "ip": "Urheberrecht & geistiges Eigentum"
   },
   "browse": {
     "title": "Angebote durchsuchen",
@@ -210,7 +211,9 @@
     "calEnd": "Ende",
     "calTaken": "Einige dieser Tage sind schon belegt. Wähle andere Daten.",
     "calClear": "Daten löschen",
-    "offerYouPay": "Wenn es angenommen wird, zahlst du {amount} (zzgl. Versand, falls vorhanden)."
+    "offerYouPay": "Wenn es angenommen wird, zahlst du {amount} (zzgl. Versand, falls vorhanden).",
+    "reportIpLink": "Gehört dir die Marke oder das Urheberrecht? Hier melden",
+    "heldNote": "Dein Angebot ist pausiert, während wir prüfen, ob der Artikel echt ist. Das dauert meist 1 bis 2 Tage, und wir schicken dir eine E-Mail."
   },
   "cart": {
     "title": "Dein Warenkorb",
@@ -309,7 +312,9 @@
       "cityMismatch": "Diese Stadt liegt nicht im gewählten Bundesland und Land. Bitte prüfe deinen Standort.",
       "refund": "Bitte wähle, ob du Rückerstattungen annimmst.",
       "availability": "Wähle mindestens einen Tag mit genug Zeit für einen Termin.",
-      "rentalDates": "Prüfe die verfügbaren Daten: Jeder Zeitraum braucht Beginn und Ende, das Ende darf nicht vor dem Beginn liegen, und die Daten müssen in den nächsten 2 Jahren liegen."
+      "rentalDates": "Prüfe die verfügbaren Daten: Jeder Zeitraum braucht Beginn und Ende, das Ende darf nicht vor dem Beginn liegen, und die Daten müssen in den nächsten 2 Jahren liegen.",
+      "counterfeit": "Anston erlaubt keine Fälschungen. Bitte entferne „{term}“ und biete nur echte Artikel an.",
+      "authenticity": "Dein Angebot erwähnt {brands}. Solche Marken werden oft gefälscht, bitte bestätige unten, dass der Artikel echt ist."
     },
     "editTitle": "Angebot bearbeiten",
     "saveChanges": "Änderungen speichern",
@@ -364,7 +369,8 @@
     "shapeWide": "Breit",
     "shapeTall": "Hoch",
     "savePhoto": "Foto speichern",
-    "editFailed": "Das bearbeitete Foto konnte nicht gespeichert werden. Bitte versuche es erneut."
+    "editFailed": "Das bearbeitete Foto konnte nicht gespeichert werden. Bitte versuche es erneut.",
+    "authenticityConfirm": "Ich bestätige, dass dieser Artikel echt ist (keine Fälschung oder Replik), und kann auf Anfrage von Anston einen Nachweis wie Kaufbeleg oder Seriennummer vorlegen."
   },
   "account": {
     "title": "Dein Konto",
@@ -507,7 +513,13 @@
       "title": "Cookie-Richtlinie"
     },
     "updated": "Zuletzt aktualisiert: {date}",
-    "englishNote": "Dieses Dokument ist auf Englisch verfasst; die englische Fassung ist die offizielle."
+    "englishNote": "Dieses Dokument ist auf Englisch verfasst; die englische Fassung ist die offizielle.",
+    "ip": {
+      "title": "Richtlinie zu Urheberrecht & geistigem Eigentum"
+    },
+    "reportIp": {
+      "title": "Urheberrechts- oder Markenverletzung melden"
+    }
   },
   "messages": {
     "title": "Nachrichten",

@@ -80,7 +80,8 @@
     "privacy": "Sera ya Faragha",
     "terms": "Masharti ya Huduma",
     "cookies": "Sera ya Vidakuzi",
-    "follow": "Tufuate"
+    "follow": "Tufuate",
+    "ip": "Hakimiliki na Miliki Bunifu"
   },
   "browse": {
     "title": "Angalia matangazo",
@@ -210,7 +211,9 @@
     "calEnd": "Kumaliza",
     "calTaken": "Baadhi ya tarehe hizo zimeshahifadhiwa. Chagua tarehe nyingine.",
     "calClear": "Futa tarehe",
-    "offerYouPay": "Ikikubaliwa, utalipa {amount} (pamoja na usafirishaji, kama upo)."
+    "offerYouPay": "Ikikubaliwa, utalipa {amount} (pamoja na usafirishaji, kama upo).",
+    "reportIpLink": "Unamiliki chapa au hakimiliki? Ripoti hapa",
+    "heldNote": "Tangazo lako limesimamishwa tunapokagua kama bidhaa ni halisi. Kwa kawaida huchukua siku 1 hadi 2, na tutakutumia barua pepe."
   },
   "cart": {
     "title": "Kikapu chako",
@@ -309,7 +312,9 @@
       "cityMismatch": "Jiji hilo haliko katika jimbo na nchi uliyochagua. Tafadhali angalia mahali ulipo.",
       "refund": "Tafadhali chagua kama unakubali kurejesha pesa.",
       "availability": "Chagua angalau siku moja, yenye saa za kutosha kwa kipindi kimoja.",
-      "rentalDates": "Kagua tarehe zinazopatikana: kila moja inahitaji mwanzo na mwisho, mwisho hauwezi kuwa kabla ya mwanzo, na tarehe ziwe ndani ya miaka 2 ijayo."
+      "rentalDates": "Kagua tarehe zinazopatikana: kila moja inahitaji mwanzo na mwisho, mwisho hauwezi kuwa kabla ya mwanzo, na tarehe ziwe ndani ya miaka 2 ijayo.",
+      "counterfeit": "Anston hairuhusu bidhaa bandia. Tafadhali ondoa \"{term}\" na uweke bidhaa halisi pekee.",
+      "authenticity": "Tangazo lako linataja {brands}. Chapa kama hizi mara nyingi huigwa, kwa hiyo tafadhali thibitisha hapa chini kuwa bidhaa ni halisi."
     },
     "editTitle": "Hariri tangazo",
     "saveChanges": "Hifadhi mabadiliko",
@@ -364,7 +369,8 @@
     "shapeWide": "Pana",
     "shapeTall": "Ndefu",
     "savePhoto": "Hifadhi picha",
-    "editFailed": "Imeshindwa kuhifadhi picha iliyohaririwa. Jaribu tena."
+    "editFailed": "Imeshindwa kuhifadhi picha iliyohaririwa. Jaribu tena.",
+    "authenticityConfirm": "Ninathibitisha kuwa bidhaa hii ni halisi (si bandia wala nakala), na ninaweza kuonyesha uthibitisho kama risiti au namba ya utambulisho ikiwa Anston itaomba."
   },
   "account": {
     "title": "Akaunti yako",
@@ -507,7 +513,13 @@
       "title": "Sera ya Vidakuzi"
     },
     "updated": "Ilisasishwa mwisho: {date}",
-    "englishNote": "Hati hii imeandikwa kwa Kiingereza, na toleo la Kiingereza ndilo rasmi."
+    "englishNote": "Hati hii imeandikwa kwa Kiingereza, na toleo la Kiingereza ndilo rasmi.",
+    "ip": {
+      "title": "Sera ya Hakimiliki na Miliki Bunifu"
+    },
+    "reportIp": {
+      "title": "Ripoti tatizo la hakimiliki au alama ya biashara"
+    }
   },
   "messages": {
     "title": "Ujumbe",

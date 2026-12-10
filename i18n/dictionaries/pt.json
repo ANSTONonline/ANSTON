@@ -80,7 +80,8 @@
     "privacy": "Política de Privacidade",
     "terms": "Termos de Serviço",
     "cookies": "Política de Cookies",
-    "follow": "Siga-nos"
+    "follow": "Siga-nos",
+    "ip": "Direitos autorais e PI"
   },
   "browse": {
     "title": "Ver anúncios",
@@ -210,7 +211,9 @@
     "calEnd": "Fim",
     "calTaken": "Algumas dessas datas já estão reservadas. Escolha outras.",
     "calClear": "Limpar datas",
-    "offerYouPay": "Se aceita, você pagará {amount} (mais o frete, se houver)."
+    "offerYouPay": "Se aceita, você pagará {amount} (mais o frete, se houver).",
+    "reportIpLink": "É dono da marca ou dos direitos autorais? Denuncie aqui",
+    "heldNote": "Seu anúncio está em espera enquanto verificamos se o item é original. Isso costuma levar de 1 a 2 dias, e enviaremos um e-mail para você."
   },
   "cart": {
     "title": "Seu carrinho",
@@ -309,7 +312,9 @@
       "cityMismatch": "Essa cidade não fica no estado e país escolhidos. Confira sua localização.",
       "refund": "Escolha se você aceita reembolsos.",
       "availability": "Escolha pelo menos um dia, com horário suficiente para uma sessão.",
-      "rentalDates": "Confira as datas disponíveis: cada uma precisa de início e fim, o fim não pode ser antes do início e as datas devem estar nos próximos 2 anos."
+      "rentalDates": "Confira as datas disponíveis: cada uma precisa de início e fim, o fim não pode ser antes do início e as datas devem estar nos próximos 2 anos.",
+      "counterfeit": "A Anston não permite falsificações. Remova \"{term}\" e anuncie apenas itens originais.",
+      "authenticity": "Seu anúncio menciona {brands}. Marcas assim são falsificadas com frequência, então confirme abaixo que o item é original."
     },
     "editTitle": "Editar anúncio",
     "saveChanges": "Salvar alterações",
@@ -364,7 +369,8 @@
     "shapeWide": "Horizontal",
     "shapeTall": "Vertical",
     "savePhoto": "Salvar foto",
-    "editFailed": "Não foi possível salvar a foto editada. Tente de novo."
+    "editFailed": "Não foi possível salvar a foto editada. Tente de novo.",
+    "authenticityConfirm": "Confirmo que este item é original (não é falsificado nem réplica) e posso mostrar uma prova, como recibo ou número de série, se a Anston pedir."
   },
   "account": {
     "title": "Sua conta",
@@ -507,7 +513,13 @@
       "title": "Política de Cookies"
     },
     "updated": "Última atualização: {date}",
-    "englishNote": "Este documento está escrito em inglês, que é a versão oficial."
+    "englishNote": "Este documento está escrito em inglês, que é a versão oficial.",
+    "ip": {
+      "title": "Política de direitos autorais e PI"
+    },
+    "reportIp": {
+      "title": "Denunciar um problema de direitos autorais ou marca"
+    }
   },
   "messages": {
     "title": "Mensagens",

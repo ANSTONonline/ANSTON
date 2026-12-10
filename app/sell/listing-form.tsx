@@ -505,7 +505,11 @@ export default function ListingForm({
       ? details.errorField.replace("{field}", (details.labels as Record<string, string>)[state.field ?? ""] ?? state.field ?? "")
       : state.error === "confirm"
         ? details.errorConfirm
-        : text.errors[state.error];
+        : state.error === "counterfeit"
+          ? text.errors.counterfeit.replace("{term}", state.field ?? "")
+          : state.error === "authenticity"
+            ? text.errors.authenticity.replace("{brands}", state.field ?? "")
+            : text.errors[state.error];
 
   const modeBox = (m: DbMode, title: string, children: React.ReactNode) =>
     allowed.includes(m) && (
@@ -878,6 +882,12 @@ export default function ListingForm({
             />
             <p className="text-xs text-gray-500 mt-1">{text.shippingPriceHelp}</p>
           </div>
+        )}
+        {(state.error === "authenticity" || v.authenticity_confirm === "on") && (
+          <label className="flex items-start gap-2 text-sm bg-amber-50 border border-amber-200 rounded-lg p-3">
+            <input type="checkbox" name="authenticity_confirm" required defaultChecked={v.authenticity_confirm === "on"} className="w-4 h-4 mt-0.5 accent-[#7A1E2B]" />
+            {text.authenticityConfirm}
+          </label>
         )}
         {category?.requiresLicense && (
           <label className="flex items-start gap-2 text-sm">

@@ -4,7 +4,7 @@ import { EFFECTIVE_DATE, type LegalDoc } from "@/lib/legal";
 // Privacy Policy, Terms of Service and Cookie Policy. The documents are in
 // English (the official version); other languages show a translated title
 // and a note saying so.
-export default async function LegalPage({ doc, page }: { doc: LegalDoc; page: "privacy" | "terms" | "cookies" }) {
+export default async function LegalPage({ doc, page }: { doc: LegalDoc; page: "privacy" | "terms" | "cookies" | "ip" }) {
   const locale = await getLocale();
   const t = await getDictionary(locale);
   const linkify = (text: string) =>

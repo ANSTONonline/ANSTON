@@ -80,7 +80,8 @@
     "privacy": "Chính sách quyền riêng tư",
     "terms": "Điều khoản dịch vụ",
     "cookies": "Chính sách cookie",
-    "follow": "Theo dõi chúng tôi"
+    "follow": "Theo dõi chúng tôi",
+    "ip": "Bản quyền & SHTT"
   },
   "browse": {
     "title": "Xem tin đăng",
@@ -210,7 +211,9 @@
     "calEnd": "Kết thúc",
     "calTaken": "Một số ngày đó đã có người đặt. Hãy chọn ngày khác.",
     "calClear": "Xóa ngày",
-    "offerYouPay": "Nếu được chấp nhận, bạn sẽ trả {amount} (cộng phí vận chuyển nếu có)."
+    "offerYouPay": "Nếu được chấp nhận, bạn sẽ trả {amount} (cộng phí vận chuyển nếu có).",
+    "reportIpLink": "Bạn sở hữu nhãn hiệu hoặc bản quyền? Báo cáo tại đây",
+    "heldNote": "Tin đăng của bạn đang tạm giữ trong lúc chúng tôi kiểm tra hàng có chính hãng không. Thường mất 1 đến 2 ngày và chúng tôi sẽ gửi email cho bạn."
   },
   "cart": {
     "title": "Giỏ hàng của bạn",
@@ -309,7 +312,9 @@
       "cityMismatch": "Thành phố này không thuộc bang và quốc gia bạn đã chọn. Vui lòng kiểm tra địa điểm.",
       "refund": "Vui lòng chọn có chấp nhận hoàn tiền hay không.",
       "availability": "Hãy chọn ít nhất một ngày, với khung giờ đủ cho một buổi.",
-      "rentalDates": "Kiểm tra ngày còn trống: mỗi khoảng cần ngày bắt đầu và kết thúc, ngày kết thúc không được trước ngày bắt đầu và phải trong 2 năm tới."
+      "rentalDates": "Kiểm tra ngày còn trống: mỗi khoảng cần ngày bắt đầu và kết thúc, ngày kết thúc không được trước ngày bắt đầu và phải trong 2 năm tới.",
+      "counterfeit": "Anston không cho phép hàng giả. Vui lòng xóa \"{term}\" và chỉ đăng hàng chính hãng.",
+      "authenticity": "Tin đăng của bạn nhắc đến {brands}. Những thương hiệu này thường bị làm giả, vui lòng xác nhận bên dưới rằng món hàng là chính hãng."
     },
     "editTitle": "Sửa tin đăng",
     "saveChanges": "Lưu thay đổi",
@@ -364,7 +369,8 @@
     "shapeWide": "Ngang",
     "shapeTall": "Dọc",
     "savePhoto": "Lưu ảnh",
-    "editFailed": "Không lưu được ảnh đã sửa. Vui lòng thử lại."
+    "editFailed": "Không lưu được ảnh đã sửa. Vui lòng thử lại.",
+    "authenticityConfirm": "Tôi xác nhận món hàng này là chính hãng (không phải hàng giả hay hàng nhái) và có thể đưa bằng chứng như hóa đơn hoặc số sê-ri nếu Anston yêu cầu."
   },
   "account": {
     "title": "Tài khoản của bạn",
@@ -507,7 +513,13 @@
       "title": "Chính sách cookie"
     },
     "updated": "Cập nhật lần cuối: {date}",
-    "englishNote": "Tài liệu này được viết bằng tiếng Anh, và bản tiếng Anh là bản chính thức."
+    "englishNote": "Tài liệu này được viết bằng tiếng Anh, và bản tiếng Anh là bản chính thức.",
+    "ip": {
+      "title": "Chính sách bản quyền & SHTT"
+    },
+    "reportIp": {
+      "title": "Báo cáo vấn đề bản quyền hoặc nhãn hiệu"
+    }
   },
   "messages": {
     "title": "Tin nhắn",

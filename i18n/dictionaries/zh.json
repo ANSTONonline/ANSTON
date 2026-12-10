@@ -80,7 +80,8 @@
     "privacy": "隐私政策",
     "terms": "服务条款",
     "cookies": "Cookie 政策",
-    "follow": "关注我们"
+    "follow": "关注我们",
+    "ip": "版权与知识产权"
   },
   "browse": {
     "title": "浏览商品",
@@ -210,7 +211,9 @@
     "calEnd": "结束",
     "calTaken": "部分日期已被预订，请选择其他日期。",
     "calClear": "清除日期",
-    "offerYouPay": "如果被接受，你将支付 {amount}（运费另计）。"
+    "offerYouPay": "如果被接受，你将支付 {amount}（运费另计）。",
+    "reportIpLink": "您是品牌或版权所有者？在此举报",
+    "heldNote": "我们正在核实商品是否为正品，您的商品暂时处于审核中。通常需要 1 到 2 天，我们会发邮件通知您。"
   },
   "cart": {
     "title": "购物车",
@@ -309,7 +312,9 @@
       "cityMismatch": "该城市不在你选择的州和国家/地区内，请检查位置。",
       "refund": "请选择是否接受退款。",
       "availability": "请至少选择一天，且时长足够一次服务。",
-      "rentalDates": "请检查可租日期：每段都需要开始和结束日期，结束不能早于开始，且须在未来 2 年内。"
+      "rentalDates": "请检查可租日期：每段都需要开始和结束日期，结束不能早于开始，且须在未来 2 年内。",
+      "counterfeit": "Anston 不允许销售假冒商品。请删除“{term}”，只发布正品。",
+      "authenticity": "您的商品提到了 {brands}。此类品牌经常被仿冒，请在下方确认商品为正品。"
     },
     "editTitle": "编辑商品",
     "saveChanges": "保存更改",
@@ -364,7 +369,8 @@
     "shapeWide": "横向",
     "shapeTall": "纵向",
     "savePhoto": "保存照片",
-    "editFailed": "无法保存编辑后的照片，请重试。"
+    "editFailed": "无法保存编辑后的照片，请重试。",
+    "authenticityConfirm": "我确认此商品为正品（非假冒或仿制品），如 Anston 要求，我可以提供收据或序列号等证明。"
   },
   "account": {
     "title": "我的账户",
@@ -507,7 +513,13 @@
       "title": "Cookie 政策"
     },
     "updated": "最后更新：{date}",
-    "englishNote": "本文件以英文撰写，英文版本为正式版本。"
+    "englishNote": "本文件以英文撰写，英文版本为正式版本。",
+    "ip": {
+      "title": "版权与知识产权政策"
+    },
+    "reportIp": {
+      "title": "举报版权或商标问题"
+    }
   },
   "messages": {
     "title": "消息",

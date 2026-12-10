@@ -58,7 +58,7 @@ export default async function ListingPage({
   searchParams: SearchParams;
 }) {
   const { id } = await params;
-  const { created, updated, pay } = await searchParams;
+  const { created, updated, pay, held } = await searchParams;
   const locale = await getLocale();
   const t = await getDictionary(locale);
   const listing = await findListing(locale, id);
@@ -152,6 +152,11 @@ export default async function ListingPage({
       {created && (
         <p role="status" className="mt-4 bg-green-50 border border-green-200 text-green-800 rounded-lg p-3">
           {t.sell.created}
+        </p>
+      )}
+      {held && isOwner && listing.status === "suspended" && (
+        <p role="status" className="mt-4 bg-amber-50 border border-amber-200 text-amber-900 rounded-lg p-3">
+          {t.listing.heldNote}
         </p>
       )}
       {!isActive && listing.status && (

@@ -44,6 +44,8 @@ erDiagram
 | `reviews` | One review per side per order, only after the order is fulfilled. Updates the user's rating automatically. |
 | `favorites` | Listings a user saved. |
 | `reports` | The "Report" button. Only admins can read and resolve reports. |
+| `ip_claims` | Copyright and trademark takedown notices from `/report-ip` (no account needed; filed through `submit_ip_claim`). Only admins read and resolve them, on `/admin/ip`. |
+| `ip_strikes` | One strike per listing removed for counterfeits or IP. Added only through `add_ip_strike`, which emails the seller and suspends them at 3 strikes in 12 months. |
 
 ## Rules worth knowing
 
@@ -51,6 +53,9 @@ erDiagram
 - **Row Level Security** is on for every table: people can only see and change what they should (for example, a user can't edit someone else's listing or make themselves an admin).
 - **Category rules** are enforced: a vehicle can't be listed as a service booking, because `vehicles` doesn't allow `booking`.
 - **Homemade food** listings use `attributes.homemade = true` plus the cottage food label fields (`producer_name`, `producer_id_or_address`, `allergens`, `made_on`). The app must show these before checkout, per the Prohibited Items Policy.
+
+- **Counterfeit checks** (`lib/counterfeit.ts`): words like "replica" or "1:1" block a listing; brands that are often faked set `listings.brand_flags` and need the seller's authenticity confirmation; luxury brands under $100 are saved as `suspended` until an admin approves them on `/admin/brands`.
+- **INFORM Consumers Act**: `inform_sellers()` lists sellers by paid sales in the last 12 months for `/admin/inform`; admins record verification in `profiles.inform_verified_at`.
 
 ## Running it
 

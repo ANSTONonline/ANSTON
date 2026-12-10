@@ -80,7 +80,8 @@
     "privacy": "Gizlilik Politikası",
     "terms": "Hizmet Şartları",
     "cookies": "Çerez Politikası",
-    "follow": "Bizi takip edin"
+    "follow": "Bizi takip edin",
+    "ip": "Telif Hakkı ve Fikri Mülkiyet"
   },
   "browse": {
     "title": "İlanlara göz at",
@@ -210,7 +211,9 @@
     "calEnd": "Bitiş",
     "calTaken": "Bu tarihlerin bazıları zaten dolu. Başka tarihler seçin.",
     "calClear": "Tarihleri temizle",
-    "offerYouPay": "Kabul edilirse {amount} ödersiniz (varsa kargo hariç)."
+    "offerYouPay": "Kabul edilirse {amount} ödersiniz (varsa kargo hariç).",
+    "reportIpLink": "Markanın veya telif hakkının sahibi misiniz? Buradan bildirin",
+    "heldNote": "Ürünün orijinal olduğunu kontrol ederken ilanınız beklemede. Bu genellikle 1-2 gün sürer ve size e-posta göndereceğiz."
   },
   "cart": {
     "title": "Sepetiniz",
@@ -309,7 +312,9 @@
       "cityMismatch": "Bu şehir seçtiğiniz eyalet ve ülkede değil. Lütfen konumunuzu kontrol edin.",
       "refund": "Lütfen iade kabul edip etmediğinizi seçin.",
       "availability": "Bir seansa yetecek saatlerle en az bir gün seçin.",
-      "rentalDates": "Müsait tarihleri kontrol edin: her birinin başlangıcı ve bitişi olmalı, bitiş başlangıçtan önce olamaz ve tarihler önümüzdeki 2 yıl içinde olmalı."
+      "rentalDates": "Müsait tarihleri kontrol edin: her birinin başlangıcı ve bitişi olmalı, bitiş başlangıçtan önce olamaz ve tarihler önümüzdeki 2 yıl içinde olmalı.",
+      "counterfeit": "Anston sahte ürünlere izin vermez. Lütfen \"{term}\" ifadesini kaldırın ve yalnızca orijinal ürünler listeleyin.",
+      "authenticity": "İlanınızda {brands} geçiyor. Bu tür markalar sıklıkla taklit edilir, lütfen aşağıda ürünün orijinal olduğunu onaylayın."
     },
     "editTitle": "İlanı düzenle",
     "saveChanges": "Değişiklikleri kaydet",
@@ -364,7 +369,8 @@
     "shapeWide": "Yatay",
     "shapeTall": "Dikey",
     "savePhoto": "Fotoğrafı kaydet",
-    "editFailed": "Düzenlenen fotoğraf kaydedilemedi. Tekrar deneyin."
+    "editFailed": "Düzenlenen fotoğraf kaydedilemedi. Tekrar deneyin.",
+    "authenticityConfirm": "Bu ürünün orijinal olduğunu (sahte veya replika olmadığını) onaylıyorum ve Anston isterse fiş veya seri numarası gibi bir kanıt gösterebilirim."
   },
   "account": {
     "title": "Hesabınız",
@@ -507,7 +513,13 @@
       "title": "Çerez Politikası"
     },
     "updated": "Son güncelleme: {date}",
-    "englishNote": "Bu belge İngilizce yazılmıştır ve resmi sürüm İngilizce olandır."
+    "englishNote": "Bu belge İngilizce yazılmıştır ve resmi sürüm İngilizce olandır.",
+    "ip": {
+      "title": "Telif Hakkı ve Fikri Mülkiyet Politikası"
+    },
+    "reportIp": {
+      "title": "Telif hakkı veya marka sorunu bildir"
+    }
   },
   "messages": {
     "title": "Mesajlar",

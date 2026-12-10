@@ -80,7 +80,8 @@
     "privacy": "Informativa sulla privacy",
     "terms": "Termini di servizio",
     "cookies": "Cookie policy",
-    "follow": "Seguici"
+    "follow": "Seguici",
+    "ip": "Copyright e PI"
   },
   "browse": {
     "title": "Sfoglia gli annunci",
@@ -210,7 +211,9 @@
     "calEnd": "Fine",
     "calTaken": "Alcune di queste date sono già prenotate. Scegline altre.",
     "calClear": "Cancella date",
-    "offerYouPay": "Se accettata, pagherai {amount} (più l'eventuale spedizione)."
+    "offerYouPay": "Se accettata, pagherai {amount} (più l'eventuale spedizione).",
+    "reportIpLink": "Sei il titolare del marchio o del copyright? Segnalalo qui",
+    "heldNote": "Il tuo annuncio è in sospeso mentre verifichiamo che l'articolo sia autentico. Di solito servono da 1 a 2 giorni e ti invieremo un'email."
   },
   "cart": {
     "title": "Il tuo carrello",
@@ -309,7 +312,9 @@
       "cityMismatch": "Quella città non si trova nello stato e nel paese scelti. Controlla la posizione.",
       "refund": "Indica se accetti rimborsi.",
       "availability": "Scegli almeno un giorno, con orari sufficienti per una sessione.",
-      "rentalDates": "Controlla le date disponibili: ognuna ha inizio e fine, la fine non può precedere l'inizio e le date devono rientrare nei prossimi 2 anni."
+      "rentalDates": "Controlla le date disponibili: ognuna ha inizio e fine, la fine non può precedere l'inizio e le date devono rientrare nei prossimi 2 anni.",
+      "counterfeit": "Anston non consente articoli contraffatti. Rimuovi \"{term}\" e pubblica solo articoli autentici.",
+      "authenticity": "Il tuo annuncio menziona {brands}. Questi marchi vengono spesso contraffatti, quindi conferma qui sotto che l'articolo è autentico."
     },
     "editTitle": "Modifica annuncio",
     "saveChanges": "Salva modifiche",
@@ -364,7 +369,8 @@
     "shapeWide": "Orizzontale",
     "shapeTall": "Verticale",
     "savePhoto": "Salva foto",
-    "editFailed": "Impossibile salvare la foto modificata. Riprova."
+    "editFailed": "Impossibile salvare la foto modificata. Riprova.",
+    "authenticityConfirm": "Confermo che questo articolo è autentico (non è un falso né una replica) e posso mostrare una prova, come una ricevuta o un numero di serie, se Anston lo richiede."
   },
   "account": {
     "title": "Il tuo account",
@@ -507,7 +513,13 @@
       "title": "Cookie policy"
     },
     "updated": "Ultimo aggiornamento: {date}",
-    "englishNote": "Questo documento è scritto in inglese, che è la versione ufficiale."
+    "englishNote": "Questo documento è scritto in inglese, che è la versione ufficiale.",
+    "ip": {
+      "title": "Informativa su copyright e PI"
+    },
+    "reportIp": {
+      "title": "Segnala un problema di copyright o marchio"
+    }
   },
   "messages": {
     "title": "Messaggi",
