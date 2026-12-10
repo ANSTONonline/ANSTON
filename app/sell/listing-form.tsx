@@ -509,7 +509,9 @@ export default function ListingForm({
           ? text.errors.counterfeit.replace("{term}", state.field ?? "")
           : state.error === "authenticity"
             ? text.errors.authenticity.replace("{brands}", state.field ?? "")
-            : text.errors[state.error];
+            : state.error === "prohibited"
+              ? text.errors.prohibited
+              : text.errors[state.error];
 
   const modeBox = (m: DbMode, title: string, children: React.ReactNode) =>
     allowed.includes(m) && (

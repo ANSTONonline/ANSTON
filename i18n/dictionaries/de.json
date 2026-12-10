@@ -314,7 +314,8 @@
       "availability": "Wähle mindestens einen Tag mit genug Zeit für einen Termin.",
       "rentalDates": "Prüfe die verfügbaren Daten: Jeder Zeitraum braucht Beginn und Ende, das Ende darf nicht vor dem Beginn liegen, und die Daten müssen in den nächsten 2 Jahren liegen.",
       "counterfeit": "Anston erlaubt keine Fälschungen. Bitte entferne „{term}“ und biete nur echte Artikel an.",
-      "authenticity": "Dein Angebot erwähnt {brands}. Solche Marken werden oft gefälscht, bitte bestätige unten, dass der Artikel echt ist."
+      "authenticity": "Dein Angebot erwähnt {brands}. Solche Marken werden oft gefälscht, bitte bestätige unten, dass der Artikel echt ist.",
+      "prohibited": "Anston erlaubt diesen Artikel nicht (zum Beispiel Feuerwerk, Vapes, Tabak, Schusswaffen, Munition oder verschreibungspflichtige Medikamente). Was nicht erlaubt ist, steht in Abschnitt 4 der Bedingungen."
     },
     "editTitle": "Angebot bearbeiten",
     "saveChanges": "Änderungen speichern",

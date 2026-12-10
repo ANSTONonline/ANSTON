@@ -314,7 +314,8 @@
       "availability": "Bir seansa yetecek saatlerle en az bir gün seçin.",
       "rentalDates": "Müsait tarihleri kontrol edin: her birinin başlangıcı ve bitişi olmalı, bitiş başlangıçtan önce olamaz ve tarihler önümüzdeki 2 yıl içinde olmalı.",
       "counterfeit": "Anston sahte ürünlere izin vermez. Lütfen \"{term}\" ifadesini kaldırın ve yalnızca orijinal ürünler listeleyin.",
-      "authenticity": "İlanınızda {brands} geçiyor. Bu tür markalar sıklıkla taklit edilir, lütfen aşağıda ürünün orijinal olduğunu onaylayın."
+      "authenticity": "İlanınızda {brands} geçiyor. Bu tür markalar sıklıkla taklit edilir, lütfen aşağıda ürünün orijinal olduğunu onaylayın.",
+      "prohibited": "Anston bu ürüne izin vermez (örneğin havai fişek, elektronik sigara, tütün, ateşli silah, mühimmat veya reçeteli ilaç). Neye izin verilmediğini görmek için Şartlar'ın 4. bölümüne bakın."
     },
     "editTitle": "İlanı düzenle",
     "saveChanges": "Değişiklikleri kaydet",

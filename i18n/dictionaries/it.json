@@ -314,7 +314,8 @@
       "availability": "Scegli almeno un giorno, con orari sufficienti per una sessione.",
       "rentalDates": "Controlla le date disponibili: ognuna ha inizio e fine, la fine non può precedere l'inizio e le date devono rientrare nei prossimi 2 anni.",
       "counterfeit": "Anston non consente articoli contraffatti. Rimuovi \"{term}\" e pubblica solo articoli autentici.",
-      "authenticity": "Il tuo annuncio menziona {brands}. Questi marchi vengono spesso contraffatti, quindi conferma qui sotto che l'articolo è autentico."
+      "authenticity": "Il tuo annuncio menziona {brands}. Questi marchi vengono spesso contraffatti, quindi conferma qui sotto che l'articolo è autentico.",
+      "prohibited": "Anston non consente questo articolo (ad esempio fuochi d'artificio, vape, tabacco, armi da fuoco, munizioni o farmaci con ricetta). Consulta la sezione 4 dei Termini per sapere cosa non è consentito."
     },
     "editTitle": "Modifica annuncio",
     "saveChanges": "Salva modifiche",

@@ -314,7 +314,8 @@
       "availability": "Chagua angalau siku moja, yenye saa za kutosha kwa kipindi kimoja.",
       "rentalDates": "Kagua tarehe zinazopatikana: kila moja inahitaji mwanzo na mwisho, mwisho hauwezi kuwa kabla ya mwanzo, na tarehe ziwe ndani ya miaka 2 ijayo.",
       "counterfeit": "Anston hairuhusu bidhaa bandia. Tafadhali ondoa \"{term}\" na uweke bidhaa halisi pekee.",
-      "authenticity": "Tangazo lako linataja {brands}. Chapa kama hizi mara nyingi huigwa, kwa hiyo tafadhali thibitisha hapa chini kuwa bidhaa ni halisi."
+      "authenticity": "Tangazo lako linataja {brands}. Chapa kama hizi mara nyingi huigwa, kwa hiyo tafadhali thibitisha hapa chini kuwa bidhaa ni halisi.",
+      "prohibited": "Anston hairuhusu bidhaa hii (kwa mfano fataki, vape, tumbaku, silaha za moto, risasi au dawa za kuandikiwa na daktari). Angalia sehemu ya 4 ya Masharti kwa vitu visivyoruhusiwa."
     },
     "editTitle": "Hariri tangazo",
     "saveChanges": "Hifadhi mabadiliko",

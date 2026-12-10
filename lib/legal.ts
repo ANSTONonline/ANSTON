@@ -188,7 +188,7 @@ export const termsOfService: LegalDoc = {
       heading: "4. Items and services not allowed",
       paragraphs: ["You may not list, buy or arrange any of the following on Anston:"],
       bullets: [
-        "Firearms, ammunition, explosives and weapon parts.",
+        "Firearms, ammunition, explosives, fireworks and weapon parts.",
         "Illegal drugs, drug paraphernalia, and prescription medicines.",
         "Alcohol and tobacco or vaping products.",
         "Stolen goods, counterfeits, and anything that infringes someone else's trademark, copyright or other rights.",

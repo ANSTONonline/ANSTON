@@ -314,7 +314,8 @@
       "availability": "Hãy chọn ít nhất một ngày, với khung giờ đủ cho một buổi.",
       "rentalDates": "Kiểm tra ngày còn trống: mỗi khoảng cần ngày bắt đầu và kết thúc, ngày kết thúc không được trước ngày bắt đầu và phải trong 2 năm tới.",
       "counterfeit": "Anston không cho phép hàng giả. Vui lòng xóa \"{term}\" và chỉ đăng hàng chính hãng.",
-      "authenticity": "Tin đăng của bạn nhắc đến {brands}. Những thương hiệu này thường bị làm giả, vui lòng xác nhận bên dưới rằng món hàng là chính hãng."
+      "authenticity": "Tin đăng của bạn nhắc đến {brands}. Những thương hiệu này thường bị làm giả, vui lòng xác nhận bên dưới rằng món hàng là chính hãng.",
+      "prohibited": "Anston không cho phép mặt hàng này (ví dụ pháo hoa, thuốc lá điện tử, thuốc lá, súng, đạn dược hoặc thuốc kê đơn). Xem mục 4 của Điều khoản để biết những gì không được phép."
     },
     "editTitle": "Sửa tin đăng",
     "saveChanges": "Lưu thay đổi",

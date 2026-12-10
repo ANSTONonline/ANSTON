@@ -314,7 +314,8 @@
       "availability": "Pilih minimal satu hari, dengan jam yang cukup untuk satu sesi.",
       "rentalDates": "Periksa tanggal tersedia: setiap rentang butuh awal dan akhir, akhir tidak boleh sebelum awal, dan tanggal harus dalam 2 tahun ke depan.",
       "counterfeit": "Anston tidak mengizinkan barang palsu. Hapus \"{term}\" dan hanya jual barang asli.",
-      "authenticity": "Listing Anda menyebut {brands}. Merek seperti ini sering dipalsukan, jadi konfirmasikan di bawah bahwa barang ini asli."
+      "authenticity": "Listing Anda menyebut {brands}. Merek seperti ini sering dipalsukan, jadi konfirmasikan di bawah bahwa barang ini asli.",
+      "prohibited": "Anston tidak mengizinkan barang ini (misalnya kembang api, vape, tembakau, senjata api, amunisi, atau obat resep). Lihat bagian 4 Ketentuan untuk barang yang tidak diizinkan."
     },
     "editTitle": "Edit iklan",
     "saveChanges": "Simpan perubahan",

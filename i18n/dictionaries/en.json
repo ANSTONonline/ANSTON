@@ -314,7 +314,8 @@
       "availability": "Choose at least one day, with hours long enough for one session.",
       "rentalDates": "Check the available dates: each needs a start and an end, the end can't be before the start, and dates must be within the next 2 years.",
       "counterfeit": "Anston doesn't allow counterfeits. Please remove \"{term}\" and only list genuine items.",
-      "authenticity": "Your listing mentions {brands}. Brands like this are often faked, so please confirm the item is genuine below."
+      "authenticity": "Your listing mentions {brands}. Brands like this are often faked, so please confirm the item is genuine below.",
+      "prohibited": "Anston doesn't allow this item (for example fireworks, vapes, tobacco, firearms, ammunition or prescription medicine). See section 4 of the Terms for what's not allowed."
     },
     "editTitle": "Edit listing",
     "saveChanges": "Save changes",

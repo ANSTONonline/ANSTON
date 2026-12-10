@@ -314,7 +314,8 @@
       "availability": "请至少选择一天，且时长足够一次服务。",
       "rentalDates": "请检查可租日期：每段都需要开始和结束日期，结束不能早于开始，且须在未来 2 年内。",
       "counterfeit": "Anston 不允许销售假冒商品。请删除“{term}”，只发布正品。",
-      "authenticity": "您的商品提到了 {brands}。此类品牌经常被仿冒，请在下方确认商品为正品。"
+      "authenticity": "您的商品提到了 {brands}。此类品牌经常被仿冒，请在下方确认商品为正品。",
+      "prohibited": "Anston 不允许发布此类商品（例如烟花、电子烟、烟草、枪支、弹药或处方药）。请参阅条款第 4 节了解禁止的物品。"
     },
     "editTitle": "编辑商品",
     "saveChanges": "保存更改",
