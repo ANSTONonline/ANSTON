@@ -370,7 +370,8 @@
     "shapeTall": "Hoch",
     "savePhoto": "Foto speichern",
     "editFailed": "Das bearbeitete Foto konnte nicht gespeichert werden. Bitte versuche es erneut.",
-    "authenticityConfirm": "Ich bestätige, dass dieser Artikel echt ist (keine Fälschung oder Replik), und kann auf Anfrage von Anston einen Nachweis wie Kaufbeleg oder Seriennummer vorlegen."
+    "authenticityConfirm": "Ich bestätige, dass dieser Artikel echt ist (keine Fälschung oder Replik), und kann auf Anfrage von Anston einen Nachweis wie Kaufbeleg oder Seriennummer vorlegen.",
+    "homemadeLocal": "Auf Anston ist hausgemachtes Essen nur lokal erhältlich: Käufer holen es ab oder du lieferst es persönlich innerhalb deines Bundesstaats. Ein Versand ist nicht möglich."
   },
   "account": {
     "title": "Dein Konto",
@@ -455,7 +456,9 @@
     "save": "Speichern",
     "emailsTitle": "E-Mail-Benachrichtigungen",
     "emailsLabel": "Mir bei neuen Nachrichten, Angeboten, Geboten und Buchungsanfragen eine E-Mail senden.",
-    "emailsSaved": "Deine E-Mail-Einstellungen wurden gespeichert."
+    "emailsSaved": "Deine E-Mail-Einstellungen wurden gespeichert.",
+    "smsConsent": "Mit der Registrierung per Telefonnummer stimmst du zu, SMS von Anston mit Bestätigungscodes zu erhalten. Es können Gebühren für Nachrichten und Daten anfallen. Antworte STOP zum Abbestellen.",
+    "marketingOptIn": "Schickt mir Neuigkeiten und Sonderangebote von Anston per E-Mail (optional)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Wo du oder dein Unternehmen ansässig ist. Kann später nicht geändert werden.",
     "countryMissing": "Bitte wähle dein Land.",
     "secureNote": "Dauert etwa 5 Minuten auf der sicheren Seite von Stripe. Anston sieht weder deinen Ausweis noch deine Bankdaten.",
-    "heldCount": "Verkäufe, deren Geld auf dich wartet: {n}. Hinterlege deine Bankdaten, um es zu erhalten."
+    "heldCount": "Verkäufe, deren Geld auf dich wartet: {n}. Hinterlege deine Bankdaten, um es zu erhalten.",
+    "taxNote": "Umsatzsteuer: Bei Verkäufen, die über den Anston-Checkout bezahlt werden, ist Anston der Marktplatzbetreiber und zieht die Umsatzsteuer für dich ein und führt sie ab. Sie wird dem Käufer beim Bezahlen berechnet und ist nicht Teil deiner Auszahlung."
   },
   "checkout": {
     "buyNow": "Jetzt kaufen",
@@ -772,11 +776,13 @@
       "suspended": "Dein Konto ist gesperrt.",
       "setup": "Online-Zahlungen sind noch nicht freigeschaltet. Schau bald wieder vorbei.",
       "error": "Beim Start der Zahlung ist etwas schiefgelaufen. Bitte versuche es erneut.",
-      "cancelled": "Zahlung abgebrochen. Dir wurde nichts berechnet."
+      "cancelled": "Zahlung abgebrochen. Dir wurde nichts berechnet.",
+      "local": "Hausgemachtes Essen ist nur lokal erhältlich. Bitte bestätige, dass du es abholst oder persönlich geliefert bekommst, und versuche es erneut."
     },
     "item": "Artikel",
     "serviceFee": "Servicegebühr ({n} %)",
-    "serviceFeePlain": "Servicegebühr"
+    "serviceFeePlain": "Servicegebühr",
+    "localConfirm": "Das ist hausgemachtes Essen und daher nur lokal: Ich hole es ab oder der Verkäufer übergibt es persönlich in {place}. Ein Versand ist nicht möglich."
   },
   "profile": {
     "title": "Profilfoto & Angaben",

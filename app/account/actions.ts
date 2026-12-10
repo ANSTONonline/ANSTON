@@ -101,7 +101,7 @@ export async function signUp(_prev: AuthState, formData: FormData): Promise<Auth
   const password = String(formData.get("password") ?? "");
   const confirm = String(formData.get("confirm") ?? "");
   const birthDate = field(formData, "birthDate");
-  const values = { username, method, email, phone: phoneRaw, birthDate };
+  const values = { username, method, email, phone: phoneRaw, birthDate, marketing: formData.get("marketing") === "on" ? "on" : "" };
 
   if (!supabaseConfigured()) return { error: "generic", values };
   if (!USERNAME_PATTERN.test(username)) return { error: "usernameInvalid", values };
@@ -114,7 +114,14 @@ export async function signUp(_prev: AuthState, formData: FormData): Promise<Auth
   if (formData.get("terms") !== "on") return { error: "terms", values };
 
   const supabase = await createClient();
-  const data = { username, age_confirmed: true, terms_accepted: true, terms_version: EFFECTIVE_DATE };
+  // marketing_opt_in: the optional "news and offers" box (off unless ticked).
+  const data = {
+    username,
+    age_confirmed: true,
+    terms_accepted: true,
+    terms_version: EFFECTIVE_DATE,
+    marketing_opt_in: formData.get("marketing") === "on",
+  };
 
   if (method === "phone") {
     const phone = normalizePhone(phoneRaw);
@@ -256,7 +263,7 @@ export async function saveEmailSettings(formData: FormData) {
   if (!data.user) redirect("/account");
   const { error } = await supabase
     .from("profiles")
-    .update({ email_notifications: formData.get("emails") === "on" })
+    .update({ email_notifications: formData.get("emails") === "on", marketing_opt_in: formData.get("marketing") === "on" })
     .eq("id", data.user.id);
   if (error) console.error("saveEmailSettings", error.message);
   redirect("/account?emailsSaved=1");

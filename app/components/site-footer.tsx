@@ -12,7 +12,7 @@ export default function SiteFooter({ t }: { t: Dictionary }) {
           <p className="text-sm opacity-90">{t.footer.about}</p>
         </div>
         <div>
-          <h5 className="font-semibold mb-3">{t.footer.quickLinks}</h5>
+          <h2 className="font-semibold mb-3 text-base">{t.footer.quickLinks}</h2>
           <ul className="text-sm space-y-2 opacity-90">
             <li><Link href="/about" className={link}>{t.footer.aboutUs}</Link></li>
             <li><Link href="/how-it-works" className={link}>{t.footer.howItWorks}</Link></li>
@@ -21,7 +21,7 @@ export default function SiteFooter({ t }: { t: Dictionary }) {
           </ul>
         </div>
         <div>
-          <h5 className="font-semibold mb-3">{t.footer.categories}</h5>
+          <h2 className="font-semibold mb-3 text-base">{t.footer.categories}</h2>
           <ul className="text-sm space-y-2 opacity-90">
             <li><Link href="/browse?category=vehicles" className={link}>{t.footer.vehicles}</Link></li>
             <li><Link href="/browse?category=homes" className={link}>{t.footer.realEstate}</Link></li>
@@ -30,11 +30,11 @@ export default function SiteFooter({ t }: { t: Dictionary }) {
           </ul>
         </div>
         <div>
-          <h5 className="font-semibold mb-3">{t.footer.contact}</h5>
+          <h2 className="font-semibold mb-3 text-base">{t.footer.contact}</h2>
           <a href="mailto:support@myanston.com" className={`text-sm opacity-90 ${link}`} dir="ltr">
             support@myanston.com
           </a>
-          <p className="font-semibold mt-6">{t.footer.follow}</p>
+          <h2 className="font-semibold mt-6 text-base">{t.footer.follow}</h2>
           <SocialIcons label={t.footer.follow} />
         </div>
       </div>

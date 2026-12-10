@@ -61,7 +61,7 @@ export default async function AccountPage({ searchParams }: { searchParams: Sear
     // Asked for separately so the page still works if this column is missing.
     const { data: emailPrefs } = await supabase
       .from("profiles")
-      .select("email_notifications, is_admin")
+      .select("email_notifications, marketing_opt_in, is_admin")
       .eq("id", user.id)
       .maybeSingle();
     const contact = user.email || user.phone || "";
@@ -143,6 +143,15 @@ export default async function AccountPage({ searchParams }: { searchParams: Sear
                 className="mt-1 accent-[#7A1E2B]"
               />
               <span>{t.account.emailsLabel}</span>
+            </label>
+            <label className="flex items-start gap-3 text-sm mt-3">
+              <input
+                type="checkbox"
+                name="marketing"
+                defaultChecked={emailPrefs?.marketing_opt_in === true}
+                className="mt-1 accent-[#7A1E2B]"
+              />
+              <span>{t.account.marketingOptIn}</span>
             </label>
             <button type="submit" className="mt-4 border border-[#7A1E2B] text-[#7A1E2B] px-4 py-2 rounded-lg text-sm">
               {t.account.save}

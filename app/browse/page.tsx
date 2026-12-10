@@ -140,7 +140,7 @@ export default async function BrowsePage({ searchParams }: { searchParams: Searc
       {!place && <div className="mb-4" />}
 
       {/* Search (works on phones, where the header search is hidden) */}
-      <Form action="/browse" className="flex gap-2 mb-6" role="search">
+      <Form action="/browse" className="flex gap-2 mb-6" role="search" aria-label={t.browse.title}>
         {mode && <input type="hidden" name="mode" value={mode} />}
         {category && <input type="hidden" name="category" value={category} />}
         {delivery && <input type="hidden" name="get" value={delivery} />}

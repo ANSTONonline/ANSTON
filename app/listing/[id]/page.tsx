@@ -213,7 +213,12 @@ export default async function ListingPage({
 
           {/* Prices for every way it's offered */}
           <dl className="space-y-1 mb-6">
-            {!fromDatabase && <p className="text-3xl font-bold" dir="ltr">{priceLabel(listing, t)}</p>}
+            {!fromDatabase && (
+              <div>
+                <dt className="sr-only">{t.sell.price}</dt>
+                <dd className="text-3xl font-bold" dir="ltr">{priceLabel(listing, t)}</dd>
+              </div>
+            )}
             {listing.sale && (
               <div className="flex items-baseline gap-2">
                 <dt className="text-sm text-gray-500">{contactOnly ? t.sell.price : t.featured.buyNow}</dt>
@@ -311,9 +316,15 @@ export default async function ListingPage({
                     );
                   })()}
                   {member?.complete ? (
-                    <form action={startCheckout}>
+                    <form action={startCheckout} className="space-y-3">
                       <input type="hidden" name="listing" value={listing.id} />
                       {acceptedOfferId && <input type="hidden" name="offer" value={acceptedOfferId} />}
+                      {listing.attributes?.homemade === true && (
+                        <label className="flex items-start gap-2 text-sm bg-amber-50 border border-amber-200 rounded-lg p-3">
+                          <input type="checkbox" name="local_confirm" required className="w-4 h-4 mt-0.5 accent-[#7A1E2B]" />
+                          {t.checkout.localConfirm.replace("{place}", listing.location)}
+                        </label>
+                      )}
                       <button type="submit" className="w-full bg-[#7A1E2B] text-white rounded-lg py-3 font-semibold">
                         {acceptedOfferId ? t.checkout.payOffer : t.checkout.buyNow}
                       </button>

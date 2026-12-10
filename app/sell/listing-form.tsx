@@ -773,6 +773,7 @@ export default function ListingForm({
             <input type="checkbox" name="homemade" defaultChecked={v.homemade === "on"} className="w-4 h-4 accent-[#7A1E2B]" />
             {text.homemade}
           </label>
+          <p className="text-xs text-gray-600 bg-amber-50 border border-amber-200 rounded-lg p-2">{text.homemadeLocal}</p>
           <div>
             <label className={label} htmlFor="allergens">{text.allergens}</label>
             <input id="allergens" name="allergens" maxLength={300} defaultValue={v.allergens} className={input} />

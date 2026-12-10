@@ -2,7 +2,9 @@
 
 import { redirect } from "next/navigation";
 import { getLocale } from "@/i18n/server";
+import { getCategories } from "@/lib/catalog";
 import { toStripeAmount } from "@/lib/fees";
+import { TAX_CODES, taxCodeFor, taxEnabled } from "@/lib/tax";
 import { requireMember } from "@/lib/member";
 import { paymentsConfigured, serverSecret, siteUrl, stripe } from "@/lib/stripe";
 
@@ -19,6 +21,7 @@ const ERRORS: Record<string, string> = {
   offer_not_accepted: "offer",
   not_for_sale: "unavailable",
   account_suspended: "suspended",
+  sanctioned_country: "unavailable",
 };
 
 // "Buy now" (or "Pay now" for an accepted offer): create the order in the
@@ -32,6 +35,23 @@ export async function startCheckout(fd: FormData) {
   if (!isId(listingId) || (offerId && !isId(offerId))) return;
   const back = `/listing/${listingId}`;
   if (!paymentsConfigured()) redirect(`${back}?pay=setup`);
+
+  // The listing's category (for the sales tax code) and whether it's homemade
+  // food, which is local only: the buyer confirms on the listing page that
+  // they'll pick it up or get it delivered in person.
+  const locale = await getLocale();
+  const { data: listingInfo } = await member.supabase
+    .from("listings")
+    .select("category_id, attributes")
+    .eq("id", listingId)
+    .maybeSingle();
+  const homemade = (listingInfo?.attributes as Record<string, unknown> | null)?.homemade === true;
+  if (homemade && fd.get("local_confirm") !== "on") redirect(`${back}?pay=local`);
+  const categories = await getCategories(locale);
+  const category = categories.find((c) => c.id === listingInfo?.category_id);
+  const parentSlug = categories.find((c) => c.id === category?.parentId)?.slug ?? null;
+  const tax = taxEnabled();
+  const taxCode = taxCodeFor(category?.slug ?? null, parentSlug);
 
   const { data, error } = await member.supabase.rpc("start_order", {
     p_listing: listingId,
@@ -50,7 +70,6 @@ export async function startCheckout(fd: FormData) {
   let url = "";
   try {
     const currency = order.currency.toLowerCase();
-    const locale = await getLocale();
     const session = await stripe().checkout.sessions.create(
       {
         mode: "payment",
@@ -64,10 +83,14 @@ export async function startCheckout(fd: FormData) {
               currency,
               // All-in price: the seller's price with Anston's service fee included.
               unit_amount: toStripeAmount(order.subtotal_cents + order.service_fee_cents, currency),
-              product_data: { name: order.title.slice(0, 250) },
+              product_data: { name: order.title.slice(0, 250), ...(tax ? { tax_code: taxCode } : {}) },
+              ...(tax ? { tax_behavior: "exclusive" as const } : {}),
             },
           },
         ],
+        // Sales tax (Anston collects it as the marketplace and pays it to the
+        // state). Stripe works it out from the buyer's address.
+        ...(tax ? { automatic_tax: { enabled: true }, billing_address_collection: "required" as const } : {}),
         ...(order.ships
           ? {
               shipping_address_collection: { allowed_countries: [order.ship_country?.toUpperCase() as "US"].filter(Boolean) },
@@ -77,6 +100,7 @@ export async function startCheckout(fd: FormData) {
                     type: "fixed_amount",
                     display_name: order.shipping_cents > 0 ? "Shipping" : "Free shipping",
                     fixed_amount: { amount: toStripeAmount(order.shipping_cents, currency), currency },
+                    ...(tax ? { tax_behavior: "exclusive" as const, tax_code: TAX_CODES.shipping } : {}),
                   },
                 },
               ],

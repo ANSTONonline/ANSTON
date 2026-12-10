@@ -42,7 +42,7 @@ export default function LanguageSwitcher({
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        aria-label={label}
+        aria-label={`${current.toUpperCase()} - ${label}`}
         aria-haspopup="listbox"
         aria-expanded={open}
         title={label}

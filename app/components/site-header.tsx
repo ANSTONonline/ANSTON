@@ -28,7 +28,7 @@ export default function SiteHeader({ t, locale, place }: { t: Dictionary; locale
         <Link href="/businesses" className="hover:text-[#7A1E2B]">{t.header.businesses}</Link>
       </nav>
 
-      <Form action="/browse" className="hidden xl:block w-56 2xl:w-72" role="search">
+      <Form action="/browse" className="hidden xl:block w-56 2xl:w-72" role="search" aria-label={t.header.search}>
         <input
           type="search"
           name="q"

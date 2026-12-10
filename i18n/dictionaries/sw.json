@@ -370,7 +370,8 @@
     "shapeTall": "Ndefu",
     "savePhoto": "Hifadhi picha",
     "editFailed": "Imeshindwa kuhifadhi picha iliyohaririwa. Jaribu tena.",
-    "authenticityConfirm": "Ninathibitisha kuwa bidhaa hii ni halisi (si bandia wala nakala), na ninaweza kuonyesha uthibitisho kama risiti au namba ya utambulisho ikiwa Anston itaomba."
+    "authenticityConfirm": "Ninathibitisha kuwa bidhaa hii ni halisi (si bandia wala nakala), na ninaweza kuonyesha uthibitisho kama risiti au namba ya utambulisho ikiwa Anston itaomba.",
+    "homemadeLocal": "Kwenye Anston, chakula cha kupikwa nyumbani ni cha hapa karibu tu: wanunuzi hukichukua au unakikabidhi ana kwa ana ndani ya jimbo lako. Hakiwezi kusafirishwa."
   },
   "account": {
     "title": "Akaunti yako",
@@ -455,7 +456,9 @@
     "save": "Hifadhi",
     "emailsTitle": "Arifa za barua pepe",
     "emailsLabel": "Nitumie barua pepe kuhusu ujumbe mpya, ofa, zabuni na maombi ya kuweka nafasi.",
-    "emailsSaved": "Mipangilio yako ya barua pepe imehifadhiwa."
+    "emailsSaved": "Mipangilio yako ya barua pepe imehifadhiwa.",
+    "smsConsent": "Kwa kujisajili kwa namba ya simu, unakubali kupokea ujumbe mfupi kutoka Anston wenye misimbo ya uthibitisho. Huenda gharama za ujumbe na data zikatozwa. Jibu STOP kusitisha.",
+    "marketingOptIn": "Nitumie habari na ofa maalum za Anston kwa barua pepe (si lazima)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Mahali ulipo wewe au biashara yako. Haiwezi kubadilishwa baadaye.",
     "countryMissing": "Tafadhali chagua nchi yako.",
     "secureNote": "Huchukua takriban dakika 5 kwenye ukurasa salama wa Stripe. Anston haioni kamwe kitambulisho chako wala taarifa zako za benki.",
-    "heldCount": "Mauzo yanayosubiri kulipwa kwako: {n}. Weka taarifa za benki ili kupokea pesa."
+    "heldCount": "Mauzo yanayosubiri kulipwa kwako: {n}. Weka taarifa za benki ili kupokea pesa.",
+    "taxNote": "Kodi ya mauzo: kwa mauzo yanayolipwa kupitia malipo ya Anston, Anston ndiye mtoa huduma wa soko, kwa hiyo hukusanya na kulipa kodi ya mauzo hayo kwa niaba yako. Kodi huongezwa kwa mnunuzi wakati wa malipo na si sehemu ya malipo yako."
   },
   "checkout": {
     "buyNow": "Nunua sasa",
@@ -772,11 +776,13 @@
       "suspended": "Akaunti yako imesimamishwa.",
       "setup": "Malipo ya mtandaoni bado hayajawashwa. Tafadhali angalia tena baadaye.",
       "error": "Hitilafu imetokea wakati wa kuanza malipo. Tafadhali jaribu tena.",
-      "cancelled": "Malipo yameghairiwa. Hujatozwa chochote."
+      "cancelled": "Malipo yameghairiwa. Hujatozwa chochote.",
+      "local": "Chakula cha kupikwa nyumbani ni cha hapa karibu tu. Tafadhali thibitisha kuwa utakichukua au kukabidhiwa ana kwa ana, kisha ujaribu tena."
     },
     "item": "Bidhaa",
     "serviceFee": "Ada ya huduma ({n}%)",
-    "serviceFeePlain": "Ada ya huduma"
+    "serviceFeePlain": "Ada ya huduma",
+    "localConfirm": "Hiki ni chakula cha kupikwa nyumbani, kwa hiyo ni cha hapa karibu tu: nitakichukua au muuzaji atanikabidhi ana kwa ana huko {place}. Hakiwezi kusafirishwa."
   },
   "profile": {
     "title": "Picha ya wasifu na maelezo",

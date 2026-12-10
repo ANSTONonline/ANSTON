@@ -370,7 +370,8 @@
     "shapeTall": "Tinggi",
     "savePhoto": "Simpan foto",
     "editFailed": "Foto yang diedit tidak bisa disimpan. Coba lagi.",
-    "authenticityConfirm": "Saya menyatakan barang ini asli (bukan palsu atau replika), dan saya dapat menunjukkan bukti seperti struk atau nomor seri jika Anston memintanya."
+    "authenticityConfirm": "Saya menyatakan barang ini asli (bukan palsu atau replika), dan saya dapat menunjukkan bukti seperti struk atau nomor seri jika Anston memintanya.",
+    "homemadeLocal": "Di Anston, makanan rumahan hanya lokal: pembeli mengambilnya atau Anda mengantarnya langsung di negara bagian Anda. Tidak bisa dikirim."
   },
   "account": {
     "title": "Akun Anda",
@@ -455,7 +456,9 @@
     "save": "Simpan",
     "emailsTitle": "Notifikasi email",
     "emailsLabel": "Kirimi saya email tentang pesan, penawaran, tawaran lelang, dan permintaan pemesanan baru.",
-    "emailsSaved": "Pengaturan email Anda telah disimpan."
+    "emailsSaved": "Pengaturan email Anda telah disimpan.",
+    "smsConsent": "Dengan mendaftar memakai nomor telepon, Anda setuju menerima SMS dari Anston berisi kode verifikasi. Biaya pesan dan data mungkin berlaku. Balas STOP untuk berhenti.",
+    "marketingOptIn": "Kirimi saya berita dan penawaran khusus Anston lewat email (opsional)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Lokasi Anda atau bisnis Anda. Tidak bisa diubah nanti.",
     "countryMissing": "Silakan pilih negara Anda.",
     "secureNote": "Sekitar 5 menit di halaman aman Stripe. Anston tidak pernah melihat identitas atau data bank Anda.",
-    "heldCount": "Penjualan yang menunggu dibayarkan kepada Anda: {n}. Tambahkan data bank untuk menerima uangnya."
+    "heldCount": "Penjualan yang menunggu dibayarkan kepada Anda: {n}. Tambahkan data bank untuk menerima uangnya.",
+    "taxNote": "Pajak penjualan: untuk penjualan yang dibayar lewat checkout Anston, Anston adalah penyedia marketplace, jadi Anston memungut dan membayar pajak penjualannya untuk Anda. Pajak ditambahkan ke pembeli saat checkout dan bukan bagian dari pembayaran Anda."
   },
   "checkout": {
     "buyNow": "Beli sekarang",
@@ -772,11 +776,13 @@
       "suspended": "Akun Anda ditangguhkan.",
       "setup": "Pembayaran online belum aktif. Silakan cek lagi nanti.",
       "error": "Terjadi kesalahan saat memulai pembayaran. Silakan coba lagi.",
-      "cancelled": "Pembayaran dibatalkan. Anda tidak dikenai biaya."
+      "cancelled": "Pembayaran dibatalkan. Anda tidak dikenai biaya.",
+      "local": "Makanan rumahan hanya untuk lokal. Konfirmasikan bahwa Anda akan mengambilnya sendiri atau menerimanya langsung, lalu coba lagi."
     },
     "item": "Barang",
     "serviceFee": "Biaya layanan ({n}%)",
-    "serviceFeePlain": "Biaya layanan"
+    "serviceFeePlain": "Biaya layanan",
+    "localConfirm": "Ini makanan rumahan, jadi hanya lokal: saya akan mengambilnya atau penjual mengantarnya langsung di {place}. Tidak bisa dikirim."
   },
   "profile": {
     "title": "Foto profil & detail",

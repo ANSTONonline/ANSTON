@@ -370,7 +370,8 @@
     "shapeTall": "Tall",
     "savePhoto": "Save photo",
     "editFailed": "Couldn't save the edited photo. Please try again.",
-    "authenticityConfirm": "I confirm this item is genuine (not a counterfeit or replica), and I can show proof such as a receipt or serial number if Anston asks."
+    "authenticityConfirm": "I confirm this item is genuine (not a counterfeit or replica), and I can show proof such as a receipt or serial number if Anston asks.",
+    "homemadeLocal": "Homemade food is local only on Anston: buyers pick it up or you deliver it in person within your state. It can't be shipped."
   },
   "account": {
     "title": "Your account",
@@ -455,7 +456,9 @@
     "save": "Save",
     "emailsTitle": "Email notifications",
     "emailsLabel": "Email me about new messages, offers, bids and booking requests.",
-    "emailsSaved": "Your email settings were saved."
+    "emailsSaved": "Your email settings were saved.",
+    "smsConsent": "By signing up with a phone number, you agree to get texts from Anston with verification codes. Message and data rates may apply. Reply STOP to opt out.",
+    "marketingOptIn": "Email me news and special offers from Anston (optional)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Where you or your business is based. This can't be changed later.",
     "countryMissing": "Please choose your country.",
     "secureNote": "Takes about 5 minutes on Stripe's secure page. Anston never sees your ID or bank details.",
-    "heldCount": "Sales waiting to be paid out to you: {n}. Add your bank details to receive the money."
+    "heldCount": "Sales waiting to be paid out to you: {n}. Add your bank details to receive the money.",
+    "taxNote": "Sales tax: for sales paid through Anston checkout, Anston is the marketplace provider, so it collects and pays the sales tax on those sales for you. Tax is added for the buyer at checkout and isn't part of your payout."
   },
   "checkout": {
     "buyNow": "Buy now",
@@ -772,11 +776,13 @@
       "suspended": "Your account is suspended.",
       "setup": "Online payments aren't switched on yet. Please check back soon.",
       "error": "Something went wrong starting checkout. Please try again.",
-      "cancelled": "Checkout cancelled. You haven't been charged."
+      "cancelled": "Checkout cancelled. You haven't been charged.",
+      "local": "Homemade food is local only. Please confirm you'll pick it up or get it delivered in person, then try again."
     },
     "item": "Item",
     "serviceFee": "Service fee ({n}%)",
-    "serviceFeePlain": "Service fee"
+    "serviceFeePlain": "Service fee",
+    "localConfirm": "This is homemade food, so it's local only: I'll pick it up or have the seller deliver it in person in {place}. It can't be shipped."
   },
   "profile": {
     "title": "Profile photo & details",

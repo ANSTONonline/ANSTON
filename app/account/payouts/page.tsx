@@ -71,7 +71,8 @@ export default async function PayoutsPage({ searchParams }: { searchParams: Sear
   return (
     <main className="flex-1 px-4 sm:px-8 py-12 max-w-xl mx-auto w-full">
       <h1 className="text-3xl font-bold mb-2">{p.title}</h1>
-      <p className="text-gray-600 mb-6">{p.intro}</p>
+      <p className="text-gray-600 mb-3">{p.intro}</p>
+      <p className="text-sm text-gray-600 bg-gray-50 border rounded-lg p-3 mb-6">🧾 {p.taxNote}</p>
 
       {flags.error && (
         <p role="alert" className="mb-4 bg-red-50 border border-red-200 text-red-700 rounded-lg p-3 text-sm">

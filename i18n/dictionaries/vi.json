@@ -370,7 +370,8 @@
     "shapeTall": "Dọc",
     "savePhoto": "Lưu ảnh",
     "editFailed": "Không lưu được ảnh đã sửa. Vui lòng thử lại.",
-    "authenticityConfirm": "Tôi xác nhận món hàng này là chính hãng (không phải hàng giả hay hàng nhái) và có thể đưa bằng chứng như hóa đơn hoặc số sê-ri nếu Anston yêu cầu."
+    "authenticityConfirm": "Tôi xác nhận món hàng này là chính hãng (không phải hàng giả hay hàng nhái) và có thể đưa bằng chứng như hóa đơn hoặc số sê-ri nếu Anston yêu cầu.",
+    "homemadeLocal": "Trên Anston, đồ ăn tự làm chỉ bán tại địa phương: người mua tự đến lấy hoặc bạn giao trực tiếp trong bang của mình. Không thể gửi qua bưu điện."
   },
   "account": {
     "title": "Tài khoản của bạn",
@@ -455,7 +456,9 @@
     "save": "Lưu",
     "emailsTitle": "Thông báo qua email",
     "emailsLabel": "Gửi email cho tôi khi có tin nhắn, lời đề nghị, lượt đặt giá và yêu cầu đặt chỗ mới.",
-    "emailsSaved": "Đã lưu cài đặt email của bạn."
+    "emailsSaved": "Đã lưu cài đặt email của bạn.",
+    "smsConsent": "Khi đăng ký bằng số điện thoại, bạn đồng ý nhận tin nhắn từ Anston chứa mã xác minh. Có thể phát sinh phí tin nhắn và dữ liệu. Trả lời STOP để ngừng nhận.",
+    "marketingOptIn": "Gửi email cho tôi tin tức và ưu đãi đặc biệt từ Anston (không bắt buộc)."
   },
   "pages": {
     "about": {
@@ -749,7 +752,8 @@
     "countryNote": "Nơi bạn hoặc doanh nghiệp của bạn đặt trụ sở. Không thể thay đổi sau này.",
     "countryMissing": "Vui lòng chọn quốc gia.",
     "secureNote": "Mất khoảng 5 phút trên trang bảo mật của Stripe. Anston không bao giờ thấy giấy tờ tùy thân hay thông tin ngân hàng của bạn.",
-    "heldCount": "Đơn bán đang chờ chi trả cho bạn: {n}. Thêm thông tin ngân hàng để nhận tiền."
+    "heldCount": "Đơn bán đang chờ chi trả cho bạn: {n}. Thêm thông tin ngân hàng để nhận tiền.",
+    "taxNote": "Thuế bán hàng: với các giao dịch thanh toán qua Anston, Anston là nhà cung cấp sàn nên sẽ thu và nộp thuế bán hàng thay bạn. Thuế được cộng cho người mua khi thanh toán và không nằm trong khoản tiền bạn nhận."
   },
   "checkout": {
     "buyNow": "Mua ngay",
@@ -772,11 +776,13 @@
       "suspended": "Tài khoản của bạn đã bị tạm khóa.",
       "setup": "Thanh toán trực tuyến chưa được bật. Vui lòng quay lại sau.",
       "error": "Đã có lỗi khi bắt đầu thanh toán. Vui lòng thử lại.",
-      "cancelled": "Đã hủy thanh toán. Bạn chưa bị trừ tiền."
+      "cancelled": "Đã hủy thanh toán. Bạn chưa bị trừ tiền.",
+      "local": "Đồ ăn tự làm chỉ bán tại địa phương. Vui lòng xác nhận bạn sẽ tự đến lấy hoặc nhận hàng trực tiếp, rồi thử lại."
     },
     "item": "Món hàng",
     "serviceFee": "Phí dịch vụ ({n}%)",
-    "serviceFeePlain": "Phí dịch vụ"
+    "serviceFeePlain": "Phí dịch vụ",
+    "localConfirm": "Đây là đồ ăn tự làm nên chỉ bán tại địa phương: tôi sẽ tự lấy hoặc người bán giao trực tiếp tại {place}. Không thể gửi qua bưu điện."
   },
   "profile": {
     "title": "Ảnh đại diện & thông tin",

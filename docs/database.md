@@ -57,6 +57,11 @@ erDiagram
 - **Counterfeit checks** (`lib/counterfeit.ts`): words like "replica" or "1:1" block a listing; brands that are often faked set `listings.brand_flags` and need the seller's authenticity confirmation; luxury brands under $100 are saved as `suspended` until an admin approves them on `/admin/brands`.
 - **INFORM Consumers Act**: `inform_sellers()` lists sellers by paid sales in the last 12 months for `/admin/inform`; admins record verification in `profiles.inform_verified_at`.
 
+- **Sales tax**: when `STRIPE_TAX=on`, checkout uses Stripe Tax; the tax is saved in `orders.tax_cents` and left out of the seller's payout (Anston pays it to the state).
+- **Homemade food** (`attributes.homemade = true`) can't ship: a trigger forces `ships = false`, and buyers confirm in-person pickup or delivery at checkout.
+- **Sanctioned places** (Cuba, Iran, North Korea, Syria) can't be used as a listing or profile country (`is_sanctioned_country`), and the website blocks those countries plus Crimea, Donetsk and Luhansk by IP (`proxy.ts`, `lib/sanctions.ts`).
+- **Marketing emails**: `profiles.marketing_opt_in` (off by default, with the time it was turned on).
+
 ## Running it
 
 1. Create a free project at [supabase.com](https://supabase.com).
