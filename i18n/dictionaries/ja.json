@@ -18,7 +18,8 @@
     "account": "アカウント",
     "searchButton": "検索",
     "messages": "メッセージ",
-    "businesses": "ビジネス"
+    "businesses": "ビジネス",
+    "skipToContent": "メインコンテンツへ移動"
   },
   "hero": {
     "tagline": "必要なものが、すべてひとつの場所に",
@@ -81,7 +82,8 @@
     "terms": "利用規約",
     "cookies": "Cookieポリシー",
     "follow": "フォローする",
-    "ip": "著作権・知的財産"
+    "ip": "著作権・知的財産",
+    "refunds": "返金ポリシー"
   },
   "browse": {
     "title": "出品を見る",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "著作権または商標の問題を報告"
+    },
+    "refunds": {
+      "title": "返金ポリシー"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "商品",
     "serviceFee": "サービス料（{n}%）",
     "serviceFeePlain": "サービス料",
-    "localConfirm": "これは手作り食品のため地域限定です：{place} で自分で受け取るか、出品者から直接手渡しで受け取ります。配送はできません。"
+    "localConfirm": "これは手作り食品のため地域限定です：{place} で自分で受け取るか、出品者から直接手渡しで受け取ります。配送はできません。",
+    "agreePay": "お支払いにより、Anston の{terms}と{refunds}、および出品ページに表示されている販売者の返金ポリシーに同意したものとみなされます。",
+    "agreeTerms": "利用規約",
+    "agreeRefunds": "返金ポリシー"
   },
   "profile": {
     "title": "プロフィール写真と情報",

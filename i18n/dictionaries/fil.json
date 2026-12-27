@@ -18,7 +18,8 @@
     "account": "Account",
     "searchButton": "Hanapin",
     "messages": "Mga mensahe",
-    "businesses": "Mga negosyo"
+    "businesses": "Mga negosyo",
+    "skipToContent": "Lumaktaw sa pangunahing nilalaman"
   },
   "hero": {
     "tagline": "Lahat ng kailangan mo, nasa iisang lugar",
@@ -81,7 +82,8 @@
     "terms": "Mga Tuntunin ng Serbisyo",
     "cookies": "Patakaran sa Cookie",
     "follow": "I-follow kami",
-    "ip": "Copyright at IP"
+    "ip": "Copyright at IP",
+    "refunds": "Patakaran sa Refund"
   },
   "browse": {
     "title": "Mag-browse ng mga listing",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Mag-ulat ng problema sa copyright o trademark"
+    },
+    "refunds": {
+      "title": "Patakaran sa Refund"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Item",
     "serviceFee": "Service fee ({n}%)",
     "serviceFeePlain": "Service fee",
-    "localConfirm": "Lutong-bahay na pagkain ito kaya lokal lang: kukunin ko ito o personal na ihahatid ng nagbebenta sa {place}. Hindi ito maipapadala."
+    "localConfirm": "Lutong-bahay na pagkain ito kaya lokal lang: kukunin ko ito o personal na ihahatid ng nagbebenta sa {place}. Hindi ito maipapadala.",
+    "agreePay": "Sa pagbabayad, sumasang-ayon ka sa {terms} at {refunds} ng Anston, at sa patakaran sa refund ng nagbebenta na nakalagay sa listing.",
+    "agreeTerms": "Mga Tuntunin ng Serbisyo",
+    "agreeRefunds": "Patakaran sa Refund"
   },
   "profile": {
     "title": "Profile photo at detalye",

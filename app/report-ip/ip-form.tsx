@@ -111,6 +111,12 @@ export default function IpForm() {
         <input id="signature" name="signature" required maxLength={200} defaultValue={v.signature} className={input} />
       </div>
 
+      <p className="text-sm text-gray-600">
+        By sending this notice, you understand that we may send a copy of it, including your name and contact details, to the
+        seller whose listing you report, and to Lumen or similar services that publish takedown notices, as our{" "}
+        <a href="/privacy" className="underline text-[#7A1E2B]">Privacy Policy</a> explains.
+      </p>
+
       {state.error && (
         <p role="alert" className="bg-red-50 border border-red-200 text-red-800 rounded-lg p-3 text-sm">{state.error}</p>
       )}

@@ -18,7 +18,8 @@
     "account": "Compte",
     "searchButton": "Rechercher",
     "messages": "Messages",
-    "businesses": "Entreprises"
+    "businesses": "Entreprises",
+    "skipToContent": "Aller au contenu principal"
   },
   "hero": {
     "tagline": "Tout ce qu'il vous faut, au même endroit",
@@ -81,7 +82,8 @@
     "terms": "Conditions d'utilisation",
     "cookies": "Politique relative aux cookies",
     "follow": "Suivez-nous",
-    "ip": "Droits d'auteur et PI"
+    "ip": "Droits d'auteur et PI",
+    "refunds": "Politique de remboursement"
   },
   "browse": {
     "title": "Parcourir les annonces",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Signaler un problème de droits d'auteur ou de marque"
+    },
+    "refunds": {
+      "title": "Politique de remboursement"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Article",
     "serviceFee": "Frais de service ({n} %)",
     "serviceFeePlain": "Frais de service",
-    "localConfirm": "C'est un plat fait maison, donc uniquement local : je viendrai le chercher ou le vendeur me le remettra en main propre à {place}. Il ne peut pas être expédié."
+    "localConfirm": "C'est un plat fait maison, donc uniquement local : je viendrai le chercher ou le vendeur me le remettra en main propre à {place}. Il ne peut pas être expédié.",
+    "agreePay": "En payant, vous acceptez les {terms} et la {refunds} d'Anston, ainsi que la politique de remboursement du vendeur indiquée sur l'annonce.",
+    "agreeTerms": "Conditions d'utilisation",
+    "agreeRefunds": "Politique de remboursement"
   },
   "profile": {
     "title": "Photo de profil et infos",

@@ -10,7 +10,7 @@ export default async function LegalPage({
   children,
 }: {
   doc: LegalDoc;
-  page: "privacy" | "terms" | "cookies" | "ip";
+  page: "privacy" | "terms" | "cookies" | "ip" | "refunds";
   children?: React.ReactNode;
 }) {
   const locale = await getLocale();

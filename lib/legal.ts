@@ -1,10 +1,26 @@
-// Anston's Privacy Policy and Terms of Service.
+// Anston's legal documents: Privacy Policy, Terms of Service, Refund Policy,
+// Copyright & IP Policy and Cookie Policy.
 // Written in plain English. The English version is the official one; pages
 // in other languages show a short note saying so (see i18n dictionaries).
 // When anything here changes, update EFFECTIVE_DATE.
 
-export const EFFECTIVE_DATE = "December 10, 2026";
+export const EFFECTIVE_DATE = "December 26, 2026";
 export const CONTACT_EMAIL = "support@myanston.com";
+
+// Business details shown in the footer and every legal document. Online
+// sellers must show their legal name and a street address (for example
+// California Business & Professions Code § 17538), and it matches the address
+// already public in the copyright agent registration below.
+export const BUSINESS = {
+  legalName: "Anston LLC",
+  entity: "a Texas limited liability company",
+  street: "11222 Richmond Ave, Suite 295",
+  cityStateZip: "Houston, TX 77082",
+  country: "United States",
+  email: "support@myanston.com",
+  phone: "(832) 377-1893",
+};
+export const BUSINESS_LINE = `${BUSINESS.legalName}, ${BUSINESS.street}, ${BUSINESS.cityStateZip}, ${BUSINESS.country}. Email: ${BUSINESS.email}. Phone: ${BUSINESS.phone}.`;
 
 export type LegalSection = { heading: string; paragraphs?: string[]; bullets?: string[]; after?: string[] };
 
@@ -25,7 +41,7 @@ export type LegalDoc = { title: string; intro: string[]; sections: LegalSection[
 export const privacyPolicy: LegalDoc = {
   title: "Privacy Policy",
   intro: [
-    "This Privacy Policy explains what information Anston LLC (\"Anston\", \"we\", \"us\") collects when you use myanston.com (the \"Service\"), how we use it, who we share it with, and the choices you have.",
+    "This Privacy Policy explains what information Anston LLC (\"Anston\", \"we\", \"us\") collects when you use myanston.com and the Anston apps for iPhone and Android (together, the \"Service\"), how we use it, who we share it with, and the choices you have.",
     "Anston is a marketplace where people buy, bid on, rent, sell and book items and services from each other. We are based in Houston, Texas, USA, and the Service is available worldwide.",
   ],
   sections: [
@@ -35,12 +51,16 @@ export const privacyPolicy: LegalDoc = {
         "Account details: your email address or phone number, your password (stored only in scrambled, hashed form), your username, and confirmation that you are 18 or older. We use your date of birth only to check your age when you sign up; we do not store it.",
         "If you sign in with Google: your name, email address and profile picture from your Google account. We never see your Google password.",
         "Listings: titles, descriptions, photos, prices, condition, category details (for example allergens for food), and the city, region and country you enter.",
+        "Gender (optional, service providers only): if you offer services, you can choose to share your gender (female or male) so buyers can filter service providers. It is never required, and you can remove it at any time by editing a service listing. Because buyers can filter by it, it can be inferred from your service listings.",
+        "Business pages: if you create a business page, the business's legal name, where it is registered and its registration number, and the documents you upload to prove it. The documents are private: only you and Anston's verification team can see them.",
         "Activity on the marketplace: bids, offers, rental and booking requests (including the dates and notes you send), favorites, and reviews.",
         "Messages you send to other users through Anston.",
         "Reports you send us about listings or users, and anything you write to support@myanston.com.",
         "Copyright and trademark complaints: the name, contact details and statements of the person or company that files one. As the law expects, we may send a copy of a complaint, including the complainant's name and contact details, to the seller whose listing was removed, and to Lumen or similar services that publish takedown notices.",
         "High-volume sellers: if you make 200 or more sales and US $5,000 or more in sales through Anston in 12 months, US law (the INFORM Consumers Act) requires us to collect and verify your name, bank account, tax ID and contact details, and, at US $20,000 or more, to show buyers your name, address and a way to contact you.",
         "Payment details: card payments are handled by Stripe on Stripe's own secure pages. We never see or store your full card number. We keep a record of each order (items, amounts, status, and the shipping address you enter at checkout so the seller can ship it). Sellers who set up payouts give their identity and bank details to Stripe, not to us. We record what each seller is owed, held, and sent.",
+        "Shipping labels: if a seller buys a shipping label through Anston, we store the seller's ship-from address and send it, with the buyer's shipping address and the package details, to Shippo and the carrier to create the label.",
+        "Phone notifications: if you turn on notifications in the Anston app, we store a notification token for your phone (and whether it is an iPhone or Android phone) so we can send you notifications. Signing out or deleting your account removes it.",
       ],
     },
     {
@@ -50,7 +70,9 @@ export const privacyPolicy: LegalDoc = {
         "Your cart and saved listings, which are stored in your own browser, not on our servers.",
         "Basic technical information our hosting providers record to keep the Service running and secure, such as your IP address, browser type and the pages you request.",
       ],
-      after: ["We do not use advertising trackers, and we do not sell your information."],
+      after: [
+        "We do not use analytics, advertising or tracking tools, and we do not sell your personal information or share it for targeted advertising.",
+      ],
     },
     {
       heading: "3. How we use your information",
@@ -59,6 +81,7 @@ export const privacyPolicy: LegalDoc = {
         "To show your listings, and your username, to other users.",
         "To make bids, offers, rentals, bookings and messages work between buyers and sellers.",
         "To send account emails or texts, such as verification links and codes and password resets, and emails about activity on your listings and deals (new messages, offers, bids and booking requests). You can turn activity emails off on your account page. If you sign up with a phone number, we text you only verification codes and account security messages; message and data rates may apply, and you can reply STOP to opt out of texts.",
+        "To send phone notifications about the same activity, only if you turn them on in the Anston app. You can turn them off at any time in your phone's settings.",
         "To send you news and special offers by email, only if you choose to get them (at sign-up or on your account page). You can turn them off at any time on your account page or with the unsubscribe link in any marketing email.",
         "To keep the marketplace safe: checking ages, reviewing reports, and preventing fraud, spam and prohibited listings.",
         "To answer your questions and improve the Service. Authorized Anston staff can view your account details and activity (such as your email or phone number, listings, orders, offers and bids) to give support, resolve problems and enforce our rules.",
@@ -82,6 +105,8 @@ export const privacyPolicy: LegalDoc = {
         "Vercel: website hosting.",
         "Google: only if you choose to sign in with Google.",
         "Resend: delivers activity emails (servers in the United States).",
+        "Shippo: creates shipping labels and tracking when a seller buys a label through Anston (shippo.com/privacy).",
+        "Google Firebase Cloud Messaging and Apple Push Notification service: deliver phone notifications in the Anston app, if you turn them on.",
         "Email and text message providers that deliver verification messages and support email.",
         "Stripe: processes payments and seller payouts, and verifies sellers' identities. Stripe handles that information under its own privacy policy (stripe.com/privacy).",
       ],
@@ -98,13 +123,13 @@ export const privacyPolicy: LegalDoc = {
     {
       heading: "7. How long we keep information",
       paragraphs: [
-        "We keep your account information while your account is open. Listings you delete are removed from the Service. Messages, bids, offers and transaction records may be kept for as long as needed for safety, disputes, and our legal, tax and accounting obligations. When you delete your account, we delete or anonymize your information unless we need to keep it for those reasons.",
+        "We keep your account information while your account is open. Listings you delete are removed from the Service. Messages, bids, offers and transaction records may be kept for as long as needed for safety, disputes, and our legal, tax and accounting obligations. You can delete your account at any time from Account, then Delete account (myanston.com/account/delete). We then delete your profile, photos, listings, messages, favorites and saved addresses. Past orders stay in the other member's history for their records and our tax records, with your name and details removed.",
       ],
     },
     {
       heading: "8. Your choices and rights",
       paragraphs: [
-        "You can update or delete your listings at any time from Your listings. Depending on where you live (including Texas, California, other US states, the EEA and the UK), you may have the right to:",
+        "You can update or delete your listings at any time from Your listings, and delete your whole account at any time from Account, then Delete account. Depending on where you live (including Texas, California, other US states, the EEA and the UK), you may have the right to:",
       ],
       bullets: [
         "Access the personal information we hold about you and get a copy.",
@@ -137,7 +162,7 @@ export const privacyPolicy: LegalDoc = {
     },
     {
       heading: "12. Contact us",
-      paragraphs: ["Anston LLC, Houston, Texas, USA. Email: support@myanston.com"],
+      paragraphs: [BUSINESS_LINE],
     },
   ],
 };
@@ -145,7 +170,7 @@ export const privacyPolicy: LegalDoc = {
 export const termsOfService: LegalDoc = {
   title: "Terms of Service",
   intro: [
-    "These Terms of Service (the \"Terms\") are an agreement between you and Anston LLC (\"Anston\", \"we\", \"us\"), a Texas limited liability company. They cover your use of myanston.com (the \"Service\"). By creating an account or using the Service, you agree to these Terms and to our Privacy Policy. If you do not agree, please do not use Anston.",
+    "These Terms of Service (the \"Terms\") are an agreement between you and Anston LLC (\"Anston\", \"we\", \"us\"), a Texas limited liability company. They cover your use of myanston.com and the Anston apps for iPhone and Android (together, the \"Service\"). By creating an account or using the Service, you agree to these Terms and to our Privacy Policy. If you do not agree, please do not use Anston.",
   ],
   sections: [
     {
@@ -206,7 +231,7 @@ export const termsOfService: LegalDoc = {
       bullets: [
         "Bids are binding. If you win an auction, you agree to buy at your winning bid. Sellers agree to sell to the winning bidder.",
         "Offers: when a seller accepts your offer, you have both agreed to the deal at that price.",
-        "Refunds: every listing shows whether the seller accepts refunds and for how long, or that all sales are final. Sellers must honor the refund policy shown on their listing, and buyers should read it before buying, bidding or booking. Refunds required by law apply either way.",
+        "Refunds: every listing shows whether the seller accepts refunds and for how long, or that all sales are final. Sellers must honor the refund policy shown on their listing, and buyers should read it before buying, bidding or booking. Refunds required by law apply either way. Our Refund Policy (myanston.com/refunds) explains how refund requests work.",
         "Rentals and bookings: a request becomes an agreement when the seller confirms it. Renters must return items on time and in the same condition, apart from normal wear. Sellers may ask for the security deposit shown on the listing. Any cancellation, damage or late-return terms are between renter and owner and should be agreed in messages before confirming.",
         "Vehicles, homes and businesses for sale are not paid through Anston. Buyers contact the seller, and the sale is arranged and completed directly between them (for example at the county tax office, a title company, or with an attorney or escrow service). Anston is not a party to these sales, does not hold the money, and does not check titles, deeds, inspections or financial records. Rentals of vehicles and homes booked through Anston follow the rental terms above.",
         "If a deal falls through, work it out with the other user first. You can report a user or listing to us, and we may step in to keep the marketplace safe, but we are not required to resolve disputes between users.",
@@ -226,6 +251,7 @@ export const termsOfService: LegalDoc = {
         "You keep ownership of the listings, photos, messages and reviews you post (\"your content\"). By posting it, you give Anston a worldwide, non-exclusive, royalty-free license to host, store, display, reproduce, translate, and adapt it as needed to run and promote the Service. This license ends when you delete your content, except for copies kept for legal reasons or already shared by other users.",
         "Reviews must be honest and about a real purchase or booking. Only the buyer of an order can review its seller, once per order. We may remove reviews that are fake, abusive, off-topic, or that share someone's personal information.",
         "You are responsible for your content. Don't post anything false, misleading, hateful, harassing, or that breaks someone else's rights or the law.",
+        "Verified business badges: a \"Verified\" badge means Anston's team checked that the business's name and registration details match the documents it gave us when it applied. It does not mean Anston endorses, recommends, licenses or guarantees the business, its listings, its work or its prices, and it does not replace your own judgment.",
       ],
     },
     {
@@ -242,7 +268,7 @@ export const termsOfService: LegalDoc = {
     {
       heading: "9. Reports, counterfeits, suspensions and closing your account",
       paragraphs: [
-        "You can report listings and users from the listing page or by emailing support@myanston.com. We may remove content, limit features, or suspend or close accounts that break these Terms or put others at risk. You may close your account at any time by emailing us. Sections of these Terms that by their nature should continue (such as Your content, Disclaimers, Limitation of liability, Indemnity and Disputes) continue after your account is closed.",
+        "You can report listings and users from the listing page or by emailing support@myanston.com. We may remove content, limit features, or suspend or close accounts that break these Terms or put others at risk. You may delete your account at any time from Account, then Delete account (myanston.com/account/delete), or by emailing us. Sections of these Terms that by their nature should continue (such as Your content, Disclaimers, Limitation of liability, Indemnity and Disputes) continue after your account is closed.",
         "Counterfeits and intellectual property: copyright and trademark owners can ask us to remove listings that infringe their rights, as explained in our Copyright & IP Policy (myanston.com/copyright). We check listings that name brands that are often copied, and we may hold a listing until we confirm it, ask you for proof that an item is genuine, and remove it if you can't provide it. If we remove a listing for being counterfeit or for infringing someone's rights, your account gets a strike. Three strikes in 12 months, or one serious case (for example, selling counterfeits in bulk), and we close your account. Money from a sale of a counterfeit item may be refunded to the buyer.",
         "High-volume sellers: if you make 200 or more sales and US $5,000 or more in sales through Anston in any 12 months, you agree to give us, within 10 days of our request, your bank account details, tax ID, a working email and phone number, and (for businesses) a government-issued business ID, to confirm them every year, and to keep them up to date. If you sell US $20,000 or more in a year, we will show buyers your name, physical address and contact details as the law requires. We may suspend your selling until you provide this information.",
       ],
@@ -285,7 +311,7 @@ export const termsOfService: LegalDoc = {
     },
     {
       heading: "16. Contact us",
-      paragraphs: ["Anston LLC, Houston, Texas, USA. Email: support@myanston.com"],
+      paragraphs: [BUSINESS_LINE],
     },
   ],
 };
@@ -364,7 +390,7 @@ export const ipPolicy: LegalDoc = {
     },
     {
       heading: "6. Contact",
-      paragraphs: ["Anston LLC, Houston, Texas, USA. Email: support@myanston.com"],
+      paragraphs: [BUSINESS_LINE],
     },
   ],
 };
@@ -372,7 +398,7 @@ export const ipPolicy: LegalDoc = {
 export const cookiePolicy: LegalDoc = {
   title: "Cookie Policy",
   intro: [
-    "Cookies are small files a website stores in your browser. Anston uses only the few cookies needed for the site to work. We do not use advertising or tracking cookies.",
+    "Cookies are small files a website stores in your browser. Anston uses only the few cookies needed for the site to work, or to remember a choice you made. We do not use analytics, advertising or tracking cookies, and no other company places cookies through Anston.",
   ],
   sections: [
     {
@@ -386,7 +412,15 @@ export const cookiePolicy: LegalDoc = {
     {
       heading: "Storage in your browser",
       paragraphs: [
-        "Your cart and saved listings are stored in your browser's local storage, so they stay on your device and are not sent to us until you act on them.",
+        "Your cart (anston-cart) and saved listings (anston-favorites) are stored in your browser's local storage, so they stay on your device and are not sent to us until you act on them.",
+        "In the Anston app only: anston.pushToken remembers this phone's notification token so it can be removed when you sign out, and anston.pushPromptDismissed remembers if you chose \"Not now\" when asked about notifications (we ask again after two weeks).",
+        "On the website, a small offline helper (a service worker) saves copies of the site's own files, such as styles, scripts and icons, so pages load faster and an \"offline\" page can show without internet. It never saves your account details, messages or orders.",
+      ],
+    },
+    {
+      heading: "Why we don't show a cookie banner",
+      paragraphs: [
+        "Privacy laws such as the EU and UK rules on cookies require consent for cookies that are not needed for the service you asked for, such as analytics and advertising cookies. Anston uses only sign-in cookies, which the site needs to work, and preference cookies that are saved only when you choose a language or location. These don't need consent, so we don't show a cookie banner. If we ever add analytics or advertising cookies, we will ask for your consent first and update this policy.",
       ],
     },
     {
@@ -394,6 +428,69 @@ export const cookiePolicy: LegalDoc = {
       paragraphs: [
         "You can delete or block cookies in your browser settings. If you block sign-in cookies, you won't be able to log in. For more about how we handle information, see our Privacy Policy, or email support@myanston.com.",
       ],
+    },
+  ],
+};
+
+// Matches how refunds work in the code: public.request_refund (7 days from
+// paying, before the seller is paid), approveRefund (full payment back to the
+// card through Stripe), and the refund choice on each listing.
+export const refundPolicy: LegalDoc = {
+  title: "Refund Policy",
+  intro: [
+    "This Refund Policy explains how refunds work on Anston. Anston is a marketplace: items and services are sold by other members, and each seller sets their own refund policy, shown on their listing. Anston collects payments made through Anston checkout, so refund requests for those purchases go through Anston. This policy is part of our Terms of Service.",
+  ],
+  sections: [
+    {
+      heading: "1. Check the seller's refund policy first",
+      paragraphs: [
+        "Every listing shows either \"Refunds accepted within\" a number of days (1, 3 or 7), or \"No refunds, all sales final\". Please read it before you buy, bid or book. Sellers must honor the refund policy shown on their listing.",
+      ],
+    },
+    {
+      heading: "2. Purchases paid through Anston checkout",
+      bullets: [
+        "How to ask: open the order in Account, then Orders, and choose Request a refund. Pick a reason (the item didn't arrive, it isn't as described, you changed your mind, or other) and tell the seller what happened.",
+        "When: within 7 days of paying, and before the seller has been paid for the order. After that, the order page no longer accepts refund requests.",
+        "Who decides: the seller reviews the request. Anston can also review it and approve or decline it, for example when an item didn't arrive, isn't as described, or is counterfeit. While a request is open, the seller's money for that order stays on hold.",
+        "\"No refunds\" listings: you can still send a request if something went wrong, but the seller doesn't have to accept a change of mind.",
+        "What you get back: an approved refund returns your full payment for the order, including the item price, shipping, Anston's service fee and any tax, to the card you paid with. Your bank usually shows it within 5 to 10 business days.",
+        "If your request is declined, you can message the seller to work it out, or email support@myanston.com.",
+      ],
+    },
+    {
+      heading: "3. Rentals and bookings",
+      paragraphs: [
+        "Rentals and bookings paid through Anston checkout follow the same refund request steps. Cancellation, damage and late-return terms are agreed between the renter and the owner in messages before the request is confirmed, as our Terms explain.",
+      ],
+    },
+    {
+      heading: "4. Homemade food",
+      paragraphs: [
+        "Homemade food is local only and perishable. If an order was never handed over, or wasn't what the listing described, request a refund within 7 days of paying as above.",
+      ],
+    },
+    {
+      heading: "5. Deals arranged outside Anston checkout",
+      paragraphs: [
+        "Vehicles, homes and businesses for sale, and any deal paid in person or outside Anston checkout, are completed directly between the buyer and seller. Anston does not hold that money and cannot refund it. Please inspect before you pay, and use a title company, attorney or escrow service for large purchases.",
+      ],
+    },
+    {
+      heading: "6. Card disputes",
+      paragraphs: [
+        "Please ask for a refund on the order page before disputing a charge with your bank, since that is usually faster. If a buyer is refunded or wins a card dispute, Anston may recover the seller's share from money held for the seller or from their future payouts.",
+      ],
+    },
+    {
+      heading: "7. Your legal rights",
+      paragraphs: [
+        "Nothing in this policy limits any refund or other right that the law where you live gives you.",
+      ],
+    },
+    {
+      heading: "8. Contact us",
+      paragraphs: [BUSINESS_LINE],
     },
   ],
 };

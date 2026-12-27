@@ -18,7 +18,8 @@
     "account": "Account",
     "searchButton": "Cerca",
     "messages": "Messaggi",
-    "businesses": "Attività"
+    "businesses": "Attività",
+    "skipToContent": "Vai al contenuto principale"
   },
   "hero": {
     "tagline": "Tutto ciò che ti serve, in un unico posto",
@@ -81,7 +82,8 @@
     "terms": "Termini di servizio",
     "cookies": "Cookie policy",
     "follow": "Seguici",
-    "ip": "Copyright e PI"
+    "ip": "Copyright e PI",
+    "refunds": "Politica di rimborso"
   },
   "browse": {
     "title": "Sfoglia gli annunci",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Segnala un problema di copyright o marchio"
+    },
+    "refunds": {
+      "title": "Politica di rimborso"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Articolo",
     "serviceFee": "Commissione di servizio ({n}%)",
     "serviceFeePlain": "Commissione di servizio",
-    "localConfirm": "È cibo fatto in casa, quindi solo locale: lo ritirerò o il venditore me lo consegnerà di persona a {place}. Non può essere spedito."
+    "localConfirm": "È cibo fatto in casa, quindi solo locale: lo ritirerò o il venditore me lo consegnerà di persona a {place}. Non può essere spedito.",
+    "agreePay": "Pagando, accetti i {terms} e la {refunds} di Anston, oltre alla politica di rimborso del venditore indicata nell'annuncio.",
+    "agreeTerms": "Termini di servizio",
+    "agreeRefunds": "Politica di rimborso"
   },
   "profile": {
     "title": "Foto profilo e dati",

@@ -18,7 +18,8 @@
     "account": "Akaunti",
     "searchButton": "Tafuta",
     "messages": "Ujumbe",
-    "businesses": "Biashara"
+    "businesses": "Biashara",
+    "skipToContent": "Ruka hadi maudhui makuu"
   },
   "hero": {
     "tagline": "Kila unachohitaji, mahali pamoja",
@@ -81,7 +82,8 @@
     "terms": "Masharti ya Huduma",
     "cookies": "Sera ya Vidakuzi",
     "follow": "Tufuate",
-    "ip": "Hakimiliki na Miliki Bunifu"
+    "ip": "Hakimiliki na Miliki Bunifu",
+    "refunds": "Sera ya Kurejesha Pesa"
   },
   "browse": {
     "title": "Angalia matangazo",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Ripoti tatizo la hakimiliki au alama ya biashara"
+    },
+    "refunds": {
+      "title": "Sera ya Kurejesha Pesa"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Bidhaa",
     "serviceFee": "Ada ya huduma ({n}%)",
     "serviceFeePlain": "Ada ya huduma",
-    "localConfirm": "Hiki ni chakula cha kupikwa nyumbani, kwa hiyo ni cha hapa karibu tu: nitakichukua au muuzaji atanikabidhi ana kwa ana huko {place}. Hakiwezi kusafirishwa."
+    "localConfirm": "Hiki ni chakula cha kupikwa nyumbani, kwa hiyo ni cha hapa karibu tu: nitakichukua au muuzaji atanikabidhi ana kwa ana huko {place}. Hakiwezi kusafirishwa.",
+    "agreePay": "Kwa kulipa, unakubali {terms} na {refunds} ya Anston, pamoja na sera ya kurejesha pesa ya muuzaji iliyoonyeshwa kwenye tangazo.",
+    "agreeTerms": "Masharti ya Huduma",
+    "agreeRefunds": "Sera ya Kurejesha Pesa"
   },
   "profile": {
     "title": "Picha ya wasifu na maelezo",

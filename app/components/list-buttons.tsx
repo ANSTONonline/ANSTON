@@ -22,7 +22,7 @@ export function AddToCartButton({
         href="/cart"
         className={`border border-[#7A1E2B] text-[#7A1E2B] rounded-lg text-center ${className}`}
       >
-        ✓ {addedLabel}
+        <span aria-hidden="true">✓</span> {addedLabel}
       </Link>
     );
   }
