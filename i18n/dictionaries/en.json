@@ -18,7 +18,8 @@
     "account": "Account",
     "searchButton": "Search",
     "messages": "Messages",
-    "businesses": "Businesses"
+    "businesses": "Businesses",
+    "skipToContent": "Skip to main content"
   },
   "hero": {
     "tagline": "Everything you need, all in one place",
@@ -81,7 +82,8 @@
     "terms": "Terms of Service",
     "cookies": "Cookie Policy",
     "follow": "Follow us",
-    "ip": "Copyright & IP"
+    "ip": "Copyright & IP",
+    "refunds": "Refund Policy"
   },
   "browse": {
     "title": "Browse listings",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Report a copyright or trademark problem"
+    },
+    "refunds": {
+      "title": "Refund Policy"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Item",
     "serviceFee": "Service fee ({n}%)",
     "serviceFeePlain": "Service fee",
-    "localConfirm": "This is homemade food, so it's local only: I'll pick it up or have the seller deliver it in person in {place}. It can't be shipped."
+    "localConfirm": "This is homemade food, so it's local only: I'll pick it up or have the seller deliver it in person in {place}. It can't be shipped.",
+    "agreePay": "By paying, you agree to Anston's {terms} and {refunds}, and to the seller's refund policy shown on the listing.",
+    "agreeTerms": "Terms of Service",
+    "agreeRefunds": "Refund Policy"
   },
   "profile": {
     "title": "Profile photo & details",

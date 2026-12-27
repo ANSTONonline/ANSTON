@@ -131,7 +131,7 @@ export default async function SellerPage({ params }: { params: Params }) {
             {reviews.map((rev) => (
               <li key={rev.id} className="border rounded-xl p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-amber-500" aria-label={r.stars.replace("{n}", String(rev.rating))}>
+                  <span role="img" className="text-amber-500" aria-label={r.stars.replace("{n}", String(rev.rating))}>
                     {"★".repeat(rev.rating)}<span className="text-gray-300">{"★".repeat(5 - rev.rating)}</span>
                   </span>
                   <span className="text-xs text-gray-500">

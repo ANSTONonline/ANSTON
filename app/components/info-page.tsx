@@ -19,7 +19,7 @@ export default async function InfoPage({ page, numbered = false }: { page: TextP
 
 const PATHS: Partial<Record<string, string>> = { howItWorks: "/how-it-works", ip: "/copyright", reportIp: "/report-ip" };
 
-export async function pageTitle(page: TextPage | "faq" | "privacy" | "terms" | "cookies" | "ip" | "reportIp") {
+export async function pageTitle(page: TextPage | "faq" | "privacy" | "terms" | "cookies" | "ip" | "reportIp" | "refunds") {
   const t = await getDictionary(await getLocale());
   const path = PATHS[page] ?? `/${page}`;
   // The canonical URL tells Google which address is the main one for this page.

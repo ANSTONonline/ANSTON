@@ -18,7 +18,8 @@
     "account": "Hesap",
     "searchButton": "Ara",
     "messages": "Mesajlar",
-    "businesses": "İşletmeler"
+    "businesses": "İşletmeler",
+    "skipToContent": "Ana içeriğe geç"
   },
   "hero": {
     "tagline": "İhtiyacın olan her şey tek bir yerde",
@@ -81,7 +82,8 @@
     "terms": "Hizmet Şartları",
     "cookies": "Çerez Politikası",
     "follow": "Bizi takip edin",
-    "ip": "Telif Hakkı ve Fikri Mülkiyet"
+    "ip": "Telif Hakkı ve Fikri Mülkiyet",
+    "refunds": "İade Politikası"
   },
   "browse": {
     "title": "İlanlara göz at",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Telif hakkı veya marka sorunu bildir"
+    },
+    "refunds": {
+      "title": "İade Politikası"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Ürün",
     "serviceFee": "Hizmet bedeli (%{n})",
     "serviceFeePlain": "Hizmet bedeli",
-    "localConfirm": "Bu ev yapımı bir yiyecek, bu yüzden yalnızca yerel: {place} içinde kendim alacağım veya satıcı elden teslim edecek. Kargoyla gönderilemez."
+    "localConfirm": "Bu ev yapımı bir yiyecek, bu yüzden yalnızca yerel: {place} içinde kendim alacağım veya satıcı elden teslim edecek. Kargoyla gönderilemez.",
+    "agreePay": "Ödeme yaparak Anston'un {terms} ve {refunds} ile ilanda gösterilen satıcının iade politikasını kabul etmiş olursun.",
+    "agreeTerms": "Hizmet Şartları",
+    "agreeRefunds": "İade Politikası"
   },
   "profile": {
     "title": "Profil fotoğrafı ve bilgiler",

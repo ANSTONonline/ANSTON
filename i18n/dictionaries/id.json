@@ -18,7 +18,8 @@
     "account": "Akun",
     "searchButton": "Cari",
     "messages": "Pesan",
-    "businesses": "Bisnis"
+    "businesses": "Bisnis",
+    "skipToContent": "Langsung ke konten utama"
   },
   "hero": {
     "tagline": "Semua yang Anda butuhkan, di satu tempat",
@@ -81,7 +82,8 @@
     "terms": "Ketentuan Layanan",
     "cookies": "Kebijakan Cookie",
     "follow": "Ikuti kami",
-    "ip": "Hak Cipta & KI"
+    "ip": "Hak Cipta & KI",
+    "refunds": "Kebijakan Pengembalian Dana"
   },
   "browse": {
     "title": "Lihat iklan",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Laporkan masalah hak cipta atau merek dagang"
+    },
+    "refunds": {
+      "title": "Kebijakan Pengembalian Dana"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Barang",
     "serviceFee": "Biaya layanan ({n}%)",
     "serviceFeePlain": "Biaya layanan",
-    "localConfirm": "Ini makanan rumahan, jadi hanya lokal: saya akan mengambilnya atau penjual mengantarnya langsung di {place}. Tidak bisa dikirim."
+    "localConfirm": "Ini makanan rumahan, jadi hanya lokal: saya akan mengambilnya atau penjual mengantarnya langsung di {place}. Tidak bisa dikirim.",
+    "agreePay": "Dengan membayar, Anda menyetujui {terms} dan {refunds} Anston, serta kebijakan pengembalian dana penjual yang tertera di iklan.",
+    "agreeTerms": "Ketentuan Layanan",
+    "agreeRefunds": "Kebijakan Pengembalian Dana"
   },
   "profile": {
     "title": "Foto profil & detail",

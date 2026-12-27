@@ -18,7 +18,8 @@
     "account": "账户",
     "searchButton": "搜索",
     "messages": "消息",
-    "businesses": "商家"
+    "businesses": "商家",
+    "skipToContent": "跳到主要内容"
   },
   "hero": {
     "tagline": "您需要的一切，尽在一处",
@@ -81,7 +82,8 @@
     "terms": "服务条款",
     "cookies": "Cookie 政策",
     "follow": "关注我们",
-    "ip": "版权与知识产权"
+    "ip": "版权与知识产权",
+    "refunds": "退款政策"
   },
   "browse": {
     "title": "浏览商品",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "举报版权或商标问题"
+    },
+    "refunds": {
+      "title": "退款政策"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "商品",
     "serviceFee": "服务费（{n}%）",
     "serviceFeePlain": "服务费",
-    "localConfirm": "这是自制食品，仅限本地：我将在 {place} 自取或由卖家当面送达。不可邮寄。"
+    "localConfirm": "这是自制食品，仅限本地：我将在 {place} 自取或由卖家当面送达。不可邮寄。",
+    "agreePay": "付款即表示您同意 Anston 的{terms}和{refunds}，以及商品页面上显示的卖家退款政策。",
+    "agreeTerms": "服务条款",
+    "agreeRefunds": "退款政策"
   },
   "profile": {
     "title": "头像和资料",

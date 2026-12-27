@@ -364,7 +364,7 @@ export function UsernameField({
     <label className="block">
       <span className="text-sm font-medium">{label ?? text.username}</span>
       <div className="relative" dir="ltr">
-        <span className="absolute left-3 top-1/2 -translate-y-1/2 mt-0.5 text-gray-400">@</span>
+        <span className="absolute left-3 top-1/2 -translate-y-1/2 mt-0.5 text-gray-500" aria-hidden="true">@</span>
         <input
           type="text"
           name="username"

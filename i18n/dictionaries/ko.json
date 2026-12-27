@@ -18,7 +18,8 @@
     "account": "계정",
     "searchButton": "검색",
     "messages": "메시지",
-    "businesses": "비즈니스"
+    "businesses": "비즈니스",
+    "skipToContent": "본문으로 건너뛰기"
   },
   "hero": {
     "tagline": "필요한 모든 것을 한곳에서",
@@ -81,7 +82,8 @@
     "terms": "서비스 약관",
     "cookies": "쿠키 정책",
     "follow": "팔로우하기",
-    "ip": "저작권 및 지식재산권"
+    "ip": "저작권 및 지식재산권",
+    "refunds": "환불 정책"
   },
   "browse": {
     "title": "상품 둘러보기",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "저작권 또는 상표 문제 신고"
+    },
+    "refunds": {
+      "title": "환불 정책"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "상품",
     "serviceFee": "서비스 수수료 ({n}%)",
     "serviceFeePlain": "서비스 수수료",
-    "localConfirm": "수제 음식이므로 지역 내 거래만 가능합니다: {place}에서 직접 받거나 판매자에게 대면으로 전달받겠습니다. 배송은 불가합니다."
+    "localConfirm": "수제 음식이므로 지역 내 거래만 가능합니다: {place}에서 직접 받거나 판매자에게 대면으로 전달받겠습니다. 배송은 불가합니다.",
+    "agreePay": "결제하면 Anston의 {terms} 및 {refunds}, 그리고 상품 페이지에 표시된 판매자의 환불 정책에 동의하게 됩니다.",
+    "agreeTerms": "서비스 약관",
+    "agreeRefunds": "환불 정책"
   },
   "profile": {
     "title": "프로필 사진 및 정보",

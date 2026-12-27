@@ -63,7 +63,7 @@ export default function ListingCard({ listing, t, sponsored = false }: { listing
         </Link>
         {listing.reviews > 0 && (
           <p className="text-sm text-gray-600 mb-1">
-            ⭐ {listing.rating} ({listing.reviews} {t.featured.reviews})
+            <span aria-hidden="true">⭐</span> {listing.rating} ({listing.reviews} {t.featured.reviews})
           </p>
         )}
         {listing.modes.includes("services") && listing.sellerUsername && (
@@ -72,7 +72,7 @@ export default function ListingCard({ listing, t, sponsored = false }: { listing
             <span dir="ltr">@{listing.sellerUsername}</span>
           </p>
         )}
-        {listing.location && <p className="text-sm text-gray-500 mb-3" dir="ltr">📍 {listing.location}</p>}
+        {listing.location && <p className="text-sm text-gray-500 mb-3" dir="ltr"><span aria-hidden="true">📍</span> {listing.location}</p>}
         <div className="flex items-center justify-between gap-2 mt-auto">
           <span className="font-bold" dir="ltr">{priceLabel(listing, t)}</span>
           {listing.status === "sold" ? (

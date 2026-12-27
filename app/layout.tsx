@@ -60,6 +60,12 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full`}
     >
       <body className="min-h-full flex flex-col bg-white">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:start-2 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:font-medium focus:text-[#7A1E2B] focus:shadow-lg focus:outline focus:outline-2 focus:outline-[#7A1E2B]"
+        >
+          {t.header.skipToContent}
+        </a>
         <SiteHeader
           t={t}
           locale={locale}
@@ -69,7 +75,9 @@ export default async function RootLayout({
             countryCodes: allCountryCodes(),
           }}
         />
-        {children}
+        <div id="main-content" className="flex-1 flex flex-col">
+          {children}
+        </div>
         <SiteFooter t={t} />
         <ServiceWorker />
         <PushSetup text={t.push} />

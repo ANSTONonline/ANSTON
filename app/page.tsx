@@ -111,6 +111,7 @@ export default async function Home() {
               className="border rounded-xl p-6 text-center bg-white hover:border-[#7A1E2B] hover:shadow-md transition"
             >
               <div
+                aria-hidden="true"
                 className={`w-12 h-12 ${cat.color} rounded-full flex items-center justify-center text-2xl mx-auto mb-3`}
               >
                 {cat.emoji}

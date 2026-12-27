@@ -437,7 +437,7 @@ export function AvailabilityFields({ text, locale, values }: { text: Text; local
                 />
               </>
             ) : (
-              <span className="text-gray-400">{text.closed}</span>
+              <span className="text-gray-500">{text.closed}</span>
             )}
           </div>
         ))}

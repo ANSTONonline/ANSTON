@@ -421,7 +421,7 @@ export default async function OrderPage({ params, searchParams }: { params: Para
           <h2 className="font-semibold">{myReview ? r.yours : r.leaveTitle}</h2>
           {myReview ? (
             <div>
-              <p className="text-amber-500 text-lg" aria-label={r.stars.replace("{n}", String(myReview.rating))}>
+              <p role="img" className="text-amber-500 text-lg" aria-label={r.stars.replace("{n}", String(myReview.rating))}>
                 {"★".repeat(myReview.rating)}<span className="text-gray-300">{"★".repeat(5 - myReview.rating)}</span>
               </p>
               {myReview.comment && <p className="text-sm text-gray-700 whitespace-pre-line mt-1">{myReview.comment}</p>}

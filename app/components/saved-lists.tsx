@@ -110,7 +110,7 @@ export function CartView({ text }: { text: CartText }) {
               <p className="text-sm text-gray-500" dir="ltr">{c.location}</p>
             </div>
             <div className="text-end">
-              <p className={`font-bold ${c.sold ? "line-through text-gray-400" : ""}`} dir="ltr">{c.price}</p>
+              <p className={`font-bold ${c.sold ? "line-through text-gray-500" : ""}`} dir="ltr">{c.price}</p>
               {!c.sold && (
                 <form action={startCheckout} className="mt-1">
                   <input type="hidden" name="listing" value={c.id} />

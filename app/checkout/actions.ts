@@ -1,7 +1,7 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { getLocale } from "@/i18n/server";
+import { getDictionary, getLocale } from "@/i18n/server";
 import { getCategories } from "@/lib/catalog";
 import { toStripeAmount } from "@/lib/fees";
 import { TAX_CODES, taxCodeFor, taxEnabled } from "@/lib/tax";
@@ -48,6 +48,11 @@ export async function startCheckout(fd: FormData) {
   const homemade = (listingInfo?.attributes as Record<string, unknown> | null)?.homemade === true;
   if (homemade && fd.get("local_confirm") !== "on") redirect(`${back}?pay=local`);
   const categories = await getCategories(locale);
+  const tc = (await getDictionary(locale)).checkout;
+  const agreeText = tc.agreePay
+    .replace("{terms}", `[${tc.agreeTerms}](${siteUrl()}/terms)`)
+    .replace("{refunds}", `[${tc.agreeRefunds}](${siteUrl()}/refunds)`)
+    .slice(0, 1200);
   const category = categories.find((c) => c.id === listingInfo?.category_id);
   const parentSlug = categories.find((c) => c.id === category?.parentId)?.slug ?? null;
   const tax = taxEnabled();
@@ -76,6 +81,9 @@ export async function startCheckout(fd: FormData) {
         client_reference_id: order.order_id,
         customer_email: member.user.email ?? undefined,
         locale: (STRIPE_LOCALES.has(locale) ? locale : "auto") as "auto",
+        // Shown above the Pay button: paying means agreeing to the Terms and
+        // Refund Policy (Stripe turns the Markdown links into links).
+        custom_text: { submit: { message: agreeText } },
         line_items: [
           {
             quantity: 1,

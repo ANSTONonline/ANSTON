@@ -18,7 +18,8 @@
     "account": "Tài khoản",
     "searchButton": "Tìm",
     "messages": "Tin nhắn",
-    "businesses": "Doanh nghiệp"
+    "businesses": "Doanh nghiệp",
+    "skipToContent": "Chuyển đến nội dung chính"
   },
   "hero": {
     "tagline": "Mọi thứ bạn cần, ở cùng một nơi",
@@ -81,7 +82,8 @@
     "terms": "Điều khoản dịch vụ",
     "cookies": "Chính sách cookie",
     "follow": "Theo dõi chúng tôi",
-    "ip": "Bản quyền & SHTT"
+    "ip": "Bản quyền & SHTT",
+    "refunds": "Chính sách hoàn tiền"
   },
   "browse": {
     "title": "Xem tin đăng",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Báo cáo vấn đề bản quyền hoặc nhãn hiệu"
+    },
+    "refunds": {
+      "title": "Chính sách hoàn tiền"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Món hàng",
     "serviceFee": "Phí dịch vụ ({n}%)",
     "serviceFeePlain": "Phí dịch vụ",
-    "localConfirm": "Đây là đồ ăn tự làm nên chỉ bán tại địa phương: tôi sẽ tự lấy hoặc người bán giao trực tiếp tại {place}. Không thể gửi qua bưu điện."
+    "localConfirm": "Đây là đồ ăn tự làm nên chỉ bán tại địa phương: tôi sẽ tự lấy hoặc người bán giao trực tiếp tại {place}. Không thể gửi qua bưu điện.",
+    "agreePay": "Khi thanh toán, bạn đồng ý với {terms} và {refunds} của Anston, cùng chính sách hoàn tiền của người bán hiển thị trên tin đăng.",
+    "agreeTerms": "Điều khoản dịch vụ",
+    "agreeRefunds": "Chính sách hoàn tiền"
   },
   "profile": {
     "title": "Ảnh đại diện & thông tin",

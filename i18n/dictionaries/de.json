@@ -18,7 +18,8 @@
     "account": "Konto",
     "searchButton": "Suchen",
     "messages": "Nachrichten",
-    "businesses": "Unternehmen"
+    "businesses": "Unternehmen",
+    "skipToContent": "Zum Hauptinhalt springen"
   },
   "hero": {
     "tagline": "Alles, was du brauchst, an einem Ort",
@@ -81,7 +82,8 @@
     "terms": "Nutzungsbedingungen",
     "cookies": "Cookie-Richtlinie",
     "follow": "Folge uns",
-    "ip": "Urheberrecht & geistiges Eigentum"
+    "ip": "Urheberrecht & geistiges Eigentum",
+    "refunds": "Rückerstattungsrichtlinie"
   },
   "browse": {
     "title": "Angebote durchsuchen",
@@ -523,6 +525,9 @@
     },
     "reportIp": {
       "title": "Urheberrechts- oder Markenverletzung melden"
+    },
+    "refunds": {
+      "title": "Rückerstattungsrichtlinie"
     }
   },
   "messages": {
@@ -783,7 +788,10 @@
     "item": "Artikel",
     "serviceFee": "Servicegebühr ({n} %)",
     "serviceFeePlain": "Servicegebühr",
-    "localConfirm": "Das ist hausgemachtes Essen und daher nur lokal: Ich hole es ab oder der Verkäufer übergibt es persönlich in {place}. Ein Versand ist nicht möglich."
+    "localConfirm": "Das ist hausgemachtes Essen und daher nur lokal: Ich hole es ab oder der Verkäufer übergibt es persönlich in {place}. Ein Versand ist nicht möglich.",
+    "agreePay": "Mit der Zahlung stimmst du den {terms} und der {refunds} von Anston sowie der im Angebot angezeigten Rückerstattungsregel des Verkäufers zu.",
+    "agreeTerms": "Nutzungsbedingungen",
+    "agreeRefunds": "Rückerstattungsrichtlinie"
   },
   "profile": {
     "title": "Profilfoto & Angaben",
